@@ -324,8 +324,9 @@ document.addEventListener('click', (e) => {
 { const ua = navigator.userAgent || '', andr = /Android/i.test(ua);
   const waFix = () => document.querySelectorAll('a[data-wa]').forEach((a) => {
     const n = a.dataset.wa, web = 'https://wa.me/' + n;
-    a.href = andr ? 'intent://send/?phone=' + n + '#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=' + encodeURIComponent(web) + ';end' : web;
-    a.removeAttribute('target');
+    let framed = true; try { framed = window.self !== window.top; } catch (err) {}
+    if (andr && !framed) { a.href = 'intent://send/?phone=' + n + '#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=' + encodeURIComponent(web) + ';end'; a.removeAttribute('target'); }
+    else { a.href = web; a.target = '_blank'; a.rel = 'noopener'; }
   });
   new MutationObserver(waFix).observe(document.body, { childList: true, subtree: true }); waFix(); }
 Promise.all(files.map((f) => fetch(`data/${f}.json`).then((r) => r.json()).then((j) => { D[f] = j; })))
