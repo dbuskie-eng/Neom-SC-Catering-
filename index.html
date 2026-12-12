@@ -250,9 +250,10 @@ const dayView = (w, d) => () => {
   const nav = [d > 1 ? `<a class="chip" href="#g-w${w}d${d - 1}"><small>Previous</small>Day ${d - 1}</a>` : '', d < 7 ? `<a class="chip" href="#g-w${w}d${d + 1}"><small>Next</small>Day ${d + 1}</a>` : (w < 4 ? `<a class="chip" href="#g-w${w + 1}d1"><small>Next</small>Week ${w + 1}, Day 1</a>` : '')].join('');
   return { t: x.theme, s: `Week ${w} · Day ${d} · Lunch`, p: 'guide', h: `
 <p class="kick">Week ${w} · Day ${d} · Lunch</p><h2 class="sec" style="margin-top:0">${esc(x.theme)}</h2>
-<div class="menu">${menu}<div><span class="c" style="color:var(--green)">Salad of the day</span><span><b>${esc(salad[1])}</b></span></div></div>
+<div class="menu">${menu}</div>
 <p class="hint">P protein · C carbs · F fat, grams per portion.</p>${allerg(x.allerg)}
 <h2 class="sec">Recipes</h2>${VNOTE}${x.rec.map((r, i) => rec(r.course, r.name, r.parts, r.url, D.macros.lunch[`${w}-${d}-${r.course}`], 'r' + i)).join('')}
+${note('Cold bar, not hot food:', 'the salad of the day is ' + salad[1] + '. It goes on the cold bar with the salad bar; recipe in Cold bar and fruit bar.')}
 <div class="chips">${nav}</div>` };
 };
 
@@ -294,7 +295,7 @@ const playerDay = (w, d) => () => { const x = D.days[(w - 1) * 7 + (d - 1)], sal
   const nm = (D.weeks[w - 1] && D.weeks[w - 1][d - 1]) ? D.weeks[w - 1][d - 1][0] : x.theme;
   return { t: nm, s: `Lunch · Week ${w} · Day ${d}`, p: 'home', h: `<p class="kick">Lunch · Week ${w} · Day ${d}</p><h2 class="sec" style="margin-top:0">${esc(nm)}</h2><p class="lead">Nutrition per portion and allergens for every dish.</p>${PNOTE}` +
     x.rec.map((r) => pdish(r.course, r.name, r.parts[0] ? r.parts[0][1] : '', D.macros.lunch[`${w}-${d}-${r.course}`])).join('') +
-    pdish('Salad of the day', sal[1], sal[2] + ' ' + sal[3], D.macros.other['SALAD ' + sal[0]]) }; };
+    '<h2 class="sec">From the cold bar</h2>' + pdish('Salad of the day', sal[1], sal[2] + ' ' + sal[3], D.macros.other['SALAD ' + sal[0]]) }; };
 const psPlayer = (title, kick, it) => () => ({ t: title, s: kick, p: 'home', h: `<p class="kick">${esc(kick)}</p><h2 class="sec" style="margin-top:0">${esc(title)}</h2><p class="lead">Nutrition per portion and allergens for every dish.</p>${PNOTE}` +
   it.map((x) => { const r = D.preseason.r[x[2]] || {}; return pdish(x[0].replace(/ \d$/, ''), x[1], r.p && r.p[0] ? r.p[0][1] : '', r.m); }).join('') });
 const playerFixed = (title, kick, recs) => () => ({ t: title, s: kick, p: 'home', h: `<p class="kick">${esc(kick)}</p><h2 class="sec" style="margin-top:0">${esc(title)}</h2><p class="lead">Nutrition per portion and allergens for every dish.</p>${PNOTE}` +
