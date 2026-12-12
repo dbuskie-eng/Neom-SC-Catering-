@@ -1,0 +1,390 @@
+{
+ "key": "home",
+ "kicker": "FULL TIME  ·  HOME GAME",
+ "title": "Home Game Post-Match",
+ "sub": "Made by Eventti: protein smoothies and take-away boxes for the team after a home game",
+ "allerg": "milk (whey protein, low-fat milk, low-fat cheddar), tree nuts (almond milk), gluten (rye bread), fish (salmon), soya (teriyaki sauce), sesame (teriyaki garnish, if used)",
+ "note": "Please reduce the addition of fat in all options.",
+ "menu": [
+  [
+   "SMOOTHIES · 12 BOTTLES",
+   "6 chocolate-banana and 6 berry protein smoothies"
+  ],
+  [
+   "BOX 1 · 20 BOXES",
+   "Ground beef burger with low-fat cheddar and caramelised onions, sweet potato wedges"
+  ],
+  [
+   "BOX 2 · 20 BOXES",
+   "Chicken biryani (350 g) with kabsa rice"
+  ],
+  [
+   "BOX 3 · 20 BOXES",
+   "Grilled teriyaki salmon (250 g) with Moroccan-style rice (300 g)"
+  ],
+  [
+   "IN EVERY BOX",
+   "Rye bread"
+  ],
+  [
+   "DESSERT",
+   "1 fruit salad: red fruits must be included"
+  ],
+  [
+   "DRINK",
+   "100% pomegranate juice or 100% orange juice, 50/50"
+  ],
+  [
+   "FAT",
+   "Reduce the addition of fat in all options"
+  ],
+  [
+   "LABELS",
+   "Every box marked Box 1, 2 or 3, with allergens"
+  ]
+ ],
+ "setout": [
+  [
+   "Chocolate-banana protein smoothie",
+   "6 bottles",
+   "Chilled"
+  ],
+  [
+   "Berry protein smoothie",
+   "6 bottles",
+   "Chilled"
+  ],
+  [
+   "Box 1: beef burger, low-fat cheddar, caramelised onions, sweet potato wedges",
+   "20",
+   "Labelled Box 1, hot"
+  ],
+  [
+   "Box 2: chicken biryani and kabsa rice",
+   "20",
+   "Labelled Box 2, hot"
+  ],
+  [
+   "Box 3: teriyaki salmon and Moroccan-style rice",
+   "20",
+   "Labelled Box 3, hot"
+  ],
+  [
+   "Rye bread",
+   "60 portions",
+   "One in every box"
+  ],
+  [
+   "Fruit salad with red fruits",
+   "60 pots",
+   "Lidded, chilled"
+  ],
+  [
+   "100% pomegranate juice",
+   "30 bottles",
+   "Chilled"
+  ],
+  [
+   "100% orange juice",
+   "30 bottles",
+   "Chilled"
+  ],
+  [
+   "Cutlery, napkins, wet wipes",
+   "For 60",
+   "Packed with the boxes"
+  ]
+ ],
+ "recipes": [
+  {
+   "label": "SMOOTHIE",
+   "name": "Chocolate-Banana Protein Smoothie",
+   "url": "https://www.youtube.com/results?search_query=chocolate+banana+protein+smoothie",
+   "basis": "Per bottle (with low-fat milk)",
+   "div": [
+    "d",
+    6
+   ],
+   "parts": [
+    [
+     "Batch (6 bottles: per bottle)",
+     "20 g chocolate whey protein; 1/4 banana; 5 g creatine; 1 cup (250 ml) water, almond milk or low-fat milk. For 6 bottles: 120 g whey, 1.5 bananas, 30 g creatine, 1.5 L liquid."
+    ],
+    [
+     "Method",
+     "Blend each batch until smooth, pour into labelled bottles and cap."
+    ],
+    [
+     "Service",
+     "Chilled at 5°C or below, handed out at full time. Whey must be halal-certified and batch-tested."
+    ]
+   ],
+   "mtext": "120 g whey protein; 180 g banana; 1500 ml skimmed milk"
+  },
+  {
+   "label": "SMOOTHIE",
+   "name": "Berry Protein Smoothie",
+   "url": "https://www.youtube.com/results?search_query=berry+protein+smoothie",
+   "basis": "Per bottle (with low-fat milk)",
+   "div": [
+    "d",
+    6
+   ],
+   "parts": [
+    [
+     "Batch (6 bottles: per bottle)",
+     "20 g strawberry whey protein; 1 cup mixed berries (blueberries, strawberries, raspberries); 5 g creatine; 1 cup (250 ml) water, almond milk or low-fat milk. For 6 bottles: 120 g whey, 900 g berries, 30 g creatine, 1.5 L liquid."
+    ],
+    [
+     "Method",
+     "Blend each batch until smooth, pour into labelled bottles and cap."
+    ],
+    [
+     "Service",
+     "Chilled at 5°C or below, handed out at full time. Whey must be halal-certified and batch-tested."
+    ]
+   ],
+   "mtext": "120 g whey protein; 300 g blueberries; 300 g strawberries; 300 g raspberries; 1500 ml skimmed milk"
+  },
+  {
+   "label": "BOX 1",
+   "name": "Beef Burger with Low-Fat Cheddar & Caramelised Onions",
+   "url": "https://www.youtube.com/results?search_query=lean+beef+burger+caramelised+onions",
+   "basis": "Per burger",
+   "div": [
+    "d",
+    20
+   ],
+   "parts": [
+    [
+     "Batch (20 boxes: 20 burgers)",
+     "3 kg lean beef mince (150 g patties); 20 slices low-fat cheddar (20 g each); 1.5 kg onions; 10 ml olive oil; 20 ml balsamic vinegar; salt and pepper."
+    ],
+    [
+     "Method",
+     "Shape 20 patties of 150 g and grill to a 75°C core. Cook the sliced onions slowly with the oil and a splash of water until golden, finishing with the balsamic. Top each burger with cheddar and onions."
+    ],
+    [
+     "Service",
+     "Boxed hot with the wedges and rye bread at 63°C or above. Keep added fat to a minimum."
+    ]
+   ],
+   "mtext": "3000 g lean beef mince; 400 g low-fat cheddar; 1500 g onion; 10 ml olive oil"
+  },
+  {
+   "label": "SIDE",
+   "name": "Sweet Potato Wedges",
+   "url": "https://www.youtube.com/results?search_query=baked+sweet+potato+wedges",
+   "basis": "Per 250 g",
+   "div": [
+    "d",
+    20
+   ],
+   "parts": [
+    [
+     "Batch (20 boxes: 20 x 250 g)",
+     "6.3 kg sweet potato, skin on; 40 ml avocado oil; 10 g paprika; salt."
+    ],
+    [
+     "Method",
+     "Cut into wedges, toss with the oil, paprika and salt, and roast at 210°C for 25 to 30 minutes, turning once."
+    ],
+    [
+     "Service",
+     "250 g in each Box 1. Hot at 63°C or above."
+    ]
+   ],
+   "mtext": "6300 g sweet potato; 40 ml avocado oil"
+  },
+  {
+   "label": "BOX 2",
+   "name": "Chicken Biryani",
+   "url": "https://www.youtube.com/results?search_query=chicken+biryani",
+   "basis": "Per 350 g",
+   "div": [
+    "d",
+    20
+   ],
+   "parts": [
+    [
+     "Batch (20 boxes: 20 x 350 g)",
+     "3 kg boneless skinless chicken thigh; 1.6 kg basmati rice; 800 g onions; 400 g low-fat yoghurt; 300 g tomatoes; 30 g garlic; 30 g ginger; 20 g mild biryani spice; 2 bay leaves; 4 cardamom pods; 20 ml olive oil; coriander and mint; 2.6 L water; salt."
+    ],
+    [
+     "Method",
+     "Marinate the chicken overnight in the yoghurt, garlic, ginger and spice. Soften the onions in the oil, add the chicken and tomatoes and cook 15 minutes. Layer with the part-cooked rice, add the water, cover tightly and cook 25 minutes until the chicken reads 75°C."
+    ],
+    [
+     "Service",
+     "350 g per box, mild, nothing spicy. Hot at 63°C or above."
+    ]
+   ],
+   "mtext": "3000 g chicken thigh; 1600 g basmati; 800 g onion; 400 g greek yogurt; 300 g tomato; 20 ml olive oil"
+  },
+  {
+   "label": "SIDE",
+   "name": "Kabsa Rice",
+   "url": "https://www.youtube.com/results?search_query=kabsa+rice",
+   "basis": "Per 200 g",
+   "div": [
+    "d",
+    20
+   ],
+   "parts": [
+    [
+     "Batch (20 boxes: 20 x 200 g)",
+     "1.6 kg basmati rice; 400 g onion; 400 g tomato; 300 g carrot; 20 g garlic; 15 g kabsa spice; 2.4 L light chicken stock; 15 ml olive oil; salt."
+    ],
+    [
+     "Method",
+     "Soften the onion, carrot and garlic in the oil, add the tomato and spice, then the rinsed rice and stock. Cover and cook 18 minutes, rest 10 minutes and fork through."
+    ],
+    [
+     "Service",
+     "About 200 g in each Box 2 beside the biryani. Hot at 63°C or above."
+    ]
+   ],
+   "mtext": "1600 g basmati; 400 g onion; 400 g tomato; 300 g carrot; 15 ml olive oil"
+  },
+  {
+   "label": "BOX 3",
+   "name": "Grilled Teriyaki Salmon",
+   "url": "https://www.youtube.com/results?search_query=grilled+teriyaki+salmon",
+   "basis": "Per 250 g fillet",
+   "div": [
+    "d",
+    20
+   ],
+   "parts": [
+    [
+     "Batch (20 boxes: 20 x 250 g)",
+     "5 kg salmon fillet (20 x 250 g); teriyaki of 200 ml halal-certified reduced-salt soy sauce, 120 g honey, 30 g ginger, 20 g garlic, 200 ml water, 15 g cornflour."
+    ],
+    [
+     "Method",
+     "Simmer the soy, honey, ginger, garlic and water, thicken with the cornflour and cool. Grill the salmon skin-side down to a 63°C core, brushing with teriyaki for the last 2 minutes."
+    ],
+    [
+     "Service",
+     "Boxed hot with the rice, extra teriyaki on the side. Fish travels in a single layer."
+    ]
+   ],
+   "mtext": "5000 g salmon; 200 ml soy sauce; 120 g honey"
+  },
+  {
+   "label": "SIDE",
+   "name": "Moroccan-Style Rice",
+   "url": "https://www.youtube.com/results?search_query=moroccan+rice+chickpeas",
+   "basis": "Per 300 g",
+   "div": [
+    "d",
+    20
+   ],
+   "parts": [
+    [
+     "Batch (20 boxes: 20 x 300 g)",
+     "2 kg basmati rice; 800 g cooked chickpeas; 400 g onion; 400 g carrot; 200 g dried apricots; 10 g cumin; 5 g cinnamon; 5 g turmeric; 3 L light vegetable stock; 15 ml olive oil; coriander; salt."
+    ],
+    [
+     "Method",
+     "Soften the onion and carrot in the oil with the spices, add the rice, chickpeas, chopped apricots and stock. Cover and cook 18 minutes, rest 10 minutes and finish with coriander."
+    ],
+    [
+     "Service",
+     "300 g in each Box 3 under the salmon. Hot at 63°C or above."
+    ]
+   ],
+   "mtext": "2000 g basmati; 800 g chickpeas; 400 g onion; 400 g carrot; 200 g dried apricots; 15 ml olive oil"
+  },
+  {
+   "label": "DESSERT",
+   "name": "Red Fruit Salad",
+   "url": "https://www.youtube.com/results?search_query=red+fruit+salad",
+   "basis": "Per 150 g pot",
+   "div": [
+    "w",
+    150
+   ],
+   "parts": [
+    [
+     "Batch (60 boxes: 60 pots)",
+     "2 kg strawberries; 1 kg raspberries; 2 kg watermelon; 1 kg pomegranate seeds; 1.5 kg melon; 1 kg pineapple; 500 g grapes; mint."
+    ],
+    [
+     "Method",
+     "Cut all the fruit into even pieces, toss gently with the mint and portion 150 g into lidded pots. Strawberries, raspberries, watermelon and pomegranate seeds as the red fruits, with melon, pineapple and grapes."
+    ],
+    [
+     "Service",
+     "One pot in every box, chilled at 5°C or below until packing."
+    ]
+   ],
+   "mtext": "2000 g strawberries; 1000 g raspberries; 2000 g watermelon; 1000 g pomegranate; 1500 g melon; 1000 g pineapple"
+  }
+ ],
+ "macros": {
+  "Chocolate-Banana Protein Smoothie": [
+   "Per bottle (with low-fat milk)",
+   24,
+   21,
+   2,
+   1
+  ],
+  "Berry Protein Smoothie": [
+   "Per bottle (with low-fat milk)",
+   25,
+   33,
+   2,
+   5
+  ],
+  "Beef Burger with Low-Fat Cheddar & Caramelised Onions": [
+   "Per burger",
+   36,
+   7,
+   17,
+   1
+  ],
+  "Sweet Potato Wedges": [
+   "Per 250 g",
+   5,
+   63,
+   2,
+   9
+  ],
+  "Chicken Biryani": [
+   "Per 350 g",
+   37,
+   67,
+   9,
+   2
+  ],
+  "Kabsa Rice": [
+   "Per 200 g",
+   7,
+   66,
+   1,
+   2
+  ],
+  "Grilled Teriyaki Salmon": [
+   "Per 250 g fillet",
+   51,
+   5,
+   33,
+   0
+  ],
+  "Moroccan-Style Rice": [
+   "Per 300 g",
+   12,
+   99,
+   2,
+   6
+  ],
+  "Red Fruit Salad": [
+   "Per 150 g pot",
+   1,
+   17,
+   1,
+   4
+  ]
+ }
+}

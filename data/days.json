@@ -1,0 +1,5378 @@
+[
+ {
+  "w": 1,
+  "d": 1,
+  "theme": "Levant",
+  "fuel": "Build",
+  "allerg": "Allergens to label: sesame (tahini), milk (yogurt), gluten (freekeh), tree nuts (kabsa garnish).",
+  "menu": {
+   "Theme": "Levant",
+   "Soup": "Chicken & Freekeh Soup",
+   "Chicken": "Shish Tawook Thighs",
+   "Fish": "Samke Harra: Hammour with Chilli-Coriander Tahini",
+   "Meat": "Daoud Basha: Beef Meatballs in Tomato & Pomegranate",
+   "Starch": "Batata Harra",
+   "Saudi dish": "Chicken Kabsa",
+   "Middle Eastern dish": "Mujadara",
+   "Vegetable 1": "Roasted Aubergine with Pomegranate Molasses & Mint",
+   "Vegetable 2": "Green Beans in Tomato & Olive Oil"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Chicken & Freekeh",
+    "url": "https://www.youtube.com/results?search_query=chicken+freekeh+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "700 g freekeh, rinsed; 1.4 kg cooked shredded chicken; 850 g onion; 550 g carrot; 8.4 L chicken stock; 15 g cinnamon; 15 g allspice; 80 ml olive oil; lemon; parsley."
+     ],
+     [
+      "Method",
+      "Sweat onion and carrot in the oil. Add spices, freekeh and stock and simmer 35 minutes until the grain is tender. Add chicken, season, finish with lemon."
+     ],
+     [
+      "Travel",
+      "Thickens on the road. Send 1.4 L hot stock to loosen."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Shish Tawook Thighs",
+    "url": "https://www.youtube.com/results?search_query=shish+tawook+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 1 kg low-fat yogurt; 150 g garlic paste; 300 ml lemon juice; 100 g tomato paste; 45 g paprika; 15 g dried thyme; 150 ml olive oil; 100 g salt."
+     ],
+     [
+      "Method",
+      "Marinate 12 to 24 hours. Roast on racks at 230°C for 16 to 18 minutes to 75°C core."
+     ],
+     [
+      "Travel",
+      "Pack with the tray juices. Garlic yogurt sauce travels cold."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Samke Harra, Baked Hammour with Chilli-Coriander Tahini",
+    "url": "https://www.youtube.com/results?search_query=samke+harra+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg hammour fillets (60 x 150 g); 400 g tahini; 400 ml water; 200 ml lemon juice; 80 g garlic; 160 g coriander; 30 g chilli flakes; 20 g cumin; 60 ml olive oil."
+     ],
+     [
+      "Method",
+      "Season fillets with salt, cumin and oil and bake at 200°C for 8 to 10 minutes to 63°C. Whisk tahini, water and lemon to a pouring sauce. Fry garlic, chilli and coriander for 1 minute, stir into the sauce and warm gently without boiling."
+     ],
+     [
+      "Travel",
+      "Fish in one layer. Sauce in its own hot container, spooned over on site."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Daoud Basha, Beef Meatballs in Tomato & Pomegranate",
+    "url": "https://www.youtube.com/results?search_query=daoud+basha+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg lean beef mince; 1.2 kg grated onion; 300 g parsley; 60 g seven-spice (baharat); 140 g salt. Sauce: 6 kg crushed tomato; 900 g onion; 225 ml pomegranate molasses; 1.5 L stock."
+     ],
+     [
+      "Method",
+      "Mix and roll 80 g balls. Bake at 220°C for 10 minutes to colour. Simmer the sauce 20 minutes, add the meatballs and cook 15 minutes more to 75°C."
+     ],
+     [
+      "Travel",
+      "Excellent traveller. 100 mm trays."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Batata Harra",
+    "url": "https://www.youtube.com/results?search_query=batata+harra+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.4 kg potatoes in 2.5 cm dice; 160 ml olive oil; 110 g garlic; 25 g chilli flakes; 180 g coriander; 4 lemons."
+     ],
+     [
+      "Method",
+      "Parboil 6 minutes and steam dry. Roast at 220°C for 30 minutes, turning once. Add garlic and chilli for the last 5 minutes."
+     ],
+     [
+      "Travel",
+      "Vent 2 minutes before lidding. Coriander and lemon go on at the buffet."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Chicken Kabsa",
+    "url": "https://www.youtube.com/results?search_query=saudi+chicken+kabsa+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.8 kg basmati, soaked 30 minutes; 5.3 kg skinless chicken pieces; 700 g onion; 550 g tomato; 90 g tomato paste; 50 g kabsa spice; 5 dried limes (loomi); 4 cinnamon sticks; 9 cardamom pods; 2.7 L stock; 90 g raisins; 90 g toasted almonds."
+     ],
+     [
+      "Method",
+      "Brown the onion, add spices, tomato and paste. Add chicken and stock and simmer 30 minutes. Lift the chicken and roast at 220°C for 10 minutes. Cook the rice in 2.7 L of the strained broth, covered, for 18 minutes, then rest 10 minutes."
+     ],
+     [
+      "Travel",
+      "Rice in a 100 mm tray with the chicken on top. Almonds and the tomato daqoos sauce travel separately."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Mujadara",
+    "url": "https://www.youtube.com/results?search_query=mujadara+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "1.4 kg brown lentils; 1.4 kg basmati; 2.3 kg sliced onion; 110 ml olive oil; 15 g cumin; 4.2 L water."
+     ],
+     [
+      "Method",
+      "Caramelise the onions slowly for 35 minutes. Cook the lentils 15 minutes, add rice, cumin and half the onions, cover and cook 18 minutes."
+     ],
+     [
+      "Travel",
+      "Holds very well. Remaining onions on top; yogurt travels cold."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Roasted Aubergine with Pomegranate Molasses & Mint",
+    "url": "https://www.youtube.com/results?search_query=roasted+aubergine+pomegranate+molasses+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg aubergine wedges; 130 ml olive oil; 90 ml pomegranate molasses; 15 g sumac; mint."
+     ],
+     [
+      "Method",
+      "Salt 15 minutes and pat dry. Roast at 230°C for 20 to 25 minutes. Dress with molasses and sumac."
+     ],
+     [
+      "Travel",
+      "Holds well. Mint goes on at the buffet."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Green Beans in Tomato & Olive Oil (Loubieh bi Zeit)",
+    "url": "https://www.youtube.com/results?search_query=loubieh+bi+zeit+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.7 kg green beans; 1.4 kg chopped tomato; 275 g onion; 50 g garlic; 70 ml olive oil."
+     ],
+     [
+      "Method",
+      "Sweat onion and garlic, add beans and tomato, cover and braise 25 minutes until soft."
+     ],
+     [
+      "Travel",
+      "A braised vegetable, so there is no colour to lose."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 1,
+  "d": 2,
+  "theme": "Italy",
+  "fuel": "Light",
+  "allerg": "Allergens to label: fish, milk (jareesh yogurt), gluten (jareesh wheat), celery.",
+  "menu": {
+   "Theme": "Italy",
+   "Soup": "Roasted Tomato, White Bean & Basil Soup",
+   "Chicken": "Chicken Cacciatore",
+   "Fish": "Seabass Acqua Pazza",
+   "Meat": "Balsamic & Rosemary Braised Beef",
+   "Starch": "Lemon & Rosemary Roast New Potatoes",
+   "Saudi dish": "Jareesh with Chicken",
+   "Middle Eastern dish": "Kousa Mahshi: Stuffed Courgettes",
+   "Vegetable 1": "Roasted Fennel & Courgette with Lemon",
+   "Vegetable 2": "Tenderstem Broccoli with Garlic & Chilli"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Roasted Tomato, White Bean & Basil",
+    "url": "https://www.youtube.com/results?search_query=roasted+tomato+white+bean+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "5.7 kg plum tomatoes; 700 g onion; 90 g garlic; 1.8 kg cooked cannellini beans; 3.4 L vegetable stock; 110 g basil; 90 ml olive oil."
+     ],
+     [
+      "Method",
+      "Roast tomatoes, onion and garlic at 200°C for 30 minutes. Blend with the stock and half the beans. Add the whole beans and simmer 10 minutes."
+     ],
+     [
+      "Travel",
+      "Basil is torn in on site."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Chicken Cacciatore",
+    "url": "https://www.youtube.com/results?search_query=chicken+cacciatore+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 1.5 kg peppers; 800 g onion; 80 g garlic; 3.9 kg crushed tomato; 300 g black olives; 15 g oregano; rosemary; 1 L chicken stock; 60 ml red wine vinegar."
+     ],
+     [
+      "Method",
+      "Colour the thighs at 230°C for 10 minutes. Sweat the vegetables, add tomato, stock and vinegar. Add the chicken and braise covered at 170°C for 35 minutes."
+     ],
+     [
+      "Travel",
+      "Sits in its sauce and improves."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Seabass Acqua Pazza",
+    "url": "https://www.youtube.com/results?search_query=sea+bass+acqua+pazza+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabass fillets (60 x 150 g); 1.5 kg cherry tomatoes; 60 g sliced garlic; 10 g chilli; 160 ml olive oil; 1.5 L light fish stock; 100 g parsley."
+     ],
+     [
+      "Method",
+      "Simmer garlic, chilli and tomatoes in the oil for 5 minutes, add stock and cook 10 minutes. Lay fillets in 65 mm trays, ladle the broth halfway up and bake at 180°C for 8 to 10 minutes to 63°C."
+     ],
+     [
+      "Travel",
+      "Travels in its own broth, so it stays moist."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Balsamic & Rosemary Braised Beef",
+    "url": "https://www.youtube.com/results?search_query=balsamic+braised+beef+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck in 4 cm pieces; 1.5 kg onion; 750 g carrot; 750 g celery; 120 g garlic; 225 g tomato paste; 375 ml balsamic vinegar; 4.4 L beef stock; rosemary; bay."
+     ],
+     [
+      "Method",
+      "Brown the beef. Sweat the vegetables with the paste, add balsamic and stock. Braise covered at 160°C for 2 hours 30 to 3 hours until fork-tender. Reduce the sauce to coat."
+     ],
+     [
+      "Travel",
+      "Ideal. 100 mm trays."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Lemon & Rosemary Roast New Potatoes",
+    "url": "https://www.youtube.com/results?search_query=lemon+rosemary+roast+new+potatoes",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.8 kg new potatoes, halved; 150 ml olive oil; rosemary; 80 g garlic; zest of 6 lemons."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 35 minutes. Toss with zest."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Jareesh with Chicken",
+    "url": "https://www.youtube.com/results?search_query=saudi+jareesh+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.7 kg jareesh (crushed wheat), soaked 1 hour; 3.4 kg boneless chicken thigh; 700 g onion; 4.6 L chicken stock; 550 g low-fat yogurt; 15 g cumin; 10 g black pepper. Topping: 450 g onion, 10 g ground dried lime."
+     ],
+     [
+      "Method",
+      "Simmer the chicken in the stock with onion for 30 minutes and shred. Add jareesh to the stock and cook low for 60 to 75 minutes, stirring, until porridge-like. Stir in chicken, yogurt and cumin. Top with onions caramelised with the dried lime."
+     ],
+     [
+      "Travel",
+      "Sets firm. Send 1.1 L hot stock and loosen on arrival."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Kousa Mahshi, Stuffed Courgettes",
+    "url": "https://www.youtube.com/results?search_query=kousa+mahshi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "35 small courgettes, cored. Filling: 700 g lean beef mince; 450 g short-grain rice; 10 g seven-spice; 9 g salt. Sauce: 2.3 kg crushed tomato; 45 g garlic; 6 g dried mint; 850 ml stock."
+     ],
+     [
+      "Method",
+      "Fill each courgette three-quarters full. Pack into deep trays, cover with sauce and bake covered at 180°C for 60 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. Travels in its sauce."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Roasted Fennel & Courgette with Lemon",
+    "url": "https://www.youtube.com/results?search_query=roasted+fennel+and+courgette+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.2 kg fennel wedges; 2.2 kg courgette; 100 ml olive oil; lemon zest."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 20 minutes. Finish with zest."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Tenderstem Broccoli with Garlic & Chilli",
+    "url": "https://www.youtube.com/results?search_query=tenderstem+broccoli+garlic+chilli+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg tenderstem; 60 g garlic; 7 g chilli flakes; 70 ml olive oil."
+     ],
+     [
+      "Method",
+      "Blanch 2 minutes and shock in ice water. Toss in warm garlic-chilli oil just before boxing."
+     ],
+     [
+      "Travel",
+      "Cook to 80% and vent before lidding."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 1,
+  "d": 3,
+  "theme": "South-East Asia",
+  "fuel": "Recovery",
+  "allerg": "Allergens to label: fish, soy, sesame, gluten (soy sauce), milk (saleeg), egg (soup).",
+  "menu": {
+   "Theme": "South-East Asia",
+   "Soup": "Chicken, Sweetcorn & Ginger Soup",
+   "Chicken": "Thai Lemongrass & Lime Chicken",
+   "Fish": "Miso & Honey Glazed Salmon",
+   "Meat": "Vietnamese Shaking Beef",
+   "Starch": "Sesame & Lime Roasted Sweet Potato",
+   "Saudi dish": "Saleeg with Roast Chicken",
+   "Middle Eastern dish": "Djej w Batata: Garlic-Lemon Chicken & Potatoes",
+   "Vegetable 1": "Pak Choi & Mangetout with Garlic & Ginger",
+   "Vegetable 2": "Charred Sweetcorn & Edamame with Chilli-Lime"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Chicken, Sweetcorn & Ginger",
+    "url": "https://www.youtube.com/results?search_query=chicken+sweetcorn+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "2.5 kg sweetcorn, half blended; 1.2 kg shredded chicken; 150 g ginger; 7.4 L chicken stock; 100 ml light soy; 100 g cornflour; 10 egg whites; spring onion."
+     ],
+     [
+      "Method",
+      "Simmer stock, ginger and corn 10 minutes. Thicken with the cornflour slurry, add chicken, then drizzle in the egg whites while stirring."
+     ],
+     [
+      "Travel",
+      "Spring onion goes on at the buffet."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Thai Lemongrass & Lime Chicken (Gai Yang)",
+    "url": "https://www.youtube.com/results?search_query=gai+yang+thai+grilled+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 200 g lemongrass; 150 g garlic; 100 g coriander stems; 150 ml fish sauce; 100 ml light soy; 80 g palm sugar; 15 g white pepper; 15 g turmeric; 150 ml lime juice."
+     ],
+     [
+      "Method",
+      "Blend everything except the lime and marinate 12 hours. Roast at 220°C for 18 to 20 minutes to 75°C. Dress with lime juice."
+     ],
+     [
+      "Travel",
+      "Sweet chilli and lime dip travels cold."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Miso & Honey Glazed Salmon",
+    "url": "https://www.youtube.com/results?search_query=miso+honey+glazed+salmon+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg salmon fillets (60 x 150 g); 400 g white miso (alcohol-free); 160 g honey; 100 ml rice vinegar; 60 ml light soy; 40 g ginger; sesame seeds."
+     ],
+     [
+      "Method",
+      "Brush the glaze on and rest 30 minutes to 2 hours. Bake at 200°C for 8 to 9 minutes to 63°C."
+     ],
+     [
+      "Travel",
+      "The glaze protects the fish. One layer, no stacking."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Vietnamese Shaking Beef (Bo Luc Lac)",
+    "url": "https://www.youtube.com/results?search_query=bo+luc+lac+shaking+beef+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg sirloin or tenderloin tail in 2.5 cm cubes; 300 ml mushroom stir-fry sauce, halal-certified; 225 ml light soy; 90 ml fish sauce; 120 g garlic; 90 g honey; 30 g black pepper; 2.2 kg red onion wedges; 2.2 kg peppers."
+     ],
+     [
+      "Method",
+      "Marinate 2 hours. Sear in very hot pans in small batches for 2 minutes. Stir-fry onion and peppers 2 minutes and combine."
+     ],
+     [
+      "Travel",
+      "Sear hard and keep it pink. It finishes cooking in the hot box."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Sesame & Lime Roasted Sweet Potato",
+    "url": "https://www.youtube.com/results?search_query=sesame+roasted+sweet+potato+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.6 kg sweet potato wedges; 110 ml olive oil; 60 ml sesame oil; 60 g sesame seeds; 6 limes."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 25 to 30 minutes. Finish with sesame and lime."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Saleeg with Roast Chicken",
+    "url": "https://www.youtube.com/results?search_query=saudi+saleeg+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.6 kg short-grain rice; 4.9 kg chicken pieces; 3.3 L chicken broth; 1.6 L skimmed milk; 50 g ghee; 8 cardamom pods; cinnamon; bay; 2 g mastic."
+     ],
+     [
+      "Method",
+      "Poach the chicken with the aromatics for 35 minutes and keep the broth. Cook the rice in the broth for 20 minutes until soft, then stir in hot milk over 10 to 15 minutes until creamy. Roast the chicken at 220°C for 12 minutes."
+     ],
+     [
+      "Travel",
+      "Sets as it cools. Send 800 ml hot broth to loosen. Chicken in a separate tray."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Djej w Batata, Garlic-Lemon Chicken & Potatoes",
+    "url": "https://www.youtube.com/results?search_query=djej+w+batata+lebanese+chicken+potatoes+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "5.6 kg chicken thigh pieces; 2.8 kg potato wedges; 140 g crushed garlic; 275 ml lemon juice; 140 ml olive oil; 9 g paprika; 475 ml stock; coriander."
+     ],
+     [
+      "Method",
+      "Toss everything together. Roast at 200°C for 45 to 50 minutes, basting twice, to 75°C core."
+     ],
+     [
+      "Travel",
+      "Soft and juicy by design, so it holds well. Coriander on site."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Pak Choi & Mangetout with Garlic & Ginger",
+    "url": "https://www.youtube.com/results?search_query=stir+fried+pak+choi+garlic+ginger",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.9 kg pak choi; 1.4 kg mangetout; 60 g garlic; 60 g ginger; 60 ml light soy."
+     ],
+     [
+      "Method",
+      "Wok on high heat for 2 minutes."
+     ],
+     [
+      "Travel",
+      "Undercook and vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Charred Sweetcorn & Edamame with Chilli-Lime",
+    "url": "https://www.youtube.com/results?search_query=charred+corn+edamame+chilli+lime",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.9 kg sweetcorn; 1.5 kg edamame; chilli; 4 limes; coriander."
+     ],
+     [
+      "Method",
+      "Roast the corn at 240°C for 10 minutes. Toss with edamame, chilli and lime."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 1,
+  "d": 4,
+  "theme": "Spain",
+  "fuel": "Carb Load",
+  "allerg": "Allergens to label: fish, tree nuts (almonds), gluten (margoog dough).",
+  "menu": {
+   "Theme": "Spain",
+   "Soup": "Chickpea, Spinach & Smoked Paprika Soup",
+   "Chicken": "Garlic Chicken (Pollo al Ajillo)",
+   "Fish": "Seabream with Saffron, Peppers & Olives",
+   "Meat": "Smoked Paprika Beef Skewers with Mojo Verde",
+   "Starch": "Saffron Vegetable Baked Rice",
+   "Saudi dish": "Margoog",
+   "Middle Eastern dish": "Fasolia: White Bean & Beef Stew",
+   "Vegetable 1": "Roasted Red Peppers & Red Onion",
+   "Vegetable 2": "Spinach with Garlic, Raisins & Toasted Almonds"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Chickpea, Spinach & Smoked Paprika",
+    "url": "https://www.youtube.com/results?search_query=spanish+chickpea+spinach+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "3 kg cooked chickpeas; 1 kg spinach; 750 g onion; 100 g garlic; 1 kg tomato; 50 g smoked paprika; 20 g cumin; 6.2 L vegetable stock."
+     ],
+     [
+      "Method",
+      "Sweat onion, garlic and spices, add tomato, chickpeas and stock and simmer 20 minutes. Blend a third for body. Add spinach for the last 2 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Garlic Chicken (Pollo al Ajillo)",
+    "url": "https://www.youtube.com/results?search_query=pollo+al+ajillo+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 300 g sliced garlic; 200 ml olive oil; thyme; bay; 1 L chicken stock; 150 ml lemon juice; 150 g parsley."
+     ],
+     [
+      "Method",
+      "Roast the thighs at 230°C for 12 minutes. Turn the garlic golden in the oil, add stock, lemon and bay and reduce by a third. Pour over the chicken and finish at 180°C for 10 minutes."
+     ],
+     [
+      "Travel",
+      "Parsley on site."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Seabream with Saffron, Peppers & Olives",
+    "url": "https://www.youtube.com/results?search_query=baked+sea+bream+peppers+saffron+spanish",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabream fillets (60 x 150 g); 1.5 kg pepper strips; 600 g onion; 60 g garlic; 2 g saffron; 1.5 kg tomato; 200 g green olives; 500 ml fish stock."
+     ],
+     [
+      "Method",
+      "Stew peppers and onion 15 minutes. Add tomato, saffron and stock for 10 minutes. Lay the fillets on top and bake at 190°C for 8 minutes."
+     ],
+     [
+      "Travel",
+      "Fish stays on its pepper bed."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Smoked Paprika Beef Skewers with Mojo Verde",
+    "url": "https://www.youtube.com/results?search_query=mojo+verde+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg rump or sirloin in 3 cm cubes; 60 g smoked paprika; 30 g cumin; 120 g garlic; 225 ml olive oil; 120 ml red wine vinegar. Mojo: 450 g coriander; 160 g parsley; 90 g garlic; 15 g cumin; 450 ml olive oil; 120 ml vinegar; green chilli."
+     ],
+     [
+      "Method",
+      "Marinate 4 hours and skewer. Roast at 250°C for 6 to 8 minutes. Blend the mojo."
+     ],
+     [
+      "Travel",
+      "Mojo travels cold and is spooned over at service."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Saffron Vegetable Baked Rice",
+    "url": "https://www.youtube.com/results?search_query=vegetable+paella+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "1.4 kg short-grain rice; 1 g saffron; 475 g peppers; 275 g peas; 275 g green beans; 375 g tomato; 20 g smoked paprika; 3.1 L hot vegetable stock; 60 ml olive oil."
+     ],
+     [
+      "Method",
+      "Cook the vegetables and tomato down, toast the rice, add the saffron stock. Bake uncovered at 200°C for 18 to 20 minutes. Rest 5 minutes."
+     ],
+     [
+      "Travel",
+      "Lid tight. Do not stir."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Margoog",
+    "url": "https://www.youtube.com/results?search_query=saudi+margoog+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "3.7 kg lean lamb cubes; 600 g onion; 600 g tomato; 70 g tomato paste; 750 g courgette; 750 g pumpkin; 600 g carrot; 35 g baharat; 3 dried limes; 3.7 L stock. Dough: 750 g wholemeal flour, water and salt, rolled thin and cut in 8 cm squares."
+     ],
+     [
+      "Method",
+      "Brown the lamb with onion and spices. Add tomato and stock and simmer 60 minutes. Add vegetables for 15 minutes. Layer the dough squares into the simmering stew and cook 15 minutes until tender."
+     ],
+     [
+      "Travel",
+      "Excellent traveller. The dough thickens the sauce on the road."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Fasolia, White Bean & Beef Stew",
+    "url": "https://www.youtube.com/results?search_query=fasolia+white+bean+stew+with+meat+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "2.4 kg beef cubes; 2.8 kg cooked white beans; 475 g onion; 60 g garlic; 1.6 kg crushed tomato; 120 g tomato paste; 8 g cinnamon; 8 g cumin; 2 L stock; coriander."
+     ],
+     [
+      "Method",
+      "Brown the beef with onion and spices. Add tomato and stock and simmer 75 minutes. Add the beans for the last 30 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. Adds extra carbohydrate and protein."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Roasted Red Peppers & Red Onion",
+    "url": "https://www.youtube.com/results?search_query=roasted+red+peppers+and+onions+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.9 kg peppers; 1.5 kg red onion; 90 ml olive oil; garlic; thyme; splash of red wine vinegar."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 25 minutes. Finish with vinegar."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Spinach with Garlic, Raisins & Toasted Almonds",
+    "url": "https://www.youtube.com/results?search_query=catalan+spinach+raisins+pine+nuts+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.1 kg spinach; 80 g garlic; 140 g raisins; 140 g flaked almonds."
+     ],
+     [
+      "Method",
+      "Wilt in batches with garlic and raisins. Squeeze out excess water."
+     ],
+     [
+      "Travel",
+      "Almonds travel separately and are labelled."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 1,
+  "d": 5,
+  "theme": "Modern British",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, milk, mustard, gluten (crumb), celery.",
+  "menu": {
+   "Theme": "Modern British",
+   "Soup": "Carrot, Orange & Coriander Soup",
+   "Chicken": "Lemon & Thyme Roast Chicken with Light Gravy",
+   "Fish": "Herb & Lemon Crusted Kingfish",
+   "Meat": "Shepherd's Pie with Sweet Potato Top",
+   "Starch": "Olive Oil Crushed New Potatoes with Chives",
+   "Saudi dish": "Chicken Bukhari Rice",
+   "Middle Eastern dish": "Sheikh el Mahshi: Beef-Stuffed Aubergine",
+   "Vegetable 1": "Minted Peas & Braised Leeks",
+   "Vegetable 2": "Light Cauliflower Gratin"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Carrot, Orange & Coriander",
+    "url": "https://www.youtube.com/results?search_query=carrot+orange+coriander+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "5 kg carrots; 750 g onion; 50 g ground coriander; 6.2 L vegetable stock; juice and zest of 7 oranges; fresh coriander."
+     ],
+     [
+      "Method",
+      "Sweat, simmer 25 minutes, blend. Add the orange at the end."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Lemon & Thyme Roast Chicken with Light Gravy",
+    "url": "https://www.youtube.com/results?search_query=lemon+thyme+roast+chicken+thighs+gravy",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 7 lemons; 45 g thyme; 80 g garlic; 150 ml olive oil; 100 g salt. Gravy: 2.1 L brown chicken stock; roasting juices; 45 g cornflour."
+     ],
+     [
+      "Method",
+      "Marinate 4 hours. Roast at 220°C for 18 to 20 minutes. Deglaze the trays with stock, reduce and thicken lightly."
+     ],
+     [
+      "Travel",
+      "Gravy in its own container."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Herb & Lemon Crusted Kingfish",
+    "url": "https://www.youtube.com/results?search_query=herb+crusted+baked+fish+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg kingfish fillets (60 x 150 g); 400 g wholemeal breadcrumbs; 100 g parsley; 40 g dill; zest of 4 lemons; 80 ml olive oil; 80 g Dijon mustard."
+     ],
+     [
+      "Method",
+      "Brush the fish with mustard and press on the crumb. Bake at 210°C for 9 to 10 minutes."
+     ],
+     [
+      "Travel",
+      "Vent 3 minutes before lidding to keep the crust."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Shepherd's Pie with Sweet Potato Top",
+    "url": "https://www.youtube.com/results?search_query=shepherds+pie+sweet+potato+topping+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "10.5 kg lean lamb mince; 1.5 kg onion; 1.2 kg carrot; 750 g celery; 750 g peas; 225 g tomato paste; 2.2 L lamb stock; thyme. Top: 7.6 kg sweet potato and 3 kg potato mashed with 160 ml olive oil."
+     ],
+     [
+      "Method",
+      "Brown the mince and drain the fat. Add vegetables, paste and stock and simmer 30 minutes. Fill the trays, pipe the mash and bake at 200°C for 25 minutes."
+     ],
+     [
+      "Travel",
+      "The best traveller in the cycle. It holds heat for hours."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Olive Oil Crushed New Potatoes with Chives",
+    "url": "https://www.youtube.com/results?search_query=crushed+new+potatoes+olive+oil+chives",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.8 kg new potatoes; 190 ml extra virgin olive oil; chives."
+     ],
+     [
+      "Method",
+      "Boil 18 minutes. Crush lightly with the oil."
+     ],
+     [
+      "Travel",
+      "Chives on site."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Chicken Bukhari Rice",
+    "url": "https://www.youtube.com/results?search_query=bukhari+rice+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.7 kg basmati; 5 kg chicken pieces; 650 g onion; 650 g carrot in fine strips; 130 g tomato paste; 425 g tomato; 50 g bukhari spice; 250 g cooked chickpeas; 130 g raisins; 2.5 L stock."
+     ],
+     [
+      "Method",
+      "Brown onion and chicken with the spices, add paste, tomato and stock and simmer 25 minutes. Roast the chicken at 220°C for 10 minutes. Cook the rice in the broth with carrot and chickpeas for 18 minutes. Raisins on top."
+     ],
+     [
+      "Travel",
+      "Rice below, chicken on top, lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Sheikh el Mahshi, Beef-Stuffed Aubergine",
+    "url": "https://www.youtube.com/results?search_query=sheikh+el+mahshi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "3.9 kg small aubergines, halved; 2 kg lean beef mince; 500 g onion; 20 g seven-spice; 80 g pine nuts; 3 kg crushed tomato; 60 ml pomegranate molasses."
+     ],
+     [
+      "Method",
+      "Roast the aubergines at 220°C for 15 minutes. Brown the mince with onion and spice and fill the halves. Pour the tomato and molasses around and bake at 180°C for 30 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well. Contains pine nuts, so label it, or leave them out."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Minted Peas & Braised Leeks",
+    "url": "https://www.youtube.com/results?search_query=braised+leeks+and+peas+mint",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2 kg leeks; 2 kg peas; 400 ml vegetable stock; mint."
+     ],
+     [
+      "Method",
+      "Soften the leeks in the stock for 8 minutes. Add peas for 2 minutes."
+     ],
+     [
+      "Travel",
+      "Mint on site."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Light Cauliflower Gratin",
+    "url": "https://www.youtube.com/results?search_query=healthy+cauliflower+cheese+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.8 kg cauliflower; 1.4 L skimmed milk; 60 g cornflour; 190 g reduced-fat mature cheddar; 20 g Dijon; nutmeg; 45 g parmesan."
+     ],
+     [
+      "Method",
+      "Steam the cauliflower 5 minutes. Thicken the milk with cornflour, add cheese and mustard. Combine and bake at 200°C for 15 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 1,
+  "d": 6,
+  "theme": "Caribbean",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, soy and gluten (soy sauce in the jerk and stew).",
+  "menu": {
+   "Theme": "Caribbean",
+   "Soup": "Pumpkin & Coconut Soup",
+   "Chicken": "Jerk Roast Chicken",
+   "Fish": "Baked Red Snapper Escovitch",
+   "Meat": "Jamaican Beef & Butter Bean Stew",
+   "Starch": "Baked Plantain & Sweet Potato with Lime",
+   "Saudi dish": "Chicken Mandi",
+   "Middle Eastern dish": "Yakhnet Batata: Potato & Beef Stew",
+   "Vegetable 1": "Callaloo-Style Garlic Greens",
+   "Vegetable 2": "Steamed Cabbage & Carrot"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Pumpkin & Coconut",
+    "url": "https://www.youtube.com/results?search_query=caribbean+pumpkin+coconut+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "4.5 kg pumpkin; 650 g onion; 90 g garlic; 70 g ginger; thyme; pinch of allspice; 2.2 L light coconut milk; 4.5 L vegetable stock."
+     ],
+     [
+      "Method",
+      "Sweat onion, garlic and ginger. Add pumpkin, thyme and stock, simmer 25 minutes and blend with the coconut milk."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Jerk Roast Chicken",
+    "url": "https://www.youtube.com/results?search_query=jerk+chicken+oven+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 300 g spring onion; 100 g garlic; 60 g ginger; 3 scotch bonnet chillies, to taste; 35 g allspice; 15 g thyme; 10 g cinnamon; 150 ml light soy; 150 ml lime juice; 80 g honey; 100 ml olive oil."
+     ],
+     [
+      "Method",
+      "Blend and marinate 24 hours. Roast at 220°C for 18 to 20 minutes to 75°C."
+     ],
+     [
+      "Travel",
+      "Pack with the tray juices. Keep the heat moderate for the whole squad and send extra chilli sauce on the side."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Baked Red Snapper Escovitch",
+    "url": "https://www.youtube.com/results?search_query=escovitch+fish+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg red snapper fillets (60 x 150 g); Pickle: 800 g onion; 800 g peppers; 500 g carrot strips; 400 ml vinegar; 200 ml water; 40 g sugar; 10 allspice berries; chilli."
+     ],
+     [
+      "Method",
+      "Season the fillets with allspice, salt and pepper and bake at 210°C for 8 minutes, in place of frying. Simmer the pickle 3 minutes."
+     ],
+     [
+      "Travel",
+      "Pickle travels in its own container and is spooned over on site."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Jamaican Beef & Butter Bean Stew",
+    "url": "https://www.youtube.com/results?search_query=jamaican+stew+beef+butter+beans+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck; 1.5 kg onion; 120 g garlic; thyme; 30 g allspice; 160 ml light soy; 160 g tomato paste; 4.4 L stock; 900 g carrot; 1.8 kg cooked butter beans."
+     ],
+     [
+      "Method",
+      "Brown the beef, add the rest and braise at 160°C for 2 hours 30. Beans go in for the last 30 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Baked Plantain & Sweet Potato with Lime",
+    "url": "https://www.youtube.com/results?search_query=baked+plantain+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "2.9 kg ripe plantain; 2.9 kg sweet potato; 110 ml olive oil; 6 limes."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 25 minutes."
+     ],
+     [
+      "Travel",
+      "Vent before lidding. Lime on site."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Chicken Mandi",
+    "url": "https://www.youtube.com/results?search_query=chicken+mandi+oven+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "5.9 kg chicken quarters; 50 g mandi spice; 1 g saffron; 2 kg basmati; 600 g onion; 3 L hot stock."
+     ],
+     [
+      "Method",
+      "Put rice, onion and stock in deep trays. Set the rubbed chicken on a rack above and roast at 180°C for 50 to 60 minutes so the juices drip into the rice. Smoke with one hot coal under the lid for 5 minutes."
+     ],
+     [
+      "Travel",
+      "Chicken on the rice, lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Yakhnet Batata, Potato & Beef Stew",
+    "url": "https://www.youtube.com/results?search_query=yakhnet+batata+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "2.5 kg beef cubes; 2.5 kg potato chunks; 500 g onion; 70 g garlic; 1.7 kg tomato; 80 g tomato paste; 15 g seven-spice; 80 g coriander; 2.1 L stock."
+     ],
+     [
+      "Method",
+      "Braise the beef with onion, tomato and stock for 75 minutes. Add the potatoes for 25 minutes. Fry garlic and coriander for 1 minute and stir in."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Callaloo-Style Garlic Greens",
+    "url": "https://www.youtube.com/results?search_query=jamaican+callaloo+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "3.7 kg spinach and kale; 375 g onion; 50 g garlic; 375 g tomato; thyme."
+     ],
+     [
+      "Method",
+      "Soften onion, garlic and tomato, then wilt the greens for 6 to 8 minutes."
+     ],
+     [
+      "Travel",
+      "Braised, so nothing to lose."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Steamed Cabbage & Carrot",
+    "url": "https://www.youtube.com/results?search_query=jamaican+steamed+cabbage+and+carrot",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "3 kg cabbage; 1.5 kg carrot; thyme; 45 ml olive oil."
+     ],
+     [
+      "Method",
+      "Steam-sauté for 6 minutes."
+     ],
+     [
+      "Travel",
+      "Cook to 80% and vent before lidding."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 1,
+  "d": 7,
+  "theme": "Iraq",
+  "fuel": "Recovery",
+  "allerg": "Allergens to label: fish, gluten (vermicelli), tree nuts (lamb garnish).",
+  "menu": {
+   "Theme": "Iraq",
+   "Soup": "Lentil & Noodle Soup with Dried Lime",
+   "Chicken": "Sumac & Onion Roast Chicken",
+   "Fish": "Masgouf-Style Seabass",
+   "Meat": "Quzi-Spiced Slow-Roast Lamb Shoulder",
+   "Starch": "Dried Lime & Turmeric Roast Potatoes",
+   "Saudi dish": "Chicken Madfoon",
+   "Middle Eastern dish": "Tepsi Baytinijan",
+   "Vegetable 1": "Beetroot with Pomegranate & Dill",
+   "Vegetable 2": "Turnips & Carrots with Date Syrup"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Lentil & Noodle with Dried Lime",
+    "url": "https://www.youtube.com/results?search_query=iraqi+lentil+soup+shorbat+adas+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "1.3 kg red lentils; 400 g vermicelli; 800 g onion; 5 dried limes, pierced; 25 g cumin; 15 g turmeric; 9.3 L stock; lemon."
+     ],
+     [
+      "Method",
+      "Simmer lentils, onion, spices and limes for 25 minutes. Add the vermicelli for 5 minutes."
+     ],
+     [
+      "Travel",
+      "Thickens. Send 1.3 L hot stock."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Sumac & Onion Roast Chicken",
+    "url": "https://www.youtube.com/results?search_query=sumac+chicken+onions+roast+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 45 g sumac; 15 g baharat; 100 g garlic; 200 ml lemon juice; 100 ml olive oil; 90 g salt; 1.5 kg sliced red onion."
+     ],
+     [
+      "Method",
+      "Marinate 12 hours. Roast on the bed of onions at 230°C for 18 minutes."
+     ],
+     [
+      "Travel",
+      "Pack with the onions and juices."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Masgouf-Style Seabass",
+    "url": "https://www.youtube.com/results?search_query=masgouf+iraqi+fish+oven+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabass fillets (60 x 150 g); 160 g tamarind paste; 400 g grated tomato; 60 g garlic; 10 g turmeric; 10 g curry powder; 100 ml lemon juice; 80 ml olive oil."
+     ],
+     [
+      "Method",
+      "Brush the glaze over the fillets. Roast at 230°C for 8 to 9 minutes until the edges char."
+     ],
+     [
+      "Travel",
+      "The glaze protects the fish. One layer."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Quzi-Spiced Slow-Roast Lamb Shoulder",
+    "url": "https://www.youtube.com/results?search_query=iraqi+quzi+lamb+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg lamb shoulder on the bone; 60 g baharat; 15 g cardamom; 15 g cinnamon; 8 g turmeric; 160 g garlic; 120 g salt; 1.5 L stock; 160 g almonds; 160 g raisins."
+     ],
+     [
+      "Method",
+      "Rub the lamb. Roast covered with the stock at 150°C for 4 hours 30, then uncovered at 220°C for 15 minutes."
+     ],
+     [
+      "Travel",
+      "Keep covered in its juices. Almonds and raisins separate."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Dried Lime & Turmeric Roast Potatoes",
+    "url": "https://www.youtube.com/results?search_query=turmeric+roast+potatoes+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.8 kg potatoes; 170 ml olive oil; 20 g turmeric; 30 g ground dried lime."
+     ],
+     [
+      "Method",
+      "Parboil 8 minutes. Toss with oil and spices and roast at 220°C for 35 minutes."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Chicken Madfoon",
+    "url": "https://www.youtube.com/results?search_query=chicken+madfoon+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "5.9 kg chicken pieces; 60 g spice mix (cumin, coriander, cardamom, black pepper, turmeric, cinnamon); 80 g garlic; 2 kg basmati, soaked; 600 g onion; 2.9 L hot stock."
+     ],
+     [
+      "Method",
+      "Put rice, onion and stock in deep trays with the rubbed chicken on top. Seal tightly with parchment and foil and bake at 170°C for 90 minutes."
+     ],
+     [
+      "Travel",
+      "Travels sealed and is opened at service. One of the best travellers in the cycle."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Tepsi Baytinijan",
+    "url": "https://www.youtube.com/results?search_query=tepsi+baytinijan+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "2 kg aubergine slices, roasted; 1.3 kg potato slices, parboiled; 2 kg lean beef mince shaped into patties with onion, parsley and baharat; 650 g onion rings; 650 g peppers; 2 kg crushed tomato; 70 ml pomegranate molasses; 650 ml stock."
+     ],
+     [
+      "Method",
+      "Colour the patties at 220°C for 8 minutes. Layer everything in deep trays, pour the sauce over and bake at 190°C for 45 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. Baked in its travel tray."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Beetroot with Pomegranate & Dill",
+    "url": "https://www.youtube.com/results?search_query=roasted+beetroot+pomegranate+molasses+dill",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg beetroot wedges; 70 ml olive oil; 60 ml pomegranate molasses; dill."
+     ],
+     [
+      "Method",
+      "Roast covered at 220°C for 40 minutes. Dress with the molasses."
+     ],
+     [
+      "Travel",
+      "Holds well. Dill on site."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Turnips & Carrots with Date Syrup",
+    "url": "https://www.youtube.com/results?search_query=roasted+turnips+and+carrots+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.2 kg turnips; 2.2 kg carrots; 90 ml olive oil; 60 g date syrup."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 30 minutes. Date syrup for the last 5 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 2,
+  "d": 1,
+  "theme": "Morocco",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, tree nuts (almonds), gluten (couscous), sesame (za'atar).",
+  "menu": {
+   "Theme": "Morocco",
+   "Soup": "Bissara: Split Fava Bean & Cumin Soup",
+   "Chicken": "Chicken Tagine with Preserved Lemon & Olives",
+   "Fish": "Chermoula Baked Seabass",
+   "Meat": "Beef Tagine with Apricots & Almonds",
+   "Starch": "Herbed Couscous with Chickpeas",
+   "Saudi dish": "Lamb Mandi",
+   "Middle Eastern dish": "Kibbeh bil Sanieh: Baked Kibbeh",
+   "Vegetable 1": "Roasted Courgettes with Za'atar & Lemon",
+   "Vegetable 2": "Taktouka: Slow-Cooked Peppers & Tomato"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Bissara, Split Fava Bean & Cumin",
+    "url": "https://www.youtube.com/results?search_query=moroccan+bissara+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "2.6 kg dried split fava beans; 200 g garlic; 50 g cumin; 25 g paprika; 9 L water; 150 ml olive oil; lemon."
+     ],
+     [
+      "Method",
+      "Simmer beans and garlic 45 to 50 minutes until collapsed. Blend smooth. Finish with cumin, paprika, oil and lemon."
+     ],
+     [
+      "Travel",
+      "Thickens. Send 1.3 L hot water or stock."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Chicken Tagine with Preserved Lemon & Green Olives",
+    "url": "https://www.youtube.com/results?search_query=chicken+tagine+preserved+lemon+olives+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 1.2 kg grated onion; 80 g garlic; 15 g ground ginger; 15 g turmeric; 2 g saffron; 3 preserved lemons, rind sliced; 375 g green olives; 1.5 L chicken stock; coriander; parsley."
+     ],
+     [
+      "Method",
+      "Marinate the chicken with the spices for 4 hours. Sweat the onions, add chicken and stock and braise covered at 170°C for 40 minutes. Add lemon and olives for the last 10 minutes."
+     ],
+     [
+      "Travel",
+      "Sits in its sauce. Herbs on site."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Chermoula Baked Seabass",
+    "url": "https://www.youtube.com/results?search_query=chermoula+baked+fish+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabass fillets (60 x 150 g); 200 g coriander; 100 g parsley; 80 g garlic; 30 g cumin; 30 g paprika; 10 g chilli; 200 ml lemon juice; 250 ml olive oil."
+     ],
+     [
+      "Method",
+      "Blend the chermoula. Coat the fillets with two-thirds for 1 hour. Bake at 200°C for 8 minutes."
+     ],
+     [
+      "Travel",
+      "The remaining chermoula travels cold as the sauce."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Beef Tagine with Apricots & Almonds",
+    "url": "https://www.youtube.com/results?search_query=beef+tagine+apricots+almonds+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck in 4 cm pieces; 1.8 kg onion; 60 g ras el hanout; 30 g ginger; 15 g cinnamon; 750 g dried apricots; 120 g honey; 4.4 L stock; 225 g toasted almonds."
+     ],
+     [
+      "Method",
+      "Brown the beef, add onions, spices and stock. Braise at 160°C for 2 hours 30. Add apricots and honey for the last 30 minutes."
+     ],
+     [
+      "Travel",
+      "Almonds separate and labelled."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Herbed Couscous with Chickpeas",
+    "url": "https://www.youtube.com/results?search_query=herbed+couscous+chickpeas+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "2.4 kg couscous; 2.6 L hot vegetable stock; 700 g cooked chickpeas; 70 ml olive oil; parsley; mint; lemon zest."
+     ],
+     [
+      "Method",
+      "Pour the stock over, cover 8 minutes, fluff with a fork and the oil. Fold in chickpeas."
+     ],
+     [
+      "Travel",
+      "Fluff again on arrival. Herbs on site."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Lamb Mandi, Oven Method",
+    "url": "https://www.youtube.com/results?search_query=lamb+mandi+oven+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "5.9 kg lamb shoulder or leg on the bone; 60 g mandi spice; 1 g saffron; 2 kg basmati; 600 g onion; 3 L stock."
+     ],
+     [
+      "Method",
+      "Rub the lamb. Roast covered on a rack over a tray of water at 160°C for 3 hours until tender. Cook the rice in stock plus the lamb drippings for 18 minutes. For the smoke, set a foil cup with one hot coal and a drop of oil in the rice tray and lid it for 5 minutes."
+     ],
+     [
+      "Travel",
+      "Lamb on top of the rice, lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Kibbeh bil Sanieh, Baked Kibbeh",
+    "url": "https://www.youtube.com/results?search_query=kibbeh+bil+sanieh+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "Shell: 1.8 kg fine bulgur, soaked; 2.8 kg very lean beef mince; 450 g onion; 20 g seven-spice; 9 g cumin, blended to a paste. Filling: 1.4 kg mince; 550 g onion; 15 g seven-spice; 90 g pine nuts."
+     ],
+     [
+      "Method",
+      "Press half the shell into oiled trays, spread the cooked filling, top with the rest of the shell. Score into diamonds, brush with 60 ml olive oil and bake at 200°C for 35 to 40 minutes."
+     ],
+     [
+      "Travel",
+      "Vent before lidding and cut on site. Contains gluten and pine nuts."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Roasted Courgettes with Za'atar & Lemon",
+    "url": "https://www.youtube.com/results?search_query=roasted+courgette+zaatar+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg courgette batons; 100 ml olive oil; 30 g za'atar; lemon."
+     ],
+     [
+      "Method",
+      "Roast at 230°C for 12 to 15 minutes. Za'atar and lemon after roasting."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Taktouka, Slow-Cooked Peppers & Tomato",
+    "url": "https://www.youtube.com/results?search_query=taktouka+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.1 kg roasted peeled peppers; 2.1 kg tomatoes; 90 g garlic; 20 g paprika; 15 g cumin; 90 ml olive oil."
+     ],
+     [
+      "Method",
+      "Cook everything down for 25 minutes to a thick stew."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 2,
+  "d": 2,
+  "theme": "Greece",
+  "fuel": "Carb Load",
+  "allerg": "Allergens to label: fish, egg (soup), gluten (orzo), tree nuts (kabli garnish).",
+  "menu": {
+   "Theme": "Greece",
+   "Soup": "Avgolemono: Chicken, Lemon & Rice Soup",
+   "Chicken": "Giouvetsi: Chicken Baked with Orzo & Tomato",
+   "Fish": "Red Snapper Plaki",
+   "Meat": "Beef Stifado",
+   "Starch": "Lemon & Oregano Roast Potatoes",
+   "Saudi dish": "Kabli Rice with Lamb",
+   "Middle Eastern dish": "Maghmour: Aubergine & Chickpea Stew",
+   "Vegetable 1": "Gigantes: Baked Butter Beans in Tomato & Dill",
+   "Vegetable 2": "Horta: Wilted Greens with Lemon & Olive Oil"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Avgolemono, Chicken, Lemon & Rice",
+    "url": "https://www.youtube.com/results?search_query=avgolemono+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "8.6 L chicken stock; 550 g rice; 1.4 kg shredded chicken; 17 eggs; 550 ml lemon juice."
+     ],
+     [
+      "Method",
+      "Cook the rice in the stock for 15 minutes and add the chicken. Whisk eggs and lemon, temper with 1.4 L hot broth, then stir into the pot off the boil."
+     ],
+     [
+      "Travel",
+      "Dispatch at 75 to 80°C. Never reboil on site or it splits."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Giouvetsi, Chicken Baked with Orzo & Tomato",
+    "url": "https://www.youtube.com/results?search_query=chicken+giouvetsi+orzo+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 2.1 kg orzo; 800 g onion; 60 g garlic; 2.6 kg crushed tomato; 100 g tomato paste; 10 g cinnamon; 15 g oregano; 4.5 L hot chicken stock."
+     ],
+     [
+      "Method",
+      "Colour the thighs at 230°C for 10 minutes. Sweat onion, add tomato and stock. In deep trays combine orzo and sauce with the chicken on top. Bake covered at 180°C for 25 minutes, then uncovered for 10."
+     ],
+     [
+      "Travel",
+      "Orzo keeps absorbing. Leave it slightly loose and send 1 L hot stock."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Red Snapper Plaki",
+    "url": "https://www.youtube.com/results?search_query=greek+fish+plaki+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg red snapper fillets (60 x 150 g); 1.5 kg sliced onion; 80 g garlic; 2 kg tomatoes; 160 ml olive oil; 100 g parsley; 10 g oregano; lemon."
+     ],
+     [
+      "Method",
+      "Soften the onions for 15 minutes, add tomato for 10. Lay the fillets in trays, sauce over, and bake at 190°C for 10 minutes."
+     ],
+     [
+      "Travel",
+      "Sits in its sauce."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Beef Stifado",
+    "url": "https://www.youtube.com/results?search_query=beef+stifado+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck; 4.4 kg small shallots; 120 g garlic; 225 g tomato paste; 2.2 kg tomato; 225 ml red wine vinegar; 4 cinnamon sticks; 12 cloves; 6 bay leaves; 3.8 L stock."
+     ],
+     [
+      "Method",
+      "Brown the beef and the shallots. Add everything else and braise at 160°C for 2 hours 30 to 3 hours."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Lemon & Oregano Roast Potatoes",
+    "url": "https://www.youtube.com/results?search_query=greek+lemon+potatoes+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "4.7 kg potato wedges; 225 ml lemon juice; 160 ml olive oil; 800 ml stock; 25 g oregano; 60 g garlic."
+     ],
+     [
+      "Method",
+      "Roast in the liquid at 200°C for 50 to 60 minutes, turning, until it is absorbed and the edges are golden."
+     ],
+     [
+      "Travel",
+      "These are soft by design, so they travel perfectly."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Kabli Rice with Lamb",
+    "url": "https://www.youtube.com/results?search_query=kabli+rice+saudi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.9 kg basmati; 4.8 kg lamb leg cubes; 750 g onion; 950 g carrot in fine strips; 140 g raisins; 100 g almonds; 40 g kabli spice (cumin, cardamom, cinnamon, clove, black pepper); orange zest; 2.9 L lamb broth."
+     ],
+     [
+      "Method",
+      "Simmer the lamb with onion and spices for 75 minutes. Cook the rice in the strained broth. Soften carrot and raisins in 30 ml olive oil with cardamom and orange zest and scatter on top."
+     ],
+     [
+      "Travel",
+      "Almonds separate and labelled."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Maghmour, Aubergine & Chickpea Stew",
+    "url": "https://www.youtube.com/results?search_query=maghmour+lebanese+moussaka+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "4.1 kg aubergine cubes; 1.6 kg cooked chickpeas; 2.7 kg tomato; 800 g onion; 110 g garlic; 15 g dried mint; 110 ml olive oil."
+     ],
+     [
+      "Method",
+      "Roast the aubergine at 230°C for 15 minutes. Soften onion and garlic, add tomato and chickpeas, fold in the aubergine and stew 25 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well, hot or warm. A meat-free option with plant protein."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Gigantes, Baked Butter Beans in Tomato & Dill",
+    "url": "https://www.youtube.com/results?search_query=gigantes+plaki+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.3 kg cooked butter beans; 1.7 kg tomato; 450 g onion; dill; 70 ml olive oil."
+     ],
+     [
+      "Method",
+      "Combine and bake at 180°C for 40 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well. Extra carbohydrate and plant protein for the day."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Horta, Wilted Greens with Lemon & Olive Oil",
+    "url": "https://www.youtube.com/results?search_query=greek+horta+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.2 kg chard, spinach and kale; 110 ml extra virgin olive oil; 4 lemons."
+     ],
+     [
+      "Method",
+      "Blanch 2 to 3 minutes and drain very well."
+     ],
+     [
+      "Travel",
+      "Dress with oil and lemon on site so the greens stay bright."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 2,
+  "d": 3,
+  "theme": "India",
+  "fuel": "Recovery",
+  "allerg": "Allergens to label: fish, milk (yogurt, ghee), mustard, gluten (harees wheat).",
+  "menu": {
+   "Theme": "India",
+   "Soup": "Tomato Shorba",
+   "Chicken": "Chicken Saag",
+   "Fish": "Goan Kingfish Curry",
+   "Meat": "Lamb Rogan Josh",
+   "Starch": "Cumin Pilau Rice",
+   "Saudi dish": "Harees",
+   "Middle Eastern dish": "Mahshi Malfouf: Stuffed Cabbage Rolls",
+   "Vegetable 1": "Tarka Dal",
+   "Vegetable 2": "Cumin-Roasted Cauliflower & Peas"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Tomato Shorba",
+    "url": "https://www.youtube.com/results?search_query=tomato+shorba+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "6.3 kg tomatoes; 500 g onion; 80 g ginger; 80 g garlic; 25 g cumin seeds; 15 g turmeric; 25 g ground coriander; 5 L vegetable stock."
+     ],
+     [
+      "Method",
+      "Simmer 25 minutes, blend and strain. Sizzle the cumin seeds in 50 ml olive oil and stir in."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Chicken Saag",
+    "url": "https://www.youtube.com/results?search_query=chicken+saag+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 3.1 kg spinach, blanched and puréed; 1 kg onion; 100 g ginger-garlic paste; 1 kg tomato; 35 g garam masala; 15 g cumin; 15 g turmeric; 500 g low-fat yogurt."
+     ],
+     [
+      "Method",
+      "Marinate the chicken in yogurt and turmeric for 2 hours and colour at 230°C for 10 minutes. Cook the onion golden, add paste, spices and tomato for 10 minutes, then the spinach. Add the chicken and simmer 15 minutes."
+     ],
+     [
+      "Travel",
+      "Sits in its sauce."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Goan Kingfish Curry",
+    "url": "https://www.youtube.com/results?search_query=goan+fish+curry+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg kingfish fillets (60 x 150 g); 600 g onion; 60 g garlic; 60 g ginger; 30 g Kashmiri chilli; 20 g ground coriander; 10 g turmeric; 80 g tamarind paste; 2 L light coconut milk; 1 kg tomato; 10 g mustard seeds; curry leaves."
+     ],
+     [
+      "Method",
+      "Build the sauce and simmer 20 minutes. Poach the fish in the sauce for 6 to 8 minutes to 63°C."
+     ],
+     [
+      "Travel",
+      "Firm fish in sauce travels very well."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Lamb Rogan Josh",
+    "url": "https://www.youtube.com/results?search_query=lamb+rogan+josh+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg lean lamb leg cubes; 1.8 kg onion; 180 g ginger-garlic paste; 60 g Kashmiri chilli; 30 g ground coriander; 15 g cardamom; cinnamon; bay; 900 g yogurt; 1.5 kg tomato; 3 L stock."
+     ],
+     [
+      "Method",
+      "Brown the lamb. Cook the onions deep golden, add spices, then the yogurt a spoon at a time. Braise at 160°C for 2 hours."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Cumin Pilau Rice",
+    "url": "https://www.youtube.com/results?search_query=jeera+rice+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "2.2 kg basmati; 20 g cumin seeds; 2 bay leaves; 7 cardamom pods; 325 g onion; 3.4 L water; 45 ml olive oil."
+     ],
+     [
+      "Method",
+      "Toast the cumin, soften the onion, add rice and water. Cover 15 minutes, rest 10."
+     ],
+     [
+      "Travel",
+      "Lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Harees",
+    "url": "https://www.youtube.com/results?search_query=harees+recipe+saudi",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.8 kg harees wheat, soaked overnight; 3.6 kg boneless chicken or lamb; 6 L water; 2 cinnamon sticks; 10 g cumin; 70 g ghee."
+     ],
+     [
+      "Method",
+      "Simmer wheat and meat together on low for 3 hours, or 60 minutes under pressure, until collapsing. Remove the cinnamon and beat hard to a smooth, stretchy porridge. Ghee and ground cinnamon on top."
+     ],
+     [
+      "Travel",
+      "Sets firm. Send 1.2 L hot stock and beat it in on arrival."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Mahshi Malfouf, Stuffed Cabbage Rolls",
+    "url": "https://www.youtube.com/results?search_query=malfouf+mahshi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "3.8 kg cabbage leaves, blanched; 1.5 kg lean beef mince; 1 kg short-grain rice; 25 g seven-spice; 190 g whole garlic cloves; 25 g dried mint; 375 ml lemon juice; 2.5 L stock."
+     ],
+     [
+      "Method",
+      "Roll thin cigars. Pack tightly in deep trays with the garlic, pour over stock, lemon and mint, weight down and bake covered at 180°C for 60 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. Travels in its cooking liquor."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Tarka Dal",
+    "url": "https://www.youtube.com/results?search_query=tarka+dal+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "1 kg red lentils; 3.1 L water; 7 g turmeric; 275 g tomato. Tarka: 20 ml olive oil; 10 g cumin seeds; 40 g garlic; 20 g ginger; 3 dried chillies."
+     ],
+     [
+      "Method",
+      "Simmer the lentils 25 minutes. Fry the tarka until the garlic is golden and stir through."
+     ],
+     [
+      "Travel",
+      "Thickens. Loosen with hot water."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Cumin-Roasted Cauliflower & Peas",
+    "url": "https://www.youtube.com/results?search_query=roasted+cauliflower+cumin+turmeric+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "3.6 kg cauliflower; 750 g peas; 20 g cumin; 10 g turmeric; 90 ml olive oil."
+     ],
+     [
+      "Method",
+      "Roast the cauliflower at 230°C for 18 minutes. Fold in the peas at the end."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 2,
+  "d": 4,
+  "theme": "Mexico",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, gluten (matazeez dough; check tortillas).",
+  "menu": {
+   "Theme": "Mexico",
+   "Soup": "Chicken Tortilla Soup",
+   "Chicken": "Chicken Tinga",
+   "Fish": "Citrus & Achiote Baked Hammour",
+   "Meat": "Beef Barbacoa",
+   "Starch": "Mexican Red Rice with Black Beans",
+   "Saudi dish": "Matazeez",
+   "Middle Eastern dish": "Chicken with Freekeh",
+   "Vegetable 1": "Roasted Butternut with Chilli & Pumpkin Seeds",
+   "Vegetable 2": "Lime-Charred Cabbage"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Chicken Tortilla Soup",
+    "url": "https://www.youtube.com/results?search_query=chicken+tortilla+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "1.9 kg tomato; 700 g onion; 90 g garlic; 45 g chipotle paste; 25 g cumin; 7.1 L chicken stock; 1.4 kg shredded chicken; 700 g baked corn tortilla strips; lime; coriander."
+     ],
+     [
+      "Method",
+      "Roast tomato, onion and garlic and blend with the chipotle. Fry the paste 5 minutes, add stock, simmer 20 minutes, add chicken."
+     ],
+     [
+      "Travel",
+      "Tortilla strips, lime and coriander travel dry and go on at the buffet."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Chicken Tinga",
+    "url": "https://www.youtube.com/results?search_query=chicken+tinga+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 1.5 kg sliced onion; 80 g garlic; 3.1 kg crushed tomato; 120 g chipotle in adobo, to taste; 15 g oregano; 10 g cumin; 1 L stock."
+     ],
+     [
+      "Method",
+      "Roast the thighs to 75°C and shred coarsely. Soften the onions, add tomato and chipotle for 15 minutes. Fold in the chicken and simmer 10 minutes."
+     ],
+     [
+      "Travel",
+      "Shredded in sauce, so it cannot dry out."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Citrus & Achiote Baked Hammour",
+    "url": "https://www.youtube.com/results?search_query=achiote+fish+recipe+pescado+pibil",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg hammour fillets (60 x 150 g); 160 g achiote paste; 300 ml orange juice; 100 ml lime juice; 60 g garlic; 10 g cumin; 10 g oregano; 500 g pickled red onion."
+     ],
+     [
+      "Method",
+      "Marinate 1 hour only, as citrus cures the flesh. Bake at 200°C for 9 minutes."
+     ],
+     [
+      "Travel",
+      "Pickled onion travels cold."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Beef Barbacoa",
+    "url": "https://www.youtube.com/results?search_query=beef+barbacoa+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck in large pieces; 160 g chipotle in adobo; 120 g garlic; 30 g cumin; 15 g oregano; 4 g ground cloves; 225 ml cider vinegar; 160 ml lime juice; 2.2 L beef stock; 6 bay leaves."
+     ],
+     [
+      "Method",
+      "Blend the marinade, sear the beef and braise covered at 150°C for 4 hours. Shred and moisten with the skimmed juices."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Mexican Red Rice with Black Beans",
+    "url": "https://www.youtube.com/results?search_query=mexican+red+rice+arroz+rojo+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "1.7 kg long-grain rice; 650 g tomato blended with 225 g onion and 35 g garlic; 2.7 L stock; 900 g cooked black beans; 45 ml olive oil."
+     ],
+     [
+      "Method",
+      "Toast the rice in the oil until golden. Add the tomato purée for 3 minutes, then the stock. Cover 18 minutes. Fold in the beans."
+     ],
+     [
+      "Travel",
+      "Lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Matazeez",
+    "url": "https://www.youtube.com/results?search_query=matazeez+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "3.5 kg lamb or beef cubes; 550 g onion; 700 g tomato; 80 g tomato paste; 700 g courgette; 550 g carrot; 550 g pumpkin; 35 g baharat; 3 dried limes; 3.5 L stock. Dumplings: 700 g wholemeal flour, 400 ml water, 7 g salt, pressed into thin 5 cm discs."
+     ],
+     [
+      "Method",
+      "Brown the meat with onion and spices, add tomato and stock and simmer 60 minutes. Add vegetables for 15 minutes, then drop in the dough discs for the last 15 minutes."
+     ],
+     [
+      "Travel",
+      "Excellent traveller."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Chicken with Freekeh",
+    "url": "https://www.youtube.com/results?search_query=chicken+freekeh+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "1.7 kg freekeh, rinsed; 4.2 kg chicken pieces; 500 g onion; 15 g allspice; 8 g cinnamon; 3 L chicken broth; 80 g toasted almonds."
+     ],
+     [
+      "Method",
+      "Poach the chicken 35 minutes, then roast at 220°C for 10 minutes. Cook the freekeh in the broth with onion and spices for 35 to 40 minutes."
+     ],
+     [
+      "Travel",
+      "Freekeh below, chicken on top. Almonds separate. Contains gluten."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Roasted Butternut with Chilli & Pumpkin Seeds",
+    "url": "https://www.youtube.com/results?search_query=roasted+butternut+squash+chilli+pumpkin+seeds",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg butternut; 90 ml olive oil; 7 g chilli flakes; 90 g pumpkin seeds; lime."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 25 minutes."
+     ],
+     [
+      "Travel",
+      "Seeds and lime on site."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Lime-Charred Cabbage",
+    "url": "https://www.youtube.com/results?search_query=charred+cabbage+wedges+lime+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg cabbage wedges; 60 ml olive oil; 4 limes; coriander."
+     ],
+     [
+      "Method",
+      "Roast at 240°C for 15 to 18 minutes until the edges char."
+     ],
+     [
+      "Travel",
+      "Dress with lime and coriander on site."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 2,
+  "d": 5,
+  "theme": "Turkey",
+  "fuel": "Light",
+  "allerg": "Allergens to label: fish, milk (yogurt), gluten (bulgur).",
+  "menu": {
+   "Theme": "Turkey",
+   "Soup": "Ezogelin: Lentil, Bulgur & Mint Soup",
+   "Chicken": "Aleppo Pepper & Honey Roast Chicken",
+   "Fish": "Seabream Baked with Lemon, Bay & Onion",
+   "Meat": "Tas Kebabı: Braised Beef & Peppers",
+   "Starch": "Bulgur Pilaf with Tomato & Peppers",
+   "Saudi dish": "Lamb Haneeth",
+   "Middle Eastern dish": "Kofta bil Tahini",
+   "Vegetable 1": "Baked Aubergine with Tomato & Onion",
+   "Vegetable 2": "Chard & Spinach with Garlic"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Ezogelin, Lentil, Bulgur & Mint",
+    "url": "https://www.youtube.com/results?search_query=ezogelin+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "1.3 kg red lentils; 400 g fine bulgur; 800 g onion; 200 g tomato paste; 100 g pepper paste; 25 g dried mint; 25 g Aleppo pepper; 9.2 L stock; lemon."
+     ],
+     [
+      "Method",
+      "Simmer 30 minutes. Bloom the mint and Aleppo pepper in 50 ml olive oil and stir in."
+     ],
+     [
+      "Travel",
+      "Lemon wedges on site."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Aleppo Pepper & Honey Roast Chicken",
+    "url": "https://www.youtube.com/results?search_query=turkish+roast+chicken+pul+biber+yogurt+marinade",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 60 g Aleppo pepper (pul biber); 500 g yogurt; 80 g garlic; 100 g tomato paste; 100 g honey; 150 ml lemon juice; 15 g cumin; 100 g salt."
+     ],
+     [
+      "Method",
+      "Marinate 12 hours. Roast at 230°C for 16 to 18 minutes."
+     ],
+     [
+      "Travel",
+      "Pack with the tray juices."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Seabream Baked with Lemon, Bay & Onion",
+    "url": "https://www.youtube.com/results?search_query=turkish+baked+sea+bream+firinda+cupra",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabream fillets (60 x 150 g); 1 kg thin-sliced onion; 6 lemons, sliced; 20 bay leaves; 500 g sliced tomato; 160 ml olive oil; parsley."
+     ],
+     [
+      "Method",
+      "Soften the onions 5 minutes. Layer onion, fish, lemon, bay and tomato. Bake at 190°C for 10 minutes."
+     ],
+     [
+      "Travel",
+      "The onion bed keeps the fish moist."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Tas Kebabı, Braised Beef & Peppers",
+    "url": "https://www.youtube.com/results?search_query=tas+kebabi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck in 3 cm pieces; 1.8 kg onion; 1.5 kg green peppers; 2.2 kg tomatoes; 160 g tomato paste; 90 g garlic; 20 g thyme; 3.8 L stock."
+     ],
+     [
+      "Method",
+      "Brown the beef, add the rest and braise at 160°C for 2 hours 30."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Bulgur Pilaf with Tomato & Peppers",
+    "url": "https://www.youtube.com/results?search_query=turkish+bulgur+pilaf+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "1.7 kg coarse bulgur; 325 g onion; 325 g green pepper; 500 g tomato; 70 g tomato paste; 3 L hot stock; 40 ml olive oil."
+     ],
+     [
+      "Method",
+      "Sweat the vegetables with the paste, add bulgur and stock. Cover on low for 15 minutes, then rest 10 minutes under a cloth."
+     ],
+     [
+      "Travel",
+      "Holds better than rice."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Lamb Haneeth",
+    "url": "https://www.youtube.com/results?search_query=lamb+haneeth+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "6.1 kg lamb shoulder on the bone; 30 g cumin; 30 g black pepper; 20 g coriander; 15 g turmeric; 80 g garlic; 80 g salt; 80 ml olive oil; 2 kg basmati; 3 L stock."
+     ],
+     [
+      "Method",
+      "Rub the lamb, wrap tightly in parchment then foil, and roast at 150°C for 4 to 5 hours until it falls from the bone. Cook the rice with the lamb juices."
+     ],
+     [
+      "Travel",
+      "Keep the lamb wrapped until service."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Kofta bil Tahini",
+    "url": "https://www.youtube.com/results?search_query=kofta+bil+tahini+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "5 kg lean beef mince; 500 g onion; 150 g parsley; 30 g seven-spice; 2 kg potato slices, parboiled. Sauce: 500 g tahini; 300 ml lemon juice; 900 ml water; 60 g garlic."
+     ],
+     [
+      "Method",
+      "Shape kofta fingers and colour at 220°C for 10 minutes. Arrange with the potatoes, pour the tahini sauce over and bake at 180°C for 20 minutes."
+     ],
+     [
+      "Travel",
+      "Baked in the sauce, so it is stable. Contains sesame."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Baked Aubergine with Tomato & Onion",
+    "url": "https://www.youtube.com/results?search_query=imam+bayildi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.8 kg aubergine, halved; 750 g onion; 750 g tomato; 60 g garlic; parsley; 90 ml olive oil."
+     ],
+     [
+      "Method",
+      "Roast the aubergine at 220°C for 15 minutes. Top with the cooked onion and tomato and bake at 180°C for 20 minutes."
+     ],
+     [
+      "Travel",
+      "Good hot or warm."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Chard & Spinach with Garlic",
+    "url": "https://www.youtube.com/results?search_query=sauteed+chard+spinach+garlic+yogurt",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "3.8 kg chard and spinach; 80 g garlic; 50 ml olive oil; 600 g garlic yogurt."
+     ],
+     [
+      "Method",
+      "Wilt with the garlic and drain well."
+     ],
+     [
+      "Travel",
+      "Yogurt travels cold and is served alongside."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 2,
+  "d": 6,
+  "theme": "China",
+  "fuel": "Light",
+  "allerg": "Allergens to label: fish, soy, sesame, egg (soup, noodles), gluten (noodles, soy sauce).",
+  "menu": {
+   "Theme": "China",
+   "Soup": "Hot & Sour Chicken Soup",
+   "Chicken": "Ginger & Spring Onion Poached Chicken",
+   "Fish": "Steamed Hammour with Ginger & Soy",
+   "Meat": "Black Pepper Beef",
+   "Starch": "Vegetable Chow Mein",
+   "Saudi dish": "Kubaibat Hail",
+   "Middle Eastern dish": "Yakhnet Bazella: Pea, Carrot & Beef Stew",
+   "Vegetable 1": "Green Beans with Garlic & Chilli",
+   "Vegetable 2": "Braised Chinese Cabbage & Mushrooms"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Hot & Sour Chicken Soup",
+    "url": "https://www.youtube.com/results?search_query=hot+and+sour+chicken+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "8.3 L chicken stock; 950 g shredded chicken; 700 g mushrooms; 475 g carrot strips; 700 g tofu; 225 ml rice vinegar; 140 ml light soy; 20 g white pepper; 120 g cornflour; 7 eggs."
+     ],
+     [
+      "Method",
+      "Simmer stock, vegetables and chicken 8 minutes. Thicken with the cornflour slurry, drizzle in beaten egg while stirring, then add vinegar and pepper off the heat."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Ginger & Spring Onion Poached Chicken",
+    "url": "https://www.youtube.com/results?search_query=ginger+scallion+poached+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); Poaching stock with ginger and spring onion. Dressing: 300 g fine spring onion; 150 g grated ginger; 200 ml warm neutral oil; 45 ml light soy; 15 g salt."
+     ],
+     [
+      "Method",
+      "Poach at a gentle simmer for 15 minutes, then rest in the liquor 10 minutes to 75°C. Pour the warm oil over the ginger and spring onion."
+     ],
+     [
+      "Travel",
+      "Chicken in a little poaching liquor so it stays moist. Dressing separate. The lightest chicken dish in the cycle."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Steamed Hammour with Ginger & Soy",
+    "url": "https://www.youtube.com/results?search_query=cantonese+steamed+fish+ginger+scallion+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg hammour fillets (60 x 150 g); 160 g ginger strips; 300 g spring onion; 300 ml light soy warmed with 200 ml water and 30 g honey; 40 ml sesame oil."
+     ],
+     [
+      "Method",
+      "Steam the fillets on the ginger for 7 to 8 minutes to 63°C."
+     ],
+     [
+      "Travel",
+      "One layer. Soy dressing and spring onion go on at the buffet."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Black Pepper Beef",
+    "url": "https://www.youtube.com/results?search_query=chinese+black+pepper+beef+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg sirloin strips; 225 ml light soy; 90 g cornflour; 2.2 kg onion; 2.2 kg peppers. Sauce: 300 ml mushroom stir-fry sauce, halal-certified; 160 ml light soy; 40 g coarse black pepper; 120 g garlic; 450 ml stock."
+     ],
+     [
+      "Method",
+      "Coat the beef in soy and cornflour. Sear in small batches, stir-fry the vegetables 2 minutes, add the sauce and combine."
+     ],
+     [
+      "Travel",
+      "Sear hard and keep it pink. It finishes in the hot box."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Vegetable Chow Mein",
+    "url": "https://www.youtube.com/results?search_query=vegetable+chow+mein+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "1.6 kg dry egg noodles; 650 g cabbage; 425 g carrot; 425 g beansprouts; 225 g spring onion; 160 ml light soy; 60 ml mushroom stir-fry sauce, halal-certified; 45 ml sesame oil."
+     ],
+     [
+      "Method",
+      "Cook the noodles 1 minute under and toss with the sesame oil. Wok the vegetables 2 minutes and combine with the sauces."
+     ],
+     [
+      "Travel",
+      "Loosen with a splash of hot water on arrival."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Kubaibat Hail",
+    "url": "https://www.youtube.com/results?search_query=كبيبة+حائل",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.9 kg vine leaves; 2.4 kg short-grain rice; 2.4 kg lean beef or lamb mince; 475 g onion; 325 g tomato; 160 g parsley; dill; 40 g spice mix (cumin, black pepper, coriander, turmeric); 100 g tomato paste; 2.4 L stock; 3 dried limes."
+     ],
+     [
+      "Method",
+      "Mix rice, mince, vegetables, herbs and spices. Roll in the vine leaves, pack tightly, pour over the stock with the paste and dried limes, weight down and cook covered at 180°C for 60 to 75 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. Use the Hail-style filling your team knows best, as families vary it."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Yakhnet Bazella, Pea, Carrot & Beef Stew",
+    "url": "https://www.youtube.com/results?search_query=bazella+w+riz+lebanese+pea+stew+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "2.5 kg beef cubes; 1.7 kg peas; 850 g carrot; 500 g onion; 1.7 kg tomato; 80 g tomato paste; 15 g seven-spice; 2.1 L stock."
+     ],
+     [
+      "Method",
+      "Braise the beef with onion, tomato and stock for 75 minutes. Peas and carrot go in for the last 15 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Green Beans with Garlic & Chilli",
+    "url": "https://www.youtube.com/results?search_query=chinese+dry+fried+green+beans+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg green beans; 60 ml olive oil; 60 g garlic; chilli; 45 ml light soy."
+     ],
+     [
+      "Method",
+      "Roast at 240°C for 10 minutes until blistered. Toss with garlic, chilli and soy."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Braised Chinese Cabbage & Mushrooms",
+    "url": "https://www.youtube.com/results?search_query=braised+napa+cabbage+mushrooms+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.9 kg Chinese cabbage; 1.1 kg mushrooms; 40 g ginger; 400 ml stock; 40 ml light soy; 20 g cornflour."
+     ],
+     [
+      "Method",
+      "Braise 6 minutes and thicken lightly."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 2,
+  "d": 7,
+  "theme": "Palestine & Jordan",
+  "fuel": "Carb Load",
+  "allerg": "Allergens to label: fish, gluten (bread, maftoul, vermicelli), tree nuts (pine nuts).",
+  "menu": {
+   "Theme": "Palestine & Jordan",
+   "Soup": "Tomato & Vermicelli Soup",
+   "Chicken": "Musakhan Chicken",
+   "Fish": "Gaza-Style Seabream with Dill, Garlic & Chilli",
+   "Meat": "Lamb & Chickpea Braise with Qidreh Spice",
+   "Starch": "Za'atar Roast Potatoes",
+   "Saudi dish": "Mathlotha",
+   "Middle Eastern dish": "Maftoul with Chicken & Chickpeas",
+   "Vegetable 1": "Chard with Lemon",
+   "Vegetable 2": "Green Beans with Garlic & Coriander"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Tomato & Vermicelli",
+    "url": "https://www.youtube.com/results?search_query=tomato+vermicelli+soup+arabic+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "4.8 kg tomato; 700 g onion; 100 g garlic; 475 g vermicelli, toasted; 20 g cumin; 5.9 L stock."
+     ],
+     [
+      "Method",
+      "Simmer tomato, onion and garlic 20 minutes and blend. Add the toasted vermicelli for 5 minutes."
+     ],
+     [
+      "Travel",
+      "Vermicelli swells. Send 1.2 L hot stock."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Musakhan Chicken",
+    "url": "https://www.youtube.com/results?search_query=musakhan+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 3.1 kg sliced onion; 120 g sumac; 15 g allspice; 250 ml olive oil; 90 g salt; 100 g pine nuts; 2.1 kg taboon or Arabic bread."
+     ],
+     [
+      "Method",
+      "Cook the onions slowly in the oil with half the sumac for 30 minutes until soft, not brown. Rub the chicken with the rest of the sumac and allspice and roast at 220°C for 18 minutes."
+     ],
+     [
+      "Travel",
+      "Chicken on the onions. Bread travels dry. On site: bread, onions, chicken, pine nuts."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Gaza-Style Seabream with Dill, Garlic & Chilli",
+    "url": "https://www.youtube.com/results?search_query=gazan+baked+fish+dill+garlic+chilli",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabream fillets (60 x 150 g); 160 g garlic; 160 g dill; 8 green chillies; 20 g cumin; 200 ml lemon juice; 160 ml olive oil; 1.5 kg sliced tomato."
+     ],
+     [
+      "Method",
+      "Pound garlic, dill, chilli and cumin with lemon and oil. Rub over the fish, lay on the tomato and bake at 200°C for 9 minutes."
+     ],
+     [
+      "Travel",
+      "The tomato bed keeps it moist."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Lamb & Chickpea Braise with Qidreh Spice",
+    "url": "https://www.youtube.com/results?search_query=qidreh+lamb+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg lamb shoulder cubes; 1.5 kg onion; 30 whole garlic cloves; 40 g qidreh spice (allspice, turmeric, cardamom, cinnamon, black pepper); 1.8 kg cooked chickpeas; 4.4 L stock."
+     ],
+     [
+      "Method",
+      "Brown the lamb with onion and spice, add garlic and stock and braise at 160°C for 2 hours. Chickpeas go in for the last 30 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Za'atar Roast Potatoes",
+    "url": "https://www.youtube.com/results?search_query=zaatar+roasted+potatoes+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.8 kg potatoes; 170 ml olive oil; 50 g za'atar."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 35 minutes. Za'atar after roasting."
+     ],
+     [
+      "Travel",
+      "Vent before lidding. Za'atar contains sesame."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Mathlotha",
+    "url": "https://www.youtube.com/results?search_query=مثلوثة+القصيم",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "750 g qursan or thin dried bread; 1.1 kg basmati; 3.7 kg chicken pieces; 600 g onion; 750 g tomato; 750 g courgette; 600 g carrot; 70 g tomato paste; 35 g baharat; 3 dried limes; 3 L stock."
+     ],
+     [
+      "Method",
+      "Simmer the chicken with onion, tomato and spices for 35 minutes. Add the vegetables for 20 minutes. Cook the rice in 1.6 L of the strained broth."
+     ],
+     [
+      "Travel",
+      "Three containers. On site build the three layers: bread soaked with broth, then rice, then chicken and vegetables."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Maftoul with Chicken & Chickpeas",
+    "url": "https://www.youtube.com/results?search_query=palestinian+maftoul+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "1.6 kg maftoul (Palestinian pearl couscous); 3.1 kg chicken pieces; 650 g cooked chickpeas; 650 g onion; 800 g butternut cubes; 8 g cumin; 8 g caraway; 8 g allspice; 2.7 L broth."
+     ],
+     [
+      "Method",
+      "Poach the chicken with onion and spices for 35 minutes and roast at 220°C for 10 minutes. Simmer the maftoul in 1.9 L of broth for 12 to 15 minutes and fold in the chickpeas. Cook the butternut in the remaining broth."
+     ],
+     [
+      "Travel",
+      "Maftoul, chicken and broth separate. A strong pre-match carbohydrate dish."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Chard with Lemon",
+    "url": "https://www.youtube.com/results?search_query=sauteed+swiss+chard+garlic+lemon",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.2 kg chard; 80 g garlic; 70 ml olive oil; 3 lemons."
+     ],
+     [
+      "Method",
+      "Stalks first for 4 minutes, then leaves for 2 minutes with the garlic."
+     ],
+     [
+      "Travel",
+      "Lemon on site."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Green Beans with Garlic & Coriander",
+    "url": "https://www.youtube.com/results?search_query=green+beans+garlic+coriander+arabic",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.2 kg green beans; 70 g garlic; 140 g coriander; 70 ml olive oil."
+     ],
+     [
+      "Method",
+      "Blanch 3 minutes. Toss with garlic and coriander warmed in the oil."
+     ],
+     [
+      "Travel",
+      "Cook to 80% and vent before lidding."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 3,
+  "d": 1,
+  "theme": "Japan",
+  "fuel": "Light",
+  "allerg": "Allergens to label: fish, soy, sesame, egg (meatballs), gluten (udon, panko, soy sauce).",
+  "menu": {
+   "Theme": "Japan",
+   "Soup": "Ginger Chicken Broth with Udon",
+   "Chicken": "Tsukune: Chicken Meatballs with Ginger-Soy Glaze",
+   "Fish": "Citrus-Ponzu Baked Hammour",
+   "Meat": "Gyudon-Style Beef & Onion",
+   "Starch": "Steamed Short-Grain Rice with Sesame",
+   "Saudi dish": "Bamia: Okra & Lamb Stew",
+   "Middle Eastern dish": "Bahraini Chicken Machboos",
+   "Vegetable 1": "Warm Sesame Spinach & Mushrooms",
+   "Vegetable 2": "Roasted Pumpkin with Soy & Sesame"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Ginger Chicken Broth with Udon",
+    "url": "https://www.youtube.com/results?search_query=chicken+udon+soup+ginger+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "7.7 L chicken stock; 180 g ginger; 130 ml light soy; 900 g shredded chicken; 650 g carrot; 650 g mushrooms; 450 g spring onion; 1.3 kg cooked udon."
+     ],
+     [
+      "Method",
+      "Simmer stock and ginger 15 minutes. Add vegetables for 5 minutes, then the chicken."
+     ],
+     [
+      "Travel",
+      "Noodles travel in their own container and go into bowls on site."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Tsukune, Chicken Meatballs with Ginger-Soy Glaze",
+    "url": "https://www.youtube.com/results?search_query=tsukune+chicken+meatballs+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "8.9 kg chicken thigh mince; 375 g spring onion; 100 g ginger; 7 eggs; 200 g panko; 60 g salt. Glaze: 375 ml light soy; 200 g honey; 150 ml rice vinegar; 45 g ginger; 35 g cornflour."
+     ],
+     [
+      "Method",
+      "Mix and roll 70 g balls. Bake at 220°C for 10 to 12 minutes to 75°C. Simmer and thicken the glaze and toss the meatballs through."
+     ],
+     [
+      "Travel",
+      "Glazed meatballs hold very well."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Citrus-Ponzu Baked Hammour",
+    "url": "https://www.youtube.com/results?search_query=ponzu+sauce+baked+white+fish+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg hammour fillets (60 x 150 g); 300 ml light soy; 200 ml lemon juice; 100 ml orange juice; 100 ml rice vinegar; 40 g honey; spring onion; sesame seeds."
+     ],
+     [
+      "Method",
+      "Bake the seasoned fish at 200°C for 9 minutes. Warm the ponzu without boiling."
+     ],
+     [
+      "Travel",
+      "Ponzu in its own container, spooned over on site."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Gyudon-Style Beef & Onion",
+    "url": "https://www.youtube.com/results?search_query=gyudon+beef+bowl+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg thin-sliced sirloin or ribeye; 4.4 kg sliced onion; 3 L light beef stock; 600 ml light soy; 180 g honey; 90 g ginger."
+     ],
+     [
+      "Method",
+      "Simmer the onions in stock, soy and honey for 10 minutes. Add the beef and simmer 4 to 5 minutes. Skim."
+     ],
+     [
+      "Travel",
+      "Travels in its broth."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Steamed Short-Grain Rice with Sesame",
+    "url": "https://www.youtube.com/results?search_query=how+to+cook+japanese+short+grain+rice",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "2.4 kg short-grain rice, washed until the water runs clear; 2.9 L water; 25 g toasted sesame."
+     ],
+     [
+      "Method",
+      "Steam 18 minutes, rest 10 minutes."
+     ],
+     [
+      "Travel",
+      "Lid tight. Sesame on site."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Bamia, Okra & Lamb Stew",
+    "url": "https://www.youtube.com/results?search_query=bamia+okra+lamb+stew+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "4.1 kg lamb cubes; 2.4 kg small okra; 650 g onion; 80 g garlic; 1.6 kg tomato; 120 g tomato paste; 30 g ground coriander; 80 ml lemon juice; 2.4 L stock."
+     ],
+     [
+      "Method",
+      "Brown the lamb and simmer with tomato and stock for 60 minutes. Toss the okra in lemon and roast at 220°C for 8 minutes to cut the stickiness, then add for the last 20 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. Serve over the day's rice."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Bahraini Chicken Machboos",
+    "url": "https://www.youtube.com/results?search_query=bahraini+chicken+machboos+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "1.5 kg basmati, soaked; 4.5 kg chicken pieces; 600 g onion; 450 g tomato; 35 g baharat; 7 g turmeric; 4 dried limes; 45 g ginger-garlic paste; 45 ml rose water; coriander; 2.2 L stock."
+     ],
+     [
+      "Method",
+      "Brown the onion, add spices, chicken, tomato and stock and simmer 30 minutes. Roast the chicken at 220°C for 10 minutes. Cook the rice in the strained broth for 18 minutes and sprinkle with rose water."
+     ],
+     [
+      "Travel",
+      "Rice below, chicken on top, lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Warm Sesame Spinach & Mushrooms",
+    "url": "https://www.youtube.com/results?search_query=japanese+sesame+spinach+gomaae+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.9 kg spinach; 1.4 kg mushrooms; 90 ml light soy; 45 ml sesame oil; 45 g sesame seeds."
+     ],
+     [
+      "Method",
+      "Roast the mushrooms at 230°C for 10 minutes. Wilt and squeeze the spinach. Combine with the dressing."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Roasted Pumpkin with Soy & Sesame",
+    "url": "https://www.youtube.com/results?search_query=roasted+kabocha+pumpkin+soy+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg pumpkin wedges; 70 ml olive oil; 90 ml light soy; 60 g honey."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 25 minutes. Glaze with soy and honey for the last 5 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 3,
+  "d": 2,
+  "theme": "France",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, milk, mustard, celery.",
+  "menu": {
+   "Theme": "France",
+   "Soup": "Mushroom & Thyme Velouté",
+   "Chicken": "Tarragon & Dijon Chicken",
+   "Fish": "Salmon en Papillote with Leek, Lemon & Dill",
+   "Meat": "Alcohol-Free Daube of Beef",
+   "Starch": "Boulangère Potatoes",
+   "Saudi dish": "Chicken Maqluba",
+   "Middle Eastern dish": "Oven Chicken Shawarma",
+   "Vegetable 1": "Ratatouille",
+   "Vegetable 2": "French Beans with Shallots & Lemon"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Mushroom & Thyme Velouté",
+    "url": "https://www.youtube.com/results?search_query=mushroom+thyme+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "4.5 kg mushrooms; 650 g onion; 450 g potato; 90 g garlic; thyme; 5.6 L vegetable stock; 650 ml skimmed milk."
+     ],
+     [
+      "Method",
+      "Roast half the mushrooms for flavour. Sweat the rest with onion, add potato and stock, simmer 20 minutes and blend with the milk."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Tarragon & Dijon Chicken",
+    "url": "https://www.youtube.com/results?search_query=chicken+tarragon+dijon+mustard+sauce+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 600 g shallots; 60 g garlic; 150 g Dijon mustard; 2.1 L chicken stock; 375 g Greek yogurt mixed with 15 g cornflour; 60 g tarragon; lemon."
+     ],
+     [
+      "Method",
+      "Roast the chicken at 230°C for 14 minutes. Sweat the shallots, add stock and reduce by half. Whisk in mustard and yogurt, simmer 3 minutes, add tarragon. Pour over the chicken and finish at 180°C for 8 minutes."
+     ],
+     [
+      "Travel",
+      "The cornflour stops the sauce splitting in the hot box."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Salmon en Papillote with Leek, Lemon & Dill",
+    "url": "https://www.youtube.com/results?search_query=salmon+en+papillote+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 parcels)",
+      "9 kg salmon fillets (60 x 150 g); 2 kg leeks, sliced fine and softened; 6 lemons, sliced; 60 g dill; 160 ml olive oil; 60 sheets of parchment."
+     ],
+     [
+      "Method",
+      "Leek bed, salmon, lemon, dill, oil. Seal the parcels and bake at 190°C for 10 to 12 minutes."
+     ],
+     [
+      "Travel",
+      "The parcel is the packaging. Pack upright in one layer and let players open them at the table."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Alcohol-Free Daube of Beef",
+    "url": "https://www.youtube.com/results?search_query=beef+daube+provencal+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck or cheek; 1.5 kg onion; 1.5 kg carrot; 750 g celery; 120 g garlic; 225 g tomato paste; 750 ml unsweetened red grape juice; 160 ml red wine vinegar; 4.4 L beef stock; thyme; bay; orange zest; 750 g mushrooms."
+     ],
+     [
+      "Method",
+      "Brown the beef, add vegetables, paste and liquids and braise at 150°C for 3 hours. Add mushrooms for the last 20 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. The video will show wine; the grape juice and vinegar replace it."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Boulangère Potatoes",
+    "url": "https://www.youtube.com/results?search_query=boulangere+potatoes+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "3.6 kg potatoes in 3 mm slices; 950 g sliced onion; thyme; 1.4 L hot chicken stock; 50 ml olive oil."
+     ],
+     [
+      "Method",
+      "Layer potato and onion, pour the stock over. Bake covered at 180°C for 40 minutes, then uncovered for 20 until golden."
+     ],
+     [
+      "Travel",
+      "Baked in its travel tray. No cream, so it is light."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Chicken Maqluba",
+    "url": "https://www.youtube.com/results?search_query=chicken+maqluba+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.5 kg basmati; 4.4 kg chicken pieces; 1.5 kg aubergine slices, oven-roasted; 750 g cauliflower, roasted; 750 g tomato slices; 600 g onion; 35 g baharat; 7 g turmeric; 2.2 L broth."
+     ],
+     [
+      "Method",
+      "Poach the chicken with onion and spices for 30 minutes. Layer in the tray: tomato, chicken, vegetables, rice. Pour in the broth, cover and bake at 180°C for 40 minutes. Rest 15 minutes."
+     ],
+     [
+      "Travel",
+      "Travels in the tray it was baked in. Flip it onto a serving tray on site for the reveal."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Oven Chicken Shawarma",
+    "url": "https://www.youtube.com/results?search_query=oven+chicken+shawarma+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "8.5 kg boneless chicken thighs; 550 g yogurt; 160 ml lemon juice; 110 ml vinegar; 110 g garlic; 40 g shawarma spice (cumin, coriander, paprika, cardamom, cinnamon, turmeric); 80 g salt."
+     ],
+     [
+      "Method",
+      "Marinate 12 hours. Pack tightly on trays and roast at 240°C for 20 minutes. Slice, then crisp for 5 minutes more."
+     ],
+     [
+      "Travel",
+      "Pack with the juices. Garlic sauce, pickles and Arabic bread travel separately."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Ratatouille",
+    "url": "https://www.youtube.com/results?search_query=ratatouille+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "850 g each of aubergine, courgette, peppers and onion; 1.1 kg tomato; garlic; thyme; basil; 80 ml olive oil."
+     ],
+     [
+      "Method",
+      "Roast each vegetable separately at 220°C for 15 minutes. Combine with the tomato sauce and cook 15 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "French Beans with Shallots & Lemon",
+    "url": "https://www.youtube.com/results?search_query=french+green+beans+shallots+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.2 kg fine beans; 275 g shallots; 60 ml olive oil; lemon zest."
+     ],
+     [
+      "Method",
+      "Blanch 3 minutes and shock. Toss with the softened shallots."
+     ],
+     [
+      "Travel",
+      "Cook to 80% and vent before lidding."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 3,
+  "d": 3,
+  "theme": "Persia",
+  "fuel": "Recovery",
+  "allerg": "Allergens to label: fish, milk (yogurt), gluten (noodles, qursan bread).",
+  "menu": {
+   "Theme": "Persia",
+   "Soup": "Persian Herb, Bean & Noodle Soup",
+   "Chicken": "Joojeh: Saffron & Lemon Chicken",
+   "Fish": "Tamarind & Coriander Kingfish",
+   "Meat": "Ghormeh Sabzi: Lamb, Herbs & Kidney Beans",
+   "Starch": "Baghali Polo: Dill & Broad Bean Rice",
+   "Saudi dish": "Qursan",
+   "Middle Eastern dish": "Fesenjan: Chicken, Walnut & Pomegranate",
+   "Vegetable 1": "Saffron Cauliflower with Barberries",
+   "Vegetable 2": "Grilled Tomatoes & Onions with Sumac"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Persian Herb, Bean & Noodle Soup (Ash Reshteh)",
+    "url": "https://www.youtube.com/results?search_query=ash+reshteh+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "650 g cooked chickpeas; 650 g cooked kidney beans; 450 g green lentils; 650 g spinach; 325 g parsley; 325 g coriander; 650 g onion; 20 g turmeric; 450 g broken linguine; 7.8 L stock; 10 g dried mint."
+     ],
+     [
+      "Method",
+      "Simmer the lentils 20 minutes. Add beans and herbs for 15 minutes, then the noodles for 10."
+     ],
+     [
+      "Travel",
+      "Thickens. Send 1.1 L hot stock. Yogurt and caramelised onion topping travel separately."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Joojeh, Saffron & Lemon Chicken",
+    "url": "https://www.youtube.com/results?search_query=joojeh+kabab+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 1 kg yogurt; 2 g saffron, bloomed in hot water; 800 g grated onion; 250 ml lemon juice; 100 ml olive oil; 100 g salt; 15 g black pepper."
+     ],
+     [
+      "Method",
+      "Marinate 12 to 24 hours. Roast at 240°C for 15 to 17 minutes, basting with saffron and lemon."
+     ],
+     [
+      "Travel",
+      "Pack with the tray juices."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Tamarind & Coriander Kingfish (Ghalieh Mahi Style)",
+    "url": "https://www.youtube.com/results?search_query=ghalieh+mahi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg kingfish fillets (60 x 150 g); 600 g onion; 100 g garlic; 400 g coriander; 15 g dried fenugreek leaf; 120 g tamarind paste; 10 g turmeric; 10 g chilli; 1.5 L fish stock."
+     ],
+     [
+      "Method",
+      "Cook the onions deep golden, add garlic and turmeric, then the herbs for 10 minutes. Add tamarind and stock for 15 minutes. Bake the fish in the sauce at 180°C for 10 minutes."
+     ],
+     [
+      "Travel",
+      "Firm fish in sauce travels very well."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Ghormeh Sabzi, Lamb, Herbs & Kidney Beans",
+    "url": "https://www.youtube.com/results?search_query=ghormeh+sabzi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "10.5 kg lean lamb cubes; 1.2 kg onion; 900 g parsley; 600 g coriander; 450 g spring onion greens; 30 g dried fenugreek; 1.5 kg cooked kidney beans; 12 dried limes, pierced; 15 g turmeric; 4.4 L stock."
+     ],
+     [
+      "Method",
+      "Brown the lamb with onion and turmeric. Fry the chopped herbs for 10 minutes until dark. Combine with stock and limes and braise at 160°C for 2 hours. Beans go in for the last 30 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal, and high in iron."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Baghali Polo, Dill & Broad Bean Rice",
+    "url": "https://www.youtube.com/results?search_query=baghali+polo+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "1.9 kg basmati, soaked; 950 g peeled broad beans; 150 g dill; 1 g saffron; 50 ml olive oil."
+     ],
+     [
+      "Method",
+      "Parboil the rice 6 minutes and drain. Layer with beans and dill and steam covered at 160°C for 30 minutes. Saffron water over the top."
+     ],
+     [
+      "Travel",
+      "Lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Qursan",
+    "url": "https://www.youtube.com/results?search_query=qursan+saudi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "3.5 kg lamb or beef cubes; 550 g onion; 700 g tomato; 70 g tomato paste; 700 g courgette; 550 g carrot; 550 g pumpkin; 350 g green beans; 35 g baharat; 3 dried limes; 3.5 L stock; 850 g qursan sheets or thin wholemeal flatbread dried in the oven."
+     ],
+     [
+      "Method",
+      "Brown the meat with onion and spices, add tomato and stock and simmer 75 minutes. Vegetables go in for the last 25 minutes."
+     ],
+     [
+      "Travel",
+      "Bread travels dry. On site, layer the bread in a tray, ladle hot broth and vegetables over, soak 5 minutes and set the meat on top."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Fesenjan, Chicken with Walnut & Pomegranate",
+    "url": "https://www.youtube.com/results?search_query=fesenjan+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "6.1 kg chicken thighs; 800 g walnuts, toasted and ground; 600 g onion; 400 ml pomegranate molasses; 1.5 L stock; 10 g turmeric; 5 g cinnamon; 40 g honey."
+     ],
+     [
+      "Method",
+      "Brown the onion and chicken with the spices. Add walnuts and stock and simmer 45 minutes. Add the molasses and honey and cook 20 minutes more until dark and thick."
+     ],
+     [
+      "Travel",
+      "Ideal. The walnuts are in the sauce and cannot be separated, so label it clearly as containing tree nuts."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Saffron Cauliflower with Barberries",
+    "url": "https://www.youtube.com/results?search_query=saffron+roasted+cauliflower+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg cauliflower; 1 g saffron bloomed in 90 ml olive oil; 15 g turmeric; 90 g barberries or dried cranberries."
+     ],
+     [
+      "Method",
+      "Roast at 230°C for 18 minutes. Scatter the berries."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Grilled Tomatoes & Onions with Sumac",
+    "url": "https://www.youtube.com/results?search_query=persian+grilled+tomatoes+onions+sumac",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.9 kg halved tomatoes; 1.5 kg onion wedges; 60 ml olive oil; 20 g sumac."
+     ],
+     [
+      "Method",
+      "Roast at 240°C for 15 minutes. Sumac to finish."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 3,
+  "d": 4,
+  "theme": "American Smokehouse",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, mustard, milk (yogurt).",
+  "menu": {
+   "Theme": "American Smokehouse",
+   "Soup": "Black Bean & Lime Soup",
+   "Chicken": "Maple-Mustard Glazed Thighs",
+   "Fish": "Blackened Red Snapper with Lime",
+   "Meat": "Slow-Cooked Brisket with Low-Sugar BBQ Jus",
+   "Starch": "Baked Potato Halves with Chive Yogurt",
+   "Saudi dish": "Fish Kabsa",
+   "Middle Eastern dish": "Kofta bil Sanieh",
+   "Vegetable 1": "Braised Greens with Garlic & Cider Vinegar",
+   "Vegetable 2": "Homemade Low-Sugar BBQ Beans"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Black Bean & Lime",
+    "url": "https://www.youtube.com/results?search_query=black+bean+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "3.9 kg cooked black beans; 800 g onion; 550 g pepper; 110 g garlic; 40 g cumin; 25 g smoked paprika; 6.6 L stock; limes; coriander."
+     ],
+     [
+      "Method",
+      "Simmer 20 minutes and blend half."
+     ],
+     [
+      "Travel",
+      "Lime and coriander on site."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Maple-Mustard Glazed Thighs",
+    "url": "https://www.youtube.com/results?search_query=maple+mustard+chicken+thighs+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 300 g wholegrain mustard; 150 g Dijon; 250 ml maple syrup; 100 ml cider vinegar; 60 g garlic; thyme; 90 g salt."
+     ],
+     [
+      "Method",
+      "Marinate with half the glaze. Roast at 220°C for 16 to 18 minutes, brushing on the rest for the last 5 minutes."
+     ],
+     [
+      "Travel",
+      "Pack with the tray juices."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Blackened Red Snapper with Lime",
+    "url": "https://www.youtube.com/results?search_query=blackened+red+snapper+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg red snapper fillets (60 x 150 g); 40 g paprika; 20 g garlic powder; 20 g onion powder; 15 g thyme; 15 g oregano; 10 g cayenne; 10 g black pepper; 40 g salt; 80 ml olive oil."
+     ],
+     [
+      "Method",
+      "Coat the fillets. Roast at 240°C for 7 to 8 minutes, or sear on a very hot flat-top."
+     ],
+     [
+      "Travel",
+      "One layer. Lime wedges on site."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Slow-Cooked Brisket with Low-Sugar BBQ Jus",
+    "url": "https://www.youtube.com/results?search_query=oven+beef+brisket+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg trimmed brisket. Rub: 60 g smoked paprika; 40 g black pepper; 30 g garlic powder; 30 g cumin; 120 g salt. Jus: 1.5 kg passata; 225 ml cider vinegar; 120 g date molasses; 30 g smoked paprika; 1.5 L beef stock."
+     ],
+     [
+      "Method",
+      "Rub overnight. Roast covered with 750 ml stock at 140°C for 6 to 7 hours until a probe slides in. Rest 30 minutes and slice across the grain. Simmer the jus 20 minutes with the cooking juices."
+     ],
+     [
+      "Travel",
+      "Sliced and held in the jus. Start this the evening before or very early."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Baked Potato Halves with Chive Yogurt",
+    "url": "https://www.youtube.com/results?search_query=roasted+potato+halves+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "4.9 kg medium potatoes, halved; 100 ml olive oil; 1 kg yogurt with chives."
+     ],
+     [
+      "Method",
+      "Roast cut-side down at 200°C for 45 minutes."
+     ],
+     [
+      "Travel",
+      "Vent before lidding. Yogurt travels cold."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Fish Kabsa (Hammour)",
+    "url": "https://www.youtube.com/results?search_query=fish+kabsa+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "2 kg basmati, soaked 30 minutes; 4.9 kg hammour in 5 cm pieces; 800 g onion; 600 g tomato; 100 g tomato paste; 60 g kabsa spice; 4 dried limes; 60 g garlic; 2.9 L fish or vegetable stock; 30 ml olive oil."
+     ],
+     [
+      "Method",
+      "Rub the fish with half the spice and bake at 200°C for 8 minutes to 63°C. Soften the onion and garlic in the oil, add the rest of the spice, tomato, paste, dried limes and stock and simmer 10 minutes. Cook the rice in it, covered, for 18 minutes, then set the fish on top for the last 3 minutes."
+     ],
+     [
+      "Travel",
+      "Rice underneath, fish on top in one layer, lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Kofta bil Sanieh",
+    "url": "https://www.youtube.com/results?search_query=kofta+bil+sanieh+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "4.1 kg lean beef mince; 400 g onion; 120 g parsley; 25 g seven-spice; 1.6 kg potato slices; 1.2 kg tomato slices; 1.6 kg passata; 400 ml stock."
+     ],
+     [
+      "Method",
+      "Press the kofta into patties. Layer with potato and tomato, pour the passata and stock over and bake at 190°C for 45 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. Baked in its travel tray."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Braised Greens with Garlic & Cider Vinegar",
+    "url": "https://www.youtube.com/results?search_query=braised+greens+garlic+vinegar+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "3.5 kg kale, cabbage and chard; 350 g onion; 70 g garlic; 600 ml stock; 45 ml cider vinegar; 6 g chilli."
+     ],
+     [
+      "Method",
+      "Braise 20 minutes."
+     ],
+     [
+      "Travel",
+      "Braised, so nothing to lose."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Homemade Low-Sugar BBQ Beans",
+    "url": "https://www.youtube.com/results?search_query=homemade+healthy+baked+beans+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.9 kg cooked haricot beans; 1.1 kg passata; 350 g onion; 45 g date molasses; 15 g smoked paprika; 25 g mustard; 45 ml cider vinegar."
+     ],
+     [
+      "Method",
+      "Combine and bake at 170°C for 45 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 3,
+  "d": 5,
+  "theme": "Thailand & Indonesia",
+  "fuel": "Carb Load",
+  "allerg": "Allergens to label: fish (fish sauce), soy, peanuts, gluten (bread, sweet soy). Curry pastes must be shrimp-free.",
+  "menu": {
+   "Theme": "Thailand & Indonesia",
+   "Soup": "Tom Kha Gai",
+   "Chicken": "Ayam Bakar: Sweet Soy & Tamarind Chicken",
+   "Fish": "Thai Green Curry of Hammour",
+   "Meat": "Beef Rendang",
+   "Starch": "Jasmine Rice with Lime Leaf",
+   "Saudi dish": "Tharid",
+   "Middle Eastern dish": "Galayet Bandora with Beef",
+   "Vegetable 1": "Wok Greens with Garlic",
+   "Vegetable 2": "Steamed Vegetables with Light Peanut Dressing"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Tom Kha Gai",
+    "url": "https://www.youtube.com/results?search_query=tom+kha+gai+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "4.6 L chicken stock; 3.4 L light coconut milk; 180 g galangal; 9 lemongrass stalks; 25 lime leaves; 1.4 kg sliced chicken thigh; 900 g mushrooms; 180 ml fish sauce; 225 ml lime juice."
+     ],
+     [
+      "Method",
+      "Infuse the aromatics 15 minutes. Add chicken for 8 minutes and mushrooms for 3. Lime and fish sauce go in off the heat."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Ayam Bakar, Sweet Soy & Tamarind Chicken",
+    "url": "https://www.youtube.com/results?search_query=ayam+bakar+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 300 ml kecap manis; 80 g tamarind paste; 100 g garlic; 80 g ginger; 45 g ground coriander; 15 g turmeric; 100 ml lime juice."
+     ],
+     [
+      "Method",
+      "Simmer the chicken in the marinade with 1 L water for 15 minutes. Glaze and roast at 240°C for 8 to 10 minutes until the edges char."
+     ],
+     [
+      "Travel",
+      "Pre-simmering keeps it juicy in the box."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Thai Green Curry of Hammour",
+    "url": "https://www.youtube.com/results?search_query=thai+green+fish+curry+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg hammour in 5 cm pieces (60 x 150 g); 300 g green curry paste, shrimp-free and halal-certified; 2.4 L light coconut milk; 500 ml stock; 600 g green beans; 600 g courgette; 60 ml fish sauce; 30 g palm sugar; lime leaves; Thai basil."
+     ],
+     [
+      "Method",
+      "Fry the paste 2 minutes, add coconut milk and simmer 10. Vegetables for 5 minutes, fish for 5 to 6."
+     ],
+     [
+      "Travel",
+      "Fish in sauce. Basil on site."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Beef Rendang",
+    "url": "https://www.youtube.com/results?search_query=beef+rendang+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck. Paste: 600 g shallots; 160 g garlic; 180 g ginger; 160 g galangal; 8 lemongrass stalks; 40 g dried chilli. Also 3 L light coconut milk; 16 lime leaves; 90 g tamarind; 160 g toasted coconut; 30 g ground coriander; 15 g cumin."
+     ],
+     [
+      "Method",
+      "Fry the paste 10 minutes, add beef and coconut milk. Simmer uncovered on low for 3 hours, stirring, until the sauce clings and darkens."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Jasmine Rice with Lime Leaf",
+    "url": "https://www.youtube.com/results?search_query=how+to+cook+jasmine+rice",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "2.3 kg jasmine rice; 2.8 L water; 7 lime leaves."
+     ],
+     [
+      "Method",
+      "Steam 18 minutes, rest 10."
+     ],
+     [
+      "Travel",
+      "Lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Tharid",
+    "url": "https://www.youtube.com/results?search_query=tharid+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "3.6 kg lamb, on the bone or cubed; 550 g onion; 700 g tomato; 70 g tomato paste; 700 g potato; 550 g carrot; 550 g courgette; 35 g baharat; 3 dried limes; 3.6 L stock; 1.1 kg thin Arabic bread."
+     ],
+     [
+      "Method",
+      "Brown the lamb with onion and spices, add tomato and stock and simmer 75 minutes. Vegetables for the last 25 minutes."
+     ],
+     [
+      "Travel",
+      "Bread travels dry. On site, tear it into the tray and ladle the stew over just before service."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Galayet Bandora with Beef",
+    "url": "https://www.youtube.com/results?search_query=galayet+bandora+with+meat+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "3.8 kg sirloin strips; 4.7 kg ripe tomatoes, chopped; 750 g onion; 90 g garlic; 6 green chillies; 90 ml olive oil; 80 g pine nuts."
+     ],
+     [
+      "Method",
+      "Sear the beef and set aside. Soften onion, garlic and chilli, add the tomatoes and cook down for 25 minutes. Return the beef for 5 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well. Pine nuts separate. Serve with Arabic bread."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Wok Greens with Garlic",
+    "url": "https://www.youtube.com/results?search_query=stir+fried+asian+greens+garlic+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg choy sum, kale or cabbage; 90 g garlic; 60 ml light soy."
+     ],
+     [
+      "Method",
+      "Wok on high heat for 2 minutes."
+     ],
+     [
+      "Travel",
+      "Undercook and vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Steamed Vegetables with Light Peanut Dressing (Gado-Gado Style)",
+    "url": "https://www.youtube.com/results?search_query=gado+gado+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "1.2 kg green beans; 1.2 kg cabbage; 1.2 kg carrots. Dressing: 350 g peanut butter; 70 ml sweet soy; 70 ml lime juice; 25 g tamarind; 350 ml warm water; chilli."
+     ],
+     [
+      "Method",
+      "Steam the vegetables 3 to 4 minutes. Whisk the dressing."
+     ],
+     [
+      "Travel",
+      "Dressing in its own container, clearly labelled PEANUTS, and served beside the vegetables, never over them."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 3,
+  "d": 6,
+  "theme": "Argentina",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish.",
+  "menu": {
+   "Theme": "Argentina",
+   "Soup": "Locro: Pumpkin, Corn & White Bean Soup",
+   "Chicken": "Chimichurri Roast Chicken",
+   "Fish": "Baked Hammour with Salsa Criolla",
+   "Meat": "Carbonada: Beef, Pumpkin & Sweet Potato Stew",
+   "Starch": "Paprika Potatoes with Garlic & Parsley",
+   "Saudi dish": "Lamb Kabsa",
+   "Middle Eastern dish": "Loubieh bi Lahme: Green Bean & Beef Stew",
+   "Vegetable 1": "Garlic Spinach",
+   "Vegetable 2": "Carrots & Beetroot with Thyme"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Locro, Pumpkin, Corn & White Bean",
+    "url": "https://www.youtube.com/results?search_query=locro+argentino+receta",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "3.3 kg pumpkin; 1.3 kg sweetcorn; 1.3 kg cooked white beans; 650 g onion; 20 g smoked paprika; 15 g cumin; 5.4 L stock."
+     ],
+     [
+      "Method",
+      "Simmer 30 minutes and crush partly for body."
+     ],
+     [
+      "Travel",
+      "Holds well. The video will show pork; this version is vegetable only."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Chimichurri Roast Chicken",
+    "url": "https://www.youtube.com/results?search_query=chimichurri+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 200 g parsley; 15 g dried oregano; 100 g garlic; 10 g chilli flakes; 150 ml red wine vinegar; 350 ml olive oil; 45 g salt."
+     ],
+     [
+      "Method",
+      "Chop and mix the chimichurri. Marinate the chicken in half for 6 hours and roast at 230°C for 16 to 18 minutes."
+     ],
+     [
+      "Travel",
+      "The other half travels cold as the sauce."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Baked Hammour with Salsa Criolla",
+    "url": "https://www.youtube.com/results?search_query=salsa+criolla+argentina+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg hammour fillets (60 x 150 g); Salsa: 600 g tomato; 500 g red onion; 400 g peppers, all in fine dice; 160 ml olive oil; 100 ml vinegar; oregano."
+     ],
+     [
+      "Method",
+      "Season the fillets and bake at 200°C for 9 minutes to 63°C."
+     ],
+     [
+      "Travel",
+      "One layer. Salsa travels cold."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Carbonada, Beef, Pumpkin & Sweet Potato Stew",
+    "url": "https://www.youtube.com/results?search_query=carbonada+criolla+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck; 1.5 kg onion; 1.2 kg tomato; 2.2 kg pumpkin; 2.2 kg sweet potato; 900 g corn rounds; 450 g dried apricots; 15 g paprika; 4.4 L stock; bay."
+     ],
+     [
+      "Method",
+      "Braise the beef with onion, tomato and stock for 2 hours. Vegetables and apricots go in for the last 35 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Paprika Potatoes with Garlic & Parsley",
+    "url": "https://www.youtube.com/results?search_query=papas+a+la+provenzal+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.5 kg potatoes; 170 ml olive oil; 30 g paprika; 110 g garlic; 180 g parsley."
+     ],
+     [
+      "Method",
+      "Roast with the paprika at 220°C for 35 minutes. Toss with chopped garlic and parsley."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Lamb Kabsa",
+    "url": "https://www.youtube.com/results?search_query=saudi+lamb+kabsa+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.7 kg basmati, soaked; 5.2 kg lamb shoulder pieces; 700 g onion; 500 g tomato; 90 g tomato paste; 50 g kabsa spice; 5 dried limes; 3 L water."
+     ],
+     [
+      "Method",
+      "Brown the onion with the spices, add lamb, tomato and water and simmer 90 minutes until tender. Roast the lamb at 220°C for 10 minutes. Cook the rice in 2.6 L of the broth for 18 minutes."
+     ],
+     [
+      "Travel",
+      "Rice below, lamb on top, lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Loubieh bi Lahme, Green Bean & Beef Stew",
+    "url": "https://www.youtube.com/results?search_query=loubieh+bi+lahme+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "2.6 kg beef cubes; 2.6 kg green beans; 550 g onion; 70 g garlic; 1.8 kg tomato; 90 g tomato paste; 15 g seven-spice; 1.8 L stock."
+     ],
+     [
+      "Method",
+      "Braise the beef with onion, tomato and stock for 75 minutes. Add the beans for 25 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Garlic Spinach",
+    "url": "https://www.youtube.com/results?search_query=sauteed+garlic+spinach+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg spinach; 120 g garlic; 70 ml olive oil."
+     ],
+     [
+      "Method",
+      "Wilt in batches with the garlic and drain well."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Carrots & Beetroot with Thyme",
+    "url": "https://www.youtube.com/results?search_query=roasted+carrots+and+beetroot+thyme",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.2 kg carrots; 2.2 kg beetroot; 90 ml olive oil; thyme."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 35 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 3,
+  "d": 7,
+  "theme": "Yemen & Oman",
+  "fuel": "Recovery",
+  "allerg": "Allergens to label: fish.",
+  "menu": {
+   "Theme": "Yemen & Oman",
+   "Soup": "Yemeni Chicken Soup with Hawaij",
+   "Chicken": "Omani Mishkak Chicken with Tamarind Sauce",
+   "Fish": "Kingfish with Turmeric, Lime & Coriander",
+   "Meat": "Fahsa: Shredded Beef Stew",
+   "Starch": "Hawaij Roast Sweet Potato",
+   "Saudi dish": "Chicken Madhbi",
+   "Middle Eastern dish": "Omani Shuwa-Style Slow Lamb",
+   "Vegetable 1": "Roasted Aubergine with Sahawiq",
+   "Vegetable 2": "Cumin Cabbage & Carrots"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Yemeni Chicken Soup with Hawaij",
+    "url": "https://www.youtube.com/results?search_query=yemeni+chicken+soup+hawaij+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "8.4 L chicken stock; 1.4 kg shredded chicken; 950 g potato dice; 700 g onion; 475 g carrot; 35 g hawaij (turmeric, cumin, black pepper, cardamom, coriander); coriander; lemon."
+     ],
+     [
+      "Method",
+      "Simmer the vegetables in the stock with the hawaij for 20 minutes. Add the chicken."
+     ],
+     [
+      "Travel",
+      "Holds well. Coriander and lemon on site."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Omani Mishkak Chicken with Tamarind Sauce",
+    "url": "https://www.youtube.com/results?search_query=omani+mishkak+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 100 g tamarind paste; 100 g garlic; 60 g ginger; 15 g cumin; 15 g ground coriander; 10 g chilli; 10 g turmeric; 100 ml vinegar; 100 ml olive oil; 90 g salt."
+     ],
+     [
+      "Method",
+      "Marinate 12 hours. Roast at 240°C for 15 to 17 minutes until the edges char."
+     ],
+     [
+      "Travel",
+      "Pack with the juices. Tamarind and chilli dip separate."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Kingfish with Turmeric, Lime & Coriander",
+    "url": "https://www.youtube.com/results?search_query=omani+kingfish+recipe+turmeric+lime",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg kingfish fillets (60 x 150 g); 15 g turmeric; 15 g cumin; 80 g garlic; 160 ml lime juice; 80 ml olive oil; coriander."
+     ],
+     [
+      "Method",
+      "Marinate 30 minutes. Bake at 200°C for 9 minutes to 63°C."
+     ],
+     [
+      "Travel",
+      "One layer. Coriander on site."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Fahsa, Shredded Beef Stew",
+    "url": "https://www.youtube.com/results?search_query=yemeni+fahsa+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef shank or chuck; 1.5 kg onion; 160 g garlic; 1.5 kg tomato; 40 g hawaij; 4.4 L stock."
+     ],
+     [
+      "Method",
+      "Braise at 150°C for 3 hours 30. Shred the beef back into its reduced broth."
+     ],
+     [
+      "Travel",
+      "Ideal. The traditional whipped fenugreek topping is optional and best made on site."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Hawaij Roast Sweet Potato",
+    "url": "https://www.youtube.com/results?search_query=spiced+roasted+sweet+potato+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.9 kg sweet potato; 120 ml olive oil; 25 g hawaij."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 28 minutes."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Chicken Madhbi",
+    "url": "https://www.youtube.com/results?search_query=chicken+madhbi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "6.1 kg chicken quarters; 40 g spice mix (cumin, black pepper, coriander, turmeric); 80 g garlic; 100 ml lemon juice; 80 g salt; 2 kg basmati; 3.1 L stock."
+     ],
+     [
+      "Method",
+      "Madhbi is traditionally grilled on hot stones. Chargrill, or roast on racks at 240°C for 35 to 40 minutes to 75°C. Cook the rice in the stock with whole spices."
+     ],
+     [
+      "Travel",
+      "Chicken on the rice, lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Omani Shuwa-Style Slow Lamb",
+    "url": "https://www.youtube.com/results?search_query=omani+shuwa+oven+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "8.6 kg lamb shoulder or leg; 170 g garlic; 45 g cumin; 45 g coriander; 30 g black pepper; 20 g turmeric; 15 g cinnamon; 15 g cardamom; 15 g chilli; 225 ml vinegar; 140 ml olive oil; 110 g date paste; 110 g salt."
+     ],
+     [
+      "Method",
+      "Rub and marinate 24 hours. Wrap in parchment then foil and cook at 140°C for 6 to 7 hours. Shred."
+     ],
+     [
+      "Travel",
+      "Keep wrapped until service. Start the day before."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Roasted Aubergine with Sahawiq",
+    "url": "https://www.youtube.com/results?search_query=sahawiq+zhug+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "3.9 kg aubergine wedges; 90 ml olive oil. Sahawiq: 250 g coriander; 8 green chillies; 50 g garlic; 6 g cumin; 6 g cardamom; 100 ml lemon juice; 80 ml olive oil."
+     ],
+     [
+      "Method",
+      "Roast the aubergine at 230°C for 22 minutes. Blend the sahawiq."
+     ],
+     [
+      "Travel",
+      "Sahawiq travels cold and is spooned over on site."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Cumin Cabbage & Carrots",
+    "url": "https://www.youtube.com/results?search_query=cumin+cabbage+carrot+stir+fry",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.9 kg cabbage; 1.5 kg carrots; 15 g cumin seeds; 7 g turmeric; 60 ml olive oil."
+     ],
+     [
+      "Method",
+      "Sizzle the cumin, add the vegetables and cook 6 minutes."
+     ],
+     [
+      "Travel",
+      "Cook to 80% and vent before lidding."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 4,
+  "d": 1,
+  "theme": "Egypt",
+  "fuel": "Carb Load",
+  "allerg": "Allergens to label: fish, gluten (orzo, macaroni), tree nuts and sesame (dukkah), milk (yogurt).",
+  "menu": {
+   "Theme": "Egypt",
+   "Soup": "Chicken & Orzo Soup (Lisan Asfour)",
+   "Chicken": "Dukkah-Crusted Chicken Breast",
+   "Fish": "Alexandrian Baked Seabream",
+   "Meat": "Kebab Halla: Braised Beef & Onions",
+   "Starch": "Koshari",
+   "Saudi dish": "Mulukhiyah with Chicken",
+   "Middle Eastern dish": "Egyptian Mesaqa'a with Beef",
+   "Vegetable 1": "Torly: Egyptian Baked Vegetables",
+   "Vegetable 2": "Cumin Carrots with Lemon & Parsley"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Chicken & Orzo (Lisan Asfour)",
+    "url": "https://www.youtube.com/results?search_query=lisan+asfour+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "650 g orzo; 9.4 L chicken stock; 1.3 kg shredded chicken; 550 g onion; 15 g ground cardamom; 50 ml olive oil; lemon; parsley."
+     ],
+     [
+      "Method",
+      "Toast the orzo golden in the oil. Add onion, stock and cardamom and simmer 8 minutes. Add chicken."
+     ],
+     [
+      "Travel",
+      "Orzo swells. Undercook by 2 minutes and send 1.3 L hot stock."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Dukkah-Crusted Chicken Breast",
+    "url": "https://www.youtube.com/results?search_query=dukkah+crusted+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 breasts)",
+      "9 kg chicken breasts (60 x 150 g); 500 g yogurt; 60 g garlic; lemon. Dukkah: 200 g hazelnuts; 100 g sesame seeds; 45 g coriander seed; 35 g cumin seed; 10 g black pepper; 15 g salt, toasted and crushed."
+     ],
+     [
+      "Method",
+      "Marinate in the yogurt for 4 hours. Press dukkah on top and bake at 210°C for 14 to 16 minutes to 75°C."
+     ],
+     [
+      "Travel",
+      "Vent before lidding. Label nuts and sesame clearly."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Alexandrian Baked Seabream",
+    "url": "https://www.youtube.com/results?search_query=egyptian+baked+fish+singari+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabream fillets (60 x 150 g); 1 kg onion, 1 kg peppers and 1 kg tomato, all thin-sliced; 100 g garlic; 30 g cumin; 15 g ground coriander; 10 g chilli; 200 ml lemon juice; 160 ml olive oil; parsley."
+     ],
+     [
+      "Method",
+      "Rub the fish with garlic, cumin and lemon for 30 minutes. Lay it on the vegetable bed and bake at 200°C for 10 minutes."
+     ],
+     [
+      "Travel",
+      "The vegetable bed keeps it moist."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Kebab Halla, Braised Beef & Onions",
+    "url": "https://www.youtube.com/results?search_query=kebab+halla+egyptian+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck or topside cubes; 4.4 kg sliced onion; 30 g black pepper; 20 g baharat; 6 bay leaves; 8 cardamom pods; 1.5 L stock."
+     ],
+     [
+      "Method",
+      "Sear the beef. Cook the onions slowly for 25 minutes until deep golden. Return the beef, add stock, cover and braise at 160°C for 2 hours to 2 hours 30 until the onions melt into a gravy."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Koshari",
+    "url": "https://www.youtube.com/results?search_query=egyptian+koshari+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "550 g brown lentils; 550 g rice; 450 g small macaroni; 350 g cooked chickpeas. Sauce: 1.1 kg passata; 45 g garlic; 35 ml vinegar; 9 g cumin; 6 g chilli. Onions: 550 g sliced onion tossed with 25 g cornflour and 35 ml olive oil."
+     ],
+     [
+      "Method",
+      "Cook the lentils 20 minutes, then cook the rice with them. Boil the pasta separately. Simmer the sauce 15 minutes. Bake the onions at 200°C for 25 minutes until crisp. Layer rice and lentils, pasta, chickpeas."
+     ],
+     [
+      "Travel",
+      "Base, sauce and onions in three containers. The onions only stay crisp if they travel dry. The best pre-match carbohydrate dish in the cycle."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Mulukhiyah with Chicken",
+    "url": "https://www.youtube.com/results?search_query=mulukhiyah+with+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.9 kg frozen minced mulukhiyah; 4.7 kg chicken pieces; 3.3 L chicken broth; 140 g garlic; 30 g ground coriander; 40 ml olive oil; lemon; 1.4 kg white rice, cooked separately."
+     ],
+     [
+      "Method",
+      "Poach the chicken with onion, cardamom and bay, then roast at 220°C for 10 minutes. Simmer the mulukhiyah gently in the broth for 10 minutes, uncovered and never at a hard boil. Fry the garlic and coriander golden and tip in sizzling."
+     ],
+     [
+      "Travel",
+      "Mulukhiyah, chicken and rice in three trays."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Egyptian Mesaqa'a with Beef",
+    "url": "https://www.youtube.com/results?search_query=egyptian+mesaka+moussaka+with+minced+meat+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "3.5 kg aubergine slices; 900 g peppers; 1.8 kg lean beef mince; 550 g onion; 70 g garlic; 2.7 kg tomato sauce; 35 ml vinegar; 9 g cumin."
+     ],
+     [
+      "Method",
+      "Roast the aubergine and peppers at 230°C for 15 minutes, in place of frying. Brown the mince with onion and garlic. Layer vegetables, mince and sauce and bake at 180°C for 35 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. Baked in its travel tray."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Torly, Egyptian Baked Vegetables",
+    "url": "https://www.youtube.com/results?search_query=egyptian+torly+vegetable+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "600 g each of courgette, carrot, green beans, peas and aubergine; 1 kg tomato sauce; 300 g onion; 40 g garlic."
+     ],
+     [
+      "Method",
+      "Combine and bake covered at 180°C for 40 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Cumin Carrots with Lemon & Parsley",
+    "url": "https://www.youtube.com/results?search_query=cumin+roasted+carrots+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg carrots; 90 ml olive oil; 20 g cumin; lemon; parsley."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 25 minutes."
+     ],
+     [
+      "Travel",
+      "Lemon and parsley on site."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 4,
+  "d": 2,
+  "theme": "Korea",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, soy, sesame, gluten (soy sauce, gochujang), milk (zurbian yogurt).",
+  "menu": {
+   "Theme": "Korea",
+   "Soup": "Korean Chicken & Rice Soup",
+   "Chicken": "Dakgalbi: Gochujang Chicken with Cabbage & Sweet Potato",
+   "Fish": "Soy-Braised Seabass with Radish",
+   "Meat": "Galbi-Jjim Style Braised Beef",
+   "Starch": "Japchae: Sweet Potato Noodles & Vegetables",
+   "Saudi dish": "Chicken Zurbian",
+   "Middle Eastern dish": "Hashweh: Spiced Beef Rice",
+   "Vegetable 1": "Stir-Fried Courgette with Sesame",
+   "Vegetable 2": "Broccoli with Sesame-Garlic Dressing"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Korean Chicken & Rice Soup (Dak Gomtang)",
+    "url": "https://www.youtube.com/results?search_query=dak+gomtang+korean+chicken+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "9 L chicken stock; 250 g garlic; 150 g ginger; 500 g spring onion; 1.5 kg shredded chicken; 500 g cooked rice; black pepper."
+     ],
+     [
+      "Method",
+      "Simmer the stock with garlic, ginger and spring onion whites for 20 minutes and strain. Add chicken and rice."
+     ],
+     [
+      "Travel",
+      "Spring onion greens on site."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Dakgalbi, Gochujang Chicken with Cabbage & Sweet Potato",
+    "url": "https://www.youtube.com/results?search_query=dakgalbi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 300 g gochujang (halal-certified); 60 g Korean chilli flakes; 200 ml light soy; 120 g honey; 100 g garlic; 60 g ginger; 60 ml sesame oil; 2.1 kg cabbage chunks; 1 kg sweet potato batons; 500 g onion."
+     ],
+     [
+      "Method",
+      "Marinate 4 hours. Roast the vegetables at 220°C for 15 minutes. Spread the chicken over and roast 15 to 18 minutes more, then toss."
+     ],
+     [
+      "Travel",
+      "Chicken and vegetables in one tray."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Soy-Braised Seabass with Radish",
+    "url": "https://www.youtube.com/results?search_query=korean+braised+fish+radish+saengseon+jorim",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabass fillets (60 x 150 g); 2 kg white radish in 1 cm half-moons; 400 ml light soy; 1.5 L water; 60 g Korean chilli flakes; 80 g garlic; 40 g ginger; 60 g honey; spring onion."
+     ],
+     [
+      "Method",
+      "Simmer the radish in the liquid for 15 minutes until tender. Lay the fish on top, baste and bake at 180°C for 8 to 10 minutes."
+     ],
+     [
+      "Travel",
+      "Travels in its braising liquid."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Galbi-Jjim Style Braised Beef",
+    "url": "https://www.youtube.com/results?search_query=galbi+jjim+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck or boneless short rib; 750 ml light soy; 450 g pear and 300 g onion, puréed; 225 g honey; 160 g garlic; 90 g ginger; 90 ml sesame oil; 1.5 kg carrots; 1.5 kg white radish; 450 g mushrooms; 3 L water."
+     ],
+     [
+      "Method",
+      "Blanch the beef 5 minutes and rinse for a clear sauce. Braise with the sauce at 150°C for 2 hours 30. Vegetables go in for the last 40 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Japchae, Sweet Potato Noodles & Vegetables",
+    "url": "https://www.youtube.com/results?search_query=japchae+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "1.1 kg sweet potato glass noodles; 450 g spinach; 375 g carrot; 375 g peppers; 300 g mushrooms; 225 g onion; 150 ml light soy; 45 g honey; 60 ml sesame oil; 30 g garlic; sesame seeds."
+     ],
+     [
+      "Method",
+      "Boil the noodles 6 to 7 minutes, rinse, cut and toss with half the sauce. Stir-fry each vegetable for 1 to 2 minutes and combine."
+     ],
+     [
+      "Travel",
+      "Good warm or at room temperature. A little sesame oil stops it sticking."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Chicken Zurbian",
+    "url": "https://www.youtube.com/results?search_query=zurbian+chicken+rice+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.6 kg basmati; 4.9 kg chicken pieces; 650 g yogurt; 800 g onion, half of it oven-crisped; 800 g roasted potato cubes; 50 g zurbian spice (cumin, coriander, cardamom, cinnamon, clove, turmeric); 1 g saffron; 70 g ginger-garlic paste."
+     ],
+     [
+      "Method",
+      "Marinate the chicken in yogurt, spices and the soft onions for 4 hours, then cook 25 minutes in its own sauce. Parboil the rice 6 minutes. Layer chicken, potatoes, rice, saffron and crisp onions, seal and bake at 170°C for 35 minutes."
+     ],
+     [
+      "Travel",
+      "Travels sealed in its baking tray."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Hashweh, Spiced Beef Rice",
+    "url": "https://www.youtube.com/results?search_query=hashweh+rice+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "2.5 kg basmati; 2.5 kg lean beef mince; 600 g onion; 30 g seven-spice; 10 g cinnamon; 3.7 L stock; 120 g toasted almonds and pine nuts."
+     ],
+     [
+      "Method",
+      "Brown the mince with onion and spices. Add rice and stock, cover and cook 18 minutes. Rest 10 minutes."
+     ],
+     [
+      "Travel",
+      "Lid tight. Nuts separate and labelled."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Stir-Fried Courgette with Sesame",
+    "url": "https://www.youtube.com/results?search_query=hobak+bokkeum+korean+zucchini+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg courgette half-moons; 60 g garlic; 45 ml sesame oil; sesame seeds."
+     ],
+     [
+      "Method",
+      "Salt 10 minutes and pat dry. Stir-fry 3 minutes with the garlic."
+     ],
+     [
+      "Travel",
+      "Undercook and vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Broccoli with Sesame-Garlic Dressing",
+    "url": "https://www.youtube.com/results?search_query=korean+broccoli+sesame+side+dish",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg broccoli; 60 ml sesame oil; 60 ml light soy; 30 g garlic; sesame seeds."
+     ],
+     [
+      "Method",
+      "Steam 3 minutes."
+     ],
+     [
+      "Travel",
+      "Dress on site."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 4,
+  "d": 3,
+  "theme": "Portugal & Brazil",
+  "fuel": "Recovery",
+  "allerg": "Allergens to label: fish, milk (mansaf yogurt), tree nuts (mansaf garnish).",
+  "menu": {
+   "Theme": "Portugal & Brazil",
+   "Soup": "Caldo Verde",
+   "Chicken": "Piri-Piri Roast Chicken",
+   "Fish": "Moqueca: Hammour with Coconut & Peppers",
+   "Meat": "Roast Beef Rump with Vinagrete (live carve)",
+   "Starch": "Punched Potatoes with Garlic",
+   "Saudi dish": "Northern-Style Lamb Mansaf",
+   "Middle Eastern dish": "Ful Medames",
+   "Vegetable 1": "Roasted Peppers, Onions & Tomatoes",
+   "Vegetable 2": "Green Beans & Carrots with Olive Oil & Lemon"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Caldo Verde",
+    "url": "https://www.youtube.com/results?search_query=caldo+verde+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "3.3 kg potatoes; 650 g onion; 130 g garlic; 6.5 L chicken stock; 850 g finely shredded kale; 425 g sliced smoked turkey sausage (optional); 90 ml olive oil."
+     ],
+     [
+      "Method",
+      "Simmer potato and onion 20 minutes and blend. Add the kale for 5 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well. The video will show pork sausage; use turkey or leave it out."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Piri-Piri Roast Chicken",
+    "url": "https://www.youtube.com/results?search_query=piri+piri+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 150 g red chillies; 300 g roasted red pepper; 100 g garlic; 200 ml lemon juice; 100 ml red wine vinegar; 150 ml olive oil; 35 g smoked paprika; 15 g oregano; 90 g salt."
+     ],
+     [
+      "Method",
+      "Blend the sauce. Marinate with two-thirds for 12 hours. Roast at 230°C for 16 to 18 minutes, basting."
+     ],
+     [
+      "Travel",
+      "Simmer the remaining sauce 5 minutes and send it on the side so players choose their heat."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Moqueca, Hammour with Coconut & Peppers",
+    "url": "https://www.youtube.com/results?search_query=moqueca+brazilian+fish+stew+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg hammour in 5 cm pieces (60 x 150 g); 160 ml lime juice; 60 g garlic; 1 kg onion; 1.5 kg red and yellow peppers; 1.5 kg tomato; 2 L light coconut milk; 30 ml olive oil with 10 g paprika; 160 g coriander."
+     ],
+     [
+      "Method",
+      "Marinate the fish in lime, garlic and salt for 30 minutes. Sweat the layered vegetables 8 minutes, add coconut milk and simmer 10. Add the fish for 6 to 8 minutes."
+     ],
+     [
+      "Travel",
+      "Fish in sauce. Coriander on site."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Roast Beef Rump with Vinagrete (Live Carve)",
+    "url": "https://www.youtube.com/results?search_query=picanha+oven+roast+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg rump cap or sirloin, fat scored; 160 g coarse salt; 90 g garlic; black pepper. Vinagrete: 1.2 kg tomato; 600 g onion; 450 g peppers, fine dice; 225 ml olive oil; 160 ml vinegar; parsley."
+     ],
+     [
+      "Method",
+      "Sear, then roast at 160°C to 54°C core, about 50 to 60 minutes. Rest 20 minutes."
+     ],
+     [
+      "Travel",
+      "Transport the joints whole and wrapped, and carve on site. If nobody can carve at Al Watani, slice and send in a little hot stock, accepting it will arrive medium-well. Vinagrete travels cold."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Punched Potatoes with Garlic",
+    "url": "https://www.youtube.com/results?search_query=batatas+a+murro+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.6 kg small potatoes; 225 ml olive oil; 150 g sliced garlic; parsley."
+     ],
+     [
+      "Method",
+      "Bake whole on a bed of salt at 200°C for 40 minutes. Punch each to split it. Pour warm garlic oil over."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Northern-Style Lamb Mansaf",
+    "url": "https://www.youtube.com/results?search_query=lamb+mansaf+jameed+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "5.9 kg lamb on the bone; 500 g jameed, soaked overnight and blended (or 2 kg low-fat yogurt stabilised with 30 g cornflour); 2 L lamb broth; 2 kg rice with 5 g turmeric; thin shrak bread; 100 g toasted almonds."
+     ],
+     [
+      "Method",
+      "Simmer the lamb with onion, bay and cardamom for 90 minutes and strain the broth. Whisk the jameed into the broth and simmer 15 minutes, stirring. Add the lamb for 20 minutes. Cook the turmeric rice."
+     ],
+     [
+      "Travel",
+      "Yogurt sauce hot in its own container and never at a hard boil. Almonds separate."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Ful Medames",
+    "url": "https://www.youtube.com/results?search_query=ful+medames+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "7.1 kg cooked small fava beans with their liquor; 180 g garlic; 35 g cumin; 550 ml lemon juice; 275 ml olive oil; 1.4 kg diced tomato; parsley; chilli."
+     ],
+     [
+      "Method",
+      "Warm the beans in their liquor for 15 minutes and crush a third. Stir in garlic, cumin and lemon."
+     ],
+     [
+      "Travel",
+      "Holds very well. Tomato, parsley, chilli and olive oil go on at the buffet. A meat-free option with plant protein."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Roasted Peppers, Onions & Tomatoes",
+    "url": "https://www.youtube.com/results?search_query=roasted+peppers+onions+tomatoes+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "1.8 kg peppers; 1.5 kg onion; 1.2 kg tomatoes; garlic; oregano; 90 ml olive oil."
+     ],
+     [
+      "Method",
+      "Roast at 230°C for 20 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Green Beans & Carrots with Olive Oil & Lemon",
+    "url": "https://www.youtube.com/results?search_query=steamed+green+beans+and+carrots+lemon",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.2 kg green beans; 2.2 kg carrots; 70 ml olive oil; lemon."
+     ],
+     [
+      "Method",
+      "Steam 4 to 5 minutes."
+     ],
+     [
+      "Travel",
+      "Cook to 80%. Dress on site."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 4,
+  "d": 4,
+  "theme": "Sicily",
+  "fuel": "Light",
+  "allerg": "Allergens to label: fish, tree nuts (pistachio, pine nuts), gluten (crumb, pearl couscous), celery.",
+  "menu": {
+   "Theme": "Sicily",
+   "Soup": "Roasted Courgette & Basil Soup",
+   "Chicken": "Orange & Fennel Seed Roast Chicken",
+   "Fish": "Seabream with Orange, Pistachio & Herb Crumb",
+   "Meat": "Beef Spezzatino with Peas",
+   "Starch": "Lemon-Herb Pearl Couscous",
+   "Saudi dish": "Sayadiyah",
+   "Middle Eastern dish": "Stuffed Peppers & Tomatoes",
+   "Vegetable 1": "Warm Caponata",
+   "Vegetable 2": "Cabbage & Chard with Garlic & Chilli"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Roasted Courgette & Basil",
+    "url": "https://www.youtube.com/results?search_query=courgette+basil+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "5.4 kg courgette; 650 g onion; 425 g potato; 90 g garlic; 5.4 L vegetable stock; 130 g basil; lemon."
+     ],
+     [
+      "Method",
+      "Roast the courgette at 220°C for 15 minutes. Simmer with potato and onion for 15 minutes. Blend with the basil just before dispatch to keep the colour."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Orange & Fennel Seed Roast Chicken",
+    "url": "https://www.youtube.com/results?search_query=orange+fennel+roast+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); juice and zest of 9 oranges; 35 g crushed fennel seed; 80 g garlic; 100 ml olive oil; rosemary; 90 g salt; 2.1 kg sliced fennel; 300 g green olives."
+     ],
+     [
+      "Method",
+      "Marinate 6 hours. Roast on the bed of fennel at 220°C for 20 minutes. Reduce the juices."
+     ],
+     [
+      "Travel",
+      "Pack with the fennel and juices."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Seabream with Orange, Pistachio & Herb Crumb",
+    "url": "https://www.youtube.com/results?search_query=pistachio+crusted+fish+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabream fillets (60 x 150 g); 300 g wholemeal breadcrumbs; 160 g chopped pistachios; zest of 4 oranges; 80 g parsley; 20 g mint; 80 ml olive oil."
+     ],
+     [
+      "Method",
+      "Top the fillets and bake at 210°C for 9 minutes."
+     ],
+     [
+      "Travel",
+      "Vent 3 minutes before lidding. Label nuts."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Beef Spezzatino with Peas",
+    "url": "https://www.youtube.com/results?search_query=spezzatino+di+manzo+con+piselli+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg beef chuck in 3 cm pieces; 1.2 kg onion; 750 g carrot; 600 g celery; 225 g tomato paste; 2.2 kg crushed tomato; 3.8 L stock; 160 ml red wine vinegar; bay; rosemary; 1.5 kg peas."
+     ],
+     [
+      "Method",
+      "Brown the beef, add the rest and braise at 160°C for 2 hours 30."
+     ],
+     [
+      "Travel",
+      "Stir the peas in just before boxing so they stay green."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Lemon-Herb Pearl Couscous",
+    "url": "https://www.youtube.com/results?search_query=pearl+couscous+lemon+herbs+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "2.6 kg pearl couscous (moghrabieh or fregola); 100 ml extra virgin olive oil; zest and juice of 5 lemons; parsley; basil."
+     ],
+     [
+      "Method",
+      "Boil in stock like pasta for 8 to 10 minutes and drain. Dress with oil and lemon."
+     ],
+     [
+      "Travel",
+      "Loosen with a little oil on arrival. Herbs on site."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Sayadiyah",
+    "url": "https://www.youtube.com/results?search_query=sayadieh+fish+rice+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.7 kg basmati; 5.2 kg hammour or kingfish fillet pieces; 1.7 kg sliced onion; 90 ml olive oil; 35 g cumin; 15 g ground coriander; 9 g turmeric; 2.6 L fish stock; 70 g pine nuts."
+     ],
+     [
+      "Method",
+      "Caramelise the onions slowly for 35 to 40 minutes until dark brown. Blend half into the stock for colour and cook the rice in it. Spice the fish and bake at 200°C for 9 minutes, in place of frying. Remaining onions on top."
+     ],
+     [
+      "Travel",
+      "Fish on top of the rice, one layer. Pine nuts separate."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Stuffed Peppers & Tomatoes",
+    "url": "https://www.youtube.com/results?search_query=mahshi+stuffed+peppers+tomatoes+rice+vegetarian+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "20 peppers and 20 tomatoes, hollowed; 1.1 kg short-grain rice; 550 g tomato pulp; 225 g onion; 140 g parsley; 45 g mint; 70 ml olive oil; 10 g seven-spice; 1.1 L tomato stock."
+     ],
+     [
+      "Method",
+      "Mix the filling and fill each vegetable three-quarters full. Pack into deep trays, pour the stock around and bake covered at 180°C for 60 to 70 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal. A meat-free option."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Warm Caponata",
+    "url": "https://www.youtube.com/results?search_query=caponata+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.2 kg aubergine cubes, roasted at 230°C for 15 minutes; 550 g celery; 550 g onion; 850 g tomato; 160 g olives; 90 g capers; 90 ml red wine vinegar; 45 g honey; basil."
+     ],
+     [
+      "Method",
+      "Soften celery and onion, add tomato, olives, capers, vinegar and honey. Fold in the aubergine and cook 10 minutes."
+     ],
+     [
+      "Travel",
+      "Better after resting, so it suits the journey."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Cabbage & Chard with Garlic & Chilli",
+    "url": "https://www.youtube.com/results?search_query=sauteed+cabbage+chard+garlic+chilli",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg cabbage and chard; 90 g garlic; 7 g chilli; 70 ml olive oil."
+     ],
+     [
+      "Method",
+      "Sauté 4 to 5 minutes."
+     ],
+     [
+      "Travel",
+      "Undercook and vent before lidding."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 4,
+  "d": 5,
+  "theme": "Gulf Table",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, gluten (oats), milk (yogurt), sesame.",
+  "menu": {
+   "Theme": "Gulf Table",
+   "Soup": "Saudi Oat & Chicken Soup",
+   "Chicken": "Loomi & Lemon Roast Chicken",
+   "Fish": "Baharat Red Snapper with Date & Tamarind Glaze",
+   "Meat": "Beef Salona",
+   "Starch": "Saffron & Cardamom Roast Potatoes",
+   "Saudi dish": "Chicken Madghout",
+   "Middle Eastern dish": "Chicken Fatteh",
+   "Vegetable 1": "Pumpkin with Date Molasses & Sesame",
+   "Vegetable 2": "Baharat Cauliflower & Chickpeas"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Saudi Oat & Chicken Soup (Shorbat Shofan)",
+    "url": "https://www.youtube.com/results?search_query=saudi+oat+soup+shorbat+shofan+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "700 g rolled oats; 1.2 kg shredded chicken; 700 g onion; 950 g blended tomato; 140 g tomato paste; 25 g cumin; 20 g black pepper; 10 g turmeric; 8.3 L chicken stock; lemon; parsley."
+     ],
+     [
+      "Method",
+      "Sweat the onion, add paste, tomato and spices, then stock and oats. Simmer 20 minutes and add the chicken."
+     ],
+     [
+      "Travel",
+      "Thickens. Send 1.2 L hot stock."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Loomi & Lemon Roast Chicken",
+    "url": "https://www.youtube.com/results?search_query=dried+lime+loomi+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 45 g ground dried lime (loomi); 15 g turmeric; 100 g garlic; 200 ml lemon juice; 500 g yogurt; 100 ml olive oil; 90 g salt."
+     ],
+     [
+      "Method",
+      "Marinate 12 hours. Roast at 230°C for 16 to 18 minutes."
+     ],
+     [
+      "Travel",
+      "Pack with the tray juices."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Baharat Red Snapper with Date & Tamarind Glaze",
+    "url": "https://www.youtube.com/results?search_query=tamarind+date+glazed+fish+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg red snapper fillets (60 x 150 g); Rub: 30 g baharat; 10 g turmeric; 40 g salt; 60 ml olive oil. Glaze: 160 g date molasses; 100 g tamarind paste; 60 ml lemon juice; 20 g garlic; 4 g chilli; 160 ml water, simmered 5 minutes."
+     ],
+     [
+      "Method",
+      "Bake the rubbed fish at 200°C for 7 minutes. Brush with the glaze and give it 2 minutes more."
+     ],
+     [
+      "Travel",
+      "The glaze protects the fish. One layer."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Beef Salona",
+    "url": "https://www.youtube.com/results?search_query=beef+salona+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "10.5 kg beef cubes; 1.5 kg onion; 120 g garlic; 90 g ginger; 2.2 kg tomato; 180 g tomato paste; 60 g baharat; 15 g turmeric; 6 dried limes; 1.2 kg carrot; 1.2 kg courgette; 750 g okra; 4.4 L stock; coriander."
+     ],
+     [
+      "Method",
+      "Brown the beef with onion, garlic, ginger and spices. Add tomato and stock and braise 2 hours. Vegetables for the last 30 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Saffron & Cardamom Roast Potatoes",
+    "url": "https://www.youtube.com/results?search_query=saffron+roast+potatoes+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "5.8 kg potatoes; 10 g turmeric; 170 ml olive oil; 1 g saffron, bloomed; 10 g ground cardamom."
+     ],
+     [
+      "Method",
+      "Parboil 8 minutes with the turmeric. Toss with oil, saffron and cardamom and roast at 220°C for 35 to 40 minutes."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Chicken Madghout",
+    "url": "https://www.youtube.com/results?search_query=chicken+madghout+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.8 kg basmati, soaked; 5.3 kg chicken pieces; 700 g onion; 700 g tomato; 90 g tomato paste; 70 g garlic; 2 green chillies; 50 g spice mix (cumin, coriander, cardamom, cinnamon, black pepper, turmeric); 4 dried limes; 2.7 L stock."
+     ],
+     [
+      "Method",
+      "Brown the onion and chicken with the spices, add tomato and stock and cook 10 minutes under pressure, or simmer 25 minutes. Lay the rice on top without stirring. Cook 6 minutes under pressure with a natural release, or cover and bake at 180°C for 30 minutes."
+     ],
+     [
+      "Travel",
+      "One-pot dish, lid tight."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Chicken Fatteh",
+    "url": "https://www.youtube.com/results?search_query=chicken+fatteh+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "4.9 kg poached chicken, shredded; 1.5 kg cooked chickpeas in broth; 950 g Arabic bread, oven-toasted without oil; 1.9 kg low-fat yogurt with 60 g garlic, 150 g tahini and lemon; 100 g toasted almonds; paprika."
+     ],
+     [
+      "Method",
+      "Keep the chicken and chickpeas hot in a little broth. Whisk the yogurt sauce."
+     ],
+     [
+      "Travel",
+      "Four containers: bread dry, chicken and chickpeas hot, yogurt cold, nuts. Layer on site just before service. Contains gluten, milk, sesame and nuts."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Pumpkin with Date Molasses & Sesame",
+    "url": "https://www.youtube.com/results?search_query=roasted+pumpkin+date+molasses+sesame",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg pumpkin wedges; 90 ml olive oil; 60 g date molasses; 30 g sesame seeds."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 25 minutes. Molasses and sesame for the last 5 minutes."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Baharat Cauliflower & Chickpeas",
+    "url": "https://www.youtube.com/results?search_query=roasted+cauliflower+chickpeas+spiced+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "3.5 kg cauliflower; 850 g cooked chickpeas; 20 g baharat; 90 ml olive oil; lemon; parsley."
+     ],
+     [
+      "Method",
+      "Roast at 230°C for 18 minutes."
+     ],
+     [
+      "Travel",
+      "Vent before lidding. Lemon and parsley on site."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 4,
+  "d": 6,
+  "theme": "Tunisia & Algeria",
+  "fuel": "Build",
+  "allerg": "Allergens to label: fish, gluten (barley, couscous, jareesh), tree nuts (rice garnish).",
+  "menu": {
+   "Theme": "Tunisia & Algeria",
+   "Soup": "Tchicha: Barley & Tomato Soup",
+   "Chicken": "Harissa & Preserved Lemon Chicken",
+   "Fish": "Kabkabou: Fish with Cumin, Olives & Lemon",
+   "Meat": "Jelbana: Lamb, Pea & Artichoke Tagine",
+   "Starch": "Couscous with Broad Beans & Mint",
+   "Saudi dish": "Red Jareesh with Beef",
+   "Middle Eastern dish": "Riz a Djej: Chicken over Spiced Rice",
+   "Vegetable 1": "Mechouia: Charred Peppers & Tomato",
+   "Vegetable 2": "Carrots with Caraway, Garlic & Lemon"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Tchicha, Barley & Tomato",
+    "url": "https://www.youtube.com/results?search_query=tunisian+tchicha+barley+soup+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "900 g cracked barley; 750 g onion; 200 g tomato paste; 1 kg tomato; 50 g mild harissa; 25 g cumin; 9 L stock; lemon."
+     ],
+     [
+      "Method",
+      "Sweat the onion with paste, harissa and cumin. Add barley, tomato and stock and simmer 40 minutes."
+     ],
+     [
+      "Travel",
+      "Thickens. Send 1.3 L hot stock."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Harissa & Preserved Lemon Chicken",
+    "url": "https://www.youtube.com/results?search_query=harissa+preserved+lemon+roast+chicken+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 150 g mild harissa; 3 preserved lemons, blended; 100 g garlic; 15 g caraway; 15 g ground coriander; 150 ml olive oil; 80 g salt."
+     ],
+     [
+      "Method",
+      "Marinate 12 hours. Roast at 230°C for 16 to 18 minutes."
+     ],
+     [
+      "Travel",
+      "Pack with the tray juices."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Kabkabou, Fish with Cumin, Olives & Lemon",
+    "url": "https://www.youtube.com/results?search_query=kabkabou+tunisian+fish+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg white fish fillets (60 x 150 g); 600 g onion; 80 g garlic; 2 kg tomato; 80 g tomato paste; 20 g cumin; 4 g turmeric; 250 g olives; 80 g capers; 2 preserved lemons; 800 ml fish stock."
+     ],
+     [
+      "Method",
+      "Simmer the sauce 20 minutes. Lay the fillets in it and bake at 180°C for 9 minutes to 63°C."
+     ],
+     [
+      "Travel",
+      "Fish in sauce travels very well."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Jelbana, Lamb, Pea & Artichoke Tagine",
+    "url": "https://www.youtube.com/results?search_query=tajine+jelbana+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg lamb shoulder cubes; 1.5 kg onion; 15 g ginger; 15 g turmeric; 8 g cinnamon; 2.2 kg peas; 1.5 kg artichoke hearts; 4.4 L stock; lemon; parsley."
+     ],
+     [
+      "Method",
+      "Brown the lamb with onion and spices, add stock and braise 2 hours. Peas and artichokes go in for the last 15 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Couscous with Broad Beans & Mint",
+    "url": "https://www.youtube.com/results?search_query=couscous+broad+beans+mint+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "2.3 kg couscous; 2.5 L hot stock; 900 g broad beans; mint; 70 ml olive oil."
+     ],
+     [
+      "Method",
+      "Pour the stock over, cover 8 minutes and fluff with the oil. Fold in the blanched beans."
+     ],
+     [
+      "Travel",
+      "Fluff again on arrival. Mint on site."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Red Jareesh with Beef",
+    "url": "https://www.youtube.com/results?search_query=جريش+احمر+باللحم",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "1.6 kg jareesh, soaked 1 hour; 3.1 kg beef cubes; 850 g onion; 1 kg blended tomato; 160 g tomato paste; 20 g cumin; 10 g black pepper; 3 dried limes; 4.7 L stock."
+     ],
+     [
+      "Method",
+      "Simmer the beef with onion and spices for 60 minutes. Add jareesh, tomato and paste and cook low for 60 to 75 minutes, stirring, until thick."
+     ],
+     [
+      "Travel",
+      "Sets firm. Send 1 L hot stock and loosen on arrival."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Riz a Djej, Chicken over Spiced Rice",
+    "url": "https://www.youtube.com/results?search_query=riz+a+djej+lebanese+chicken+rice+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "1.6 kg basmati; 1.2 kg lean beef mince; 4.1 kg chicken pieces; 20 g seven-spice; 8 g cinnamon; 2.4 L chicken broth; 120 g toasted almonds and pine nuts."
+     ],
+     [
+      "Method",
+      "Poach the chicken 35 minutes and pull into large pieces. Brown the mince with the spices, add rice and broth and cook 18 minutes."
+     ],
+     [
+      "Travel",
+      "Chicken on top of the rice. Nuts separate."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Mechouia, Charred Peppers & Tomato",
+    "url": "https://www.youtube.com/results?search_query=mechouia+salad+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "2.2 kg peppers; 1.4 kg tomatoes; 700 g onion; 60 g garlic; 90 ml olive oil; 7 g caraway; lemon."
+     ],
+     [
+      "Method",
+      "Char at 250°C for 15 to 20 minutes. Peel roughly, chop and dress."
+     ],
+     [
+      "Travel",
+      "Good warm or at room temperature."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Carrots with Caraway, Garlic & Lemon",
+    "url": "https://www.youtube.com/results?search_query=tunisian+carrots+caraway+garlic+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.4 kg carrot chunks; 10 g caraway; 60 g garlic; 70 ml olive oil; lemon."
+     ],
+     [
+      "Method",
+      "Roast at 220°C for 25 minutes. Toss with garlic, caraway and lemon."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "w": 4,
+  "d": 7,
+  "theme": "Syria",
+  "fuel": "Light",
+  "allerg": "Allergens to label: fish, tree nuts (walnuts), gluten (freekeh, pasta, breadcrumbs).",
+  "menu": {
+   "Theme": "Syria",
+   "Soup": "Lentil & Chard Soup with Lemon",
+   "Chicken": "Farrouj Meshwi: Garlic & Lemon Chicken",
+   "Fish": "Seabass with Muhammara",
+   "Meat": "Kebab Hindi: Kofta in Tomato & Onion",
+   "Starch": "Freekeh with Onions",
+   "Saudi dish": "Fish Mandi",
+   "Middle Eastern dish": "Harak Osbao: Lentils, Pasta & Tamarind",
+   "Vegetable 1": "Broad Beans with Coriander & Olive Oil",
+   "Vegetable 2": "Courgettes with Garlic & Dried Mint"
+  },
+  "rec": [
+   {
+    "course": "Soup",
+    "name": "Lentil & Chard with Lemon",
+    "url": "https://www.youtube.com/results?search_query=lentil+swiss+chard+lemon+soup+adas+bi+hamod",
+    "parts": [
+     [
+      "Batch (60 people: 12 L, 40 bowls)",
+      "1.3 kg brown lentils; 1.3 kg chard; 650 g onion; 650 g potato; 130 g garlic; 15 g cumin; 7.6 L stock; 325 ml lemon juice."
+     ],
+     [
+      "Method",
+      "Simmer lentils, onion and potato 30 minutes. Add chard and garlic for 5 minutes. Lemon at the end."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Chicken",
+    "name": "Farrouj Meshwi, Garlic & Lemon Chicken",
+    "url": "https://www.youtube.com/results?search_query=farrouj+meshwi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 120 thighs, 60 portions)",
+      "10.2 kg boneless skinless chicken thighs (120 thighs); 200 g garlic; 300 ml lemon juice; 150 ml olive oil; 15 g paprika; 10 g white pepper; 90 g salt."
+     ],
+     [
+      "Method",
+      "Marinate 12 hours. Roast at 230°C for 16 to 18 minutes."
+     ],
+     [
+      "Travel",
+      "Pack with the juices. Garlic sauce travels cold."
+     ]
+    ]
+   },
+   {
+    "course": "Fish",
+    "name": "Seabass with Muhammara",
+    "url": "https://www.youtube.com/results?search_query=muhammara+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg seabass fillets (60 x 150 g); Muhammara: 1 kg roasted red peppers; 300 g walnuts; 100 g breadcrumbs; 80 ml pomegranate molasses; 20 g Aleppo pepper; 10 g cumin; 100 ml olive oil; lemon."
+     ],
+     [
+      "Method",
+      "Bake the seasoned fillets at 200°C for 8 to 9 minutes. Blend the muhammara."
+     ],
+     [
+      "Travel",
+      "Muhammara in its own container, served beside the fish and labelled as containing walnuts."
+     ]
+    ]
+   },
+   {
+    "course": "Meat",
+    "name": "Kebab Hindi, Kofta in Tomato & Onion",
+    "url": "https://www.youtube.com/results?search_query=kebab+hindi+syrian+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 12 kg meat, 60 portions)",
+      "12 kg lean mince; 900 g grated onion; 225 g parsley; 40 g seven-spice; 120 g salt. Sauce: 3 kg sliced onion; 6 kg crushed tomato; 160 g tomato paste; 90 ml pomegranate molasses; 1.5 L stock; 15 g Aleppo pepper."
+     ],
+     [
+      "Method",
+      "Shape kofta fingers and colour at 220°C for 10 minutes. Soften the onions, add the rest and simmer 20 minutes. Add the kofta for 15 minutes."
+     ],
+     [
+      "Travel",
+      "Ideal."
+     ]
+    ]
+   },
+   {
+    "course": "Starch",
+    "name": "Freekeh with Onions",
+    "url": "https://www.youtube.com/results?search_query=freekeh+pilaf+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 6 kg, 30 portions)",
+      "1.9 kg freekeh, rinsed; 600 g onion; 3.5 L stock; 50 ml olive oil; 5 g allspice."
+     ],
+     [
+      "Method",
+      "Soften the onion, add freekeh and stock, cover and cook 35 to 40 minutes."
+     ],
+     [
+      "Travel",
+      "Holds better than rice."
+     ]
+    ]
+   },
+   {
+    "course": "Saudi dish",
+    "name": "Fish Mandi",
+    "url": "https://www.youtube.com/results?search_query=fish+mandi+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 11.5 kg, 33 portions)",
+      "2 kg basmati; 5.9 kg kingfish or hammour pieces; 50 g mandi spice; 10 g turmeric; 80 g garlic; lemon; 600 g onion; 2.9 L stock."
+     ],
+     [
+      "Method",
+      "Cook the rice with onion, half the spice and the stock for 18 minutes. Rub the fish with the rest and roast at 220°C for 8 to 9 minutes. Smoke the rice with one hot coal under the lid for 5 minutes."
+     ],
+     [
+      "Travel",
+      "Fish on the rice in one layer."
+     ]
+    ]
+   },
+   {
+    "course": "Middle Eastern dish",
+    "name": "Harak Osbao, Lentils, Pasta & Tamarind",
+    "url": "https://www.youtube.com/results?search_query=harak+osbao+recipe",
+    "parts": [
+     [
+      "Batch (60 people: about 9.5 kg, 32 portions)",
+      "1.8 kg brown lentils; 1 kg small pasta; 1.8 kg onion, caramelised; 180 g tamarind paste; 120 ml pomegranate molasses; 120 g garlic; 250 g coriander; 180 ml olive oil; lemon; baked bread croutons; pomegranate seeds."
+     ],
+     [
+      "Method",
+      "Cook the lentils 25 minutes. Add pasta, tamarind and molasses and cook 10 minutes until thick. Stir in garlic and coriander fried in the oil."
+     ],
+     [
+      "Travel",
+      "Good warm or at room temperature, so it is a very safe traveller. Onions, croutons, coriander and pomegranate go on at the buffet. Meat-free."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 1",
+    "name": "Broad Beans with Coriander & Olive Oil",
+    "url": "https://www.youtube.com/results?search_query=foul+akhdar+bi+zeit+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "3.8 kg broad beans; 375 g onion; 80 g garlic; 130 g coriander; 100 ml olive oil; lemon."
+     ],
+     [
+      "Method",
+      "Soften onion and garlic, add the beans with a splash of water and braise 15 to 20 minutes. Coriander and lemon to finish."
+     ],
+     [
+      "Travel",
+      "Holds well."
+     ]
+    ]
+   },
+   {
+    "course": "Vegetable 2",
+    "name": "Courgettes with Garlic & Dried Mint",
+    "url": "https://www.youtube.com/results?search_query=courgette+garlic+dried+mint+recipe",
+    "parts": [
+     [
+      "Batch (60 people: 4.5 kg, 30 portions)",
+      "4.3 kg courgettes; 90 ml olive oil; 60 g garlic; 10 g dried mint."
+     ],
+     [
+      "Method",
+      "Roast at 230°C for 12 minutes. Toss with garlic and mint."
+     ],
+     [
+      "Travel",
+      "Vent before lidding."
+     ]
+    ]
+   }
+  ]
+ }
+]

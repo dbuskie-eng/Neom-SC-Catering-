@@ -1,0 +1,2067 @@
+[
+ {
+  "key": "dinner",
+  "kicker": "MD-1  ·  9.00 PM",
+  "title": "Arrival Dinner",
+  "sub": "Refuel after travel: carbohydrate-rich, familiar food",
+  "allerg": "gluten (tortillas, pasta, bread, crumble bars, cheesecake base), milk (yogurt, feta, mozzarella, goat's cheese, cheesecake), egg (boiled eggs, crumble bars, cheesecake), fish (salmon, tuna), sesame (hummus, baba ghanouj), tree nuts (pesto)",
+  "menu": [
+   [
+    "SOUP",
+    "Sweet potato, cauliflower and spring onion soup: vegetables only, no fat"
+   ],
+   [
+    "STARTER",
+    "Grilled chicken tacos with tomato, onion, and yogurt and herb sauce"
+   ],
+   [
+    "SALADS",
+    "Roasted beetroot and butternut with goat's cheese; quinoa, mango and spinach; rocket; hummus, tabbouleh, baba ghanouj"
+   ],
+   [
+    "MAINS",
+    "Grilled salmon; braised chicken thighs, garlic and lemon; sirloin steak fajitas; grilled chicken fillets"
+   ],
+   [
+    "GARNISH",
+    "Spaghetti, bolognese and tomato sauce on the side; light pesto penne; sweet potato wedges; grilled vegetables; basmati rice"
+   ],
+   [
+    "SALAD BAR",
+    "Mixed leaves, raw vegetables, herbs, olives, feta, light mozzarella, boiled eggs, tuna in water"
+   ],
+   [
+    "SAUCES",
+    "Yogurt sauce, light pesto, olive oil, balsamic, lemon, dried herbs; sweet chilli on the side"
+   ],
+   [
+    "DESSERT",
+    "Cherry and oat crumble bars; light red-fruit cheesecake; fruit, berries, dates; low-fat laban and honey"
+   ],
+   [
+    "DRINKS",
+    "Still and sparkling water; fresh orange, carrot, beetroot and lemon juice; coffee and tea; 6 breads"
+   ]
+  ],
+  "setout": [
+   [
+    "Mixed leaves (lollo rosso, baby lettuce, rocket, iceberg)",
+    "2.1 kg",
+    "Washed, spun dry"
+   ],
+   [
+    "Red and yellow peppers",
+    "1 kg",
+    "Strips"
+   ],
+   [
+    "Tomatoes and cucumber, peeled",
+    "1 kg each",
+    "Sliced"
+   ],
+   [
+    "Carrot",
+    "700 g",
+    "Strips or grated"
+   ],
+   [
+    "Celery",
+    "500 g",
+    "Sticks"
+   ],
+   [
+    "Cherry tomatoes and sweetcorn",
+    "900 g, 700 g",
+    "Halved; drained"
+   ],
+   [
+    "Raw beetroot",
+    "700 g",
+    "Grated"
+   ],
+   [
+    "Red onion and pickled ginger",
+    "350 g, 250 g",
+    "Thin slices"
+   ],
+   [
+    "Avocado",
+    "10",
+    "Sliced last, lemon on top"
+   ],
+   [
+    "Herbs: dill, parsley, chives, chopped onion",
+    "350 g",
+    "Small bowls"
+   ],
+   [
+    "Olives, black and green",
+    "500 g",
+    "Drained"
+   ],
+   [
+    "Feta and light mozzarella",
+    "700 g each",
+    "Diced; drained"
+   ],
+   [
+    "Hard-boiled eggs",
+    "25",
+    "Halved"
+   ],
+   [
+    "Tuna in water",
+    "2 kg",
+    "Drained, never in oil"
+   ],
+   [
+    "Hummus, baba ghanouj",
+    "1.8 kg each",
+    "Bowls"
+   ],
+   [
+    "Tabbouleh",
+    "3.5 kg",
+    "Dressed at service"
+   ],
+   [
+    "Yogurt sauce, light pesto",
+    "1 kg, 250 g",
+    "On the side"
+   ],
+   [
+    "Olive oil, balsamic, lemon wedges",
+    "2 bottles each, 18 lemons",
+    "On every table"
+   ],
+   [
+    "Bread, 6 types",
+    "70 portions",
+    "Sliced, with toaster"
+   ],
+   [
+    "Whole fruit, at least 5 types",
+    "105 pieces",
+    "Washed"
+   ],
+   [
+    "Cut fruit, at least 4 types",
+    "5.2 kg",
+    "Peeled, bite-size"
+   ],
+   [
+    "Berries, 2 types; dates and prunes",
+    "1.8 kg; 900 g",
+    "Rinsed; in bowls"
+   ],
+   [
+    "Low-fat laban, honey portions",
+    "50 each",
+    "Chilled"
+   ],
+   [
+    "Water: still, sparkling",
+    "72 still, 36 sparkling",
+    "Chilled, plus ice"
+   ],
+   [
+    "Fresh juices: orange; carrot; beetroot and lemon",
+    "10 L; 4 L; 3 L",
+    "No added sugar"
+   ]
+  ],
+  "recipes": [
+   {
+    "label": "SOUP",
+    "name": "Sweet Potato, Cauliflower & Spring Onion Soup",
+    "url": "https://www.youtube.com/results?search_query=sweet+potato+cauliflower+soup+no+oil",
+    "basis": "Per 300 ml bowl",
+    "div": [
+     "w",
+     300
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 bowls)",
+      "3.3 kg sweet potato; 2.2 kg cauliflower; 650 g onion; 325 g spring onion; 4.4 L vegetable stock; 1.1 L water; salt."
+     ],
+     [
+      "Method",
+      "Simmer the onion, sweet potato and cauliflower in the stock and water for 25 minutes. Blend smooth, season, and stir in sliced spring onion."
+     ],
+     [
+      "Service",
+      "Vegetables only: no oil, butter or cream. Hold at 75°C in a soup kettle and serve before the mains."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "STARTER",
+    "name": "Grilled Chicken Tacos",
+    "url": "https://www.youtube.com/results?search_query=grilled+chicken+tacos+healthy",
+    "basis": "Per taco",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 tacos)",
+      "40 small tortillas; 3.2 kg chicken breast; 40 ml olive oil; 3 lemons; 15 g sweet paprika; 15 g dried oregano; 800 g tomato; 400 g onion. Sauce: 800 g low-fat yogurt; 25 g herbs."
+     ],
+     [
+      "Method",
+      "Marinate the chicken in oil, lemon, paprika and oregano. Grill to 75°C, rest and slice. Warm the tortillas and fill with chicken, sliced tomato and onion."
+     ],
+     [
+      "Service",
+      "Assemble close to service. Yogurt and herb sauce on the side."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "SALAD",
+    "name": "Roasted Beetroot & Butternut with Whipped Goat's Cheese",
+    "url": "https://www.youtube.com/results?search_query=roasted+beetroot+butternut+goats+cheese+salad",
+    "basis": "Per 100 g",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions)",
+      "2 kg beetroot; 2 kg butternut; 40 ml olive oil; 130 g rocket. Dressing: 130 g roasted beetroot; 80 g honey; 40 ml lemon juice. 400 g goat's cheese whipped with 200 g low-fat yogurt."
+     ],
+     [
+      "Method",
+      "Roast the beetroot and butternut in wedges at 200°C for 35 minutes and cool. Blend the dressing. Whip the goat's cheese with the yogurt."
+     ],
+     [
+      "Service",
+      "Layer on rocket, dressing drizzled lightly, whipped cheese on the side."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "SALAD",
+    "name": "Quinoa, Mango & Spinach Salad",
+    "url": "https://www.youtube.com/results?search_query=quinoa+mango+spinach+salad",
+    "basis": "Per 100 g",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions)",
+      "800 g dry quinoa, cooked; 1.1 kg mango; 400 g baby spinach; 275 g red onion; 70 g mint. Dressing: 80 ml lime juice; 40 ml olive oil; 25 g honey."
+     ],
+     [
+      "Method",
+      "Simmer the quinoa 12 minutes, drain and cool on a tray. Mix with diced mango, onion and mint. Fold in the spinach at service."
+     ],
+     [
+      "Service",
+      "Dressing on the side or tossed just before service."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "MAIN",
+    "name": "Grilled Salmon with Lemon & Herbs",
+    "url": "https://www.youtube.com/results?search_query=grilled+salmon+lemon+herbs",
+    "basis": "Per 150 g fillet",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 fillets)",
+      "9 kg salmon fillet (60 x 150 g); 80 ml olive oil; 5 lemons; 60 g dill and parsley; salt."
+     ],
+     [
+      "Method",
+      "Brush with oil and season. Grill or bake at 200°C for 8 to 10 minutes to 63°C. Finish with lemon and herbs."
+     ],
+     [
+      "Service",
+      "Hold covered, no longer than 30 minutes. Lemon wedges alongside."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "MAIN",
+    "name": "Braised Chicken Thighs with Garlic & Lemon",
+    "url": "https://www.youtube.com/results?search_query=braised+chicken+thighs+garlic+lemon",
+    "basis": "Per 2 thighs",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "10 kg skinless boneless chicken thigh (120 thighs); 120 g garlic; 7 lemons; 2 L chicken stock; 35 g thyme; 60 ml olive oil. Herb yogurt: 1.6 kg low-fat yogurt; 80 g herbs; 20 g garlic."
+     ],
+     [
+      "Method",
+      "Colour the thighs lightly, add garlic, lemon, thyme and stock. Braise covered at 160°C for 35 minutes to 75°C. Reduce the juices and spoon over."
+     ],
+     [
+      "Service",
+      "Skinless only. Herb yogurt dressing on the side."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "MAIN",
+    "name": "Sirloin Steak Fajitas",
+    "url": "https://www.youtube.com/results?search_query=steak+fajitas+recipe+grilled",
+    "basis": "Per portion",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "8 kg sirloin, fat trimmed; 2.4 kg green peppers; 1.6 kg red onion; 1.6 kg mushrooms; 60 g sweet paprika; 20 g cumin; 20 g garlic powder; 80 ml olive oil; 5 limes; 60 small tortillas."
+     ],
+     [
+      "Method",
+      "Marinate the steak 2 hours. Grill to 75°C core, rest and slice thin. Grill the peppers, onion and mushrooms in strips."
+     ],
+     [
+      "Service",
+      "Steak and vegetables together, tortillas warm and covered. Nothing spicy."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "MAIN",
+    "name": "Grilled Chicken Fillets with Lemon & Herbs",
+    "url": "https://www.youtube.com/results?search_query=grilled+chicken+breast+lemon+herb",
+    "basis": "Per fillet",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 fillets)",
+      "9 kg chicken breast (60 x 150 g); 80 ml olive oil; 5 lemons; 35 g dried oregano; 35 g parsley; 20 g garlic."
+     ],
+     [
+      "Method",
+      "Marinate overnight, covered, in the fridge. Grill to 75°C and rest 5 minutes."
+     ],
+     [
+      "Service",
+      "Keep 10 fillets plain, salt only, for players who ask."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "GARNISH",
+    "name": "Sweet Potato Wedges with Honey & Paprika",
+    "url": "https://www.youtube.com/results?search_query=baked+sweet+potato+wedges+honey+paprika",
+    "basis": "Per 150 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 35 portions)",
+      "5.2 kg sweet potato; 60 ml olive oil; 70 g honey; 20 g sweet paprika; salt."
+     ],
+     [
+      "Method",
+      "Cut into wedges and roast at 220°C for 25 to 30 minutes. Toss with honey for the last 5 minutes."
+     ],
+     [
+      "Service",
+      "Baked, never deep-fried. Vent before covering so they stay crisp."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "GARNISH",
+    "name": "Spaghetti and Light Pesto Penne",
+    "url": "https://www.youtube.com/results?search_query=pesto+penne+pasta",
+    "basis": "Per 80 g dry pasta, plain",
+    "div": [
+     "d",
+     1
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 37 portions)",
+      "1.5 kg spaghetti; 1.5 kg penne; 150 g basil pesto (low amount); 300 g light mozzarella; bolognese and tomato sauce, 2 kg each (main menu cycle recipes)."
+     ],
+     [
+      "Method",
+      "Cook each pasta al dente in salted water. Toss the penne with the pesto only."
+     ],
+     [
+      "Service",
+      "Spaghetti plain, with bolognese and tomato sauce on the side. Mozzarella on the side."
+     ]
+    ],
+    "mtext": "80 g spaghetti"
+   },
+   {
+    "label": "GARNISH",
+    "name": "Grilled Vegetables",
+    "url": "https://www.youtube.com/results?search_query=grilled+vegetables+oven+tray",
+    "basis": "Per 150 g",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions)",
+      "1.6 kg tomatoes; 1.6 kg mushrooms; 1.1 kg red onion; 1.1 kg leeks; 1.1 kg asparagus; 50 ml olive oil; thyme; salt."
+     ],
+     [
+      "Method",
+      "Toss lightly in oil and roast at 220°C for 12 to 15 minutes, or grill."
+     ],
+     [
+      "Service",
+      "Little oil. Also used at lunch with pumpkin in place of the leeks."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "GARNISH",
+    "name": "Basmati Rice",
+    "url": "https://www.youtube.com/results?search_query=perfect+basmati+rice+absorption",
+    "basis": "Per 200 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 35 portions)",
+      "2.8 kg basmati; 4.2 L water; 25 g salt."
+     ],
+     [
+      "Method",
+      "Wash, soak 20 minutes and drain. Cook covered by absorption for 15 minutes, then rest 10 minutes."
+     ],
+     [
+      "Service",
+      "Plain, water and salt only. Lid on, held hot."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "DESSERT",
+    "name": "Cherry & Oat Crumble Bars",
+    "url": "https://www.youtube.com/results?search_query=cherry+oat+crumble+bars+healthy",
+    "basis": "Per bar",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 bars)",
+      "Base and crumble: 800 g rolled oats; 400 g wholemeal flour; 200 g honey; 160 ml olive oil; 3 eggs. Filling: 1.3 kg pitted cherries; 40 g cornflour; 80 g honey; 1 lemon."
+     ],
+     [
+      "Method",
+      "Press two-thirds of the oat mix into a lined tray. Cook the filling until thick and spread over. Crumble the rest on top and bake at 180°C for 30 minutes. Cool and cut into 40."
+     ],
+     [
+      "Service",
+      "Served at room temperature."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "DESSERT",
+    "name": "Light Red-Fruit Cheesecake",
+    "url": "https://www.youtube.com/results?search_query=light+greek+yogurt+cheesecake+baked",
+    "basis": "Per slice",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 slices)",
+      "Base: 550 g oat biscuits; 80 g honey. Filling: 1.3 kg light cream cheese; 1.3 kg 0% Greek yogurt; 200 g honey; 8 eggs; 40 g cornflour; 15 ml vanilla. Topping: 800 g mixed red berries."
+     ],
+     [
+      "Method",
+      "Press the crushed biscuits and honey into a lined tray. Beat the filling smooth, pour on and bake at 150°C for 40 minutes. Chill overnight and top with berries."
+     ],
+     [
+      "Service",
+      "Kept chilled at 5°C or below until service."
+     ]
+    ],
+    "mtext": null
+   }
+  ]
+ },
+ {
+  "key": "breakfast",
+  "kicker": "MATCH DAY  ·  6.00 TO 9.30 AM",
+  "title": "Breakfast",
+  "sub": "Steady carbohydrate and protein to start match day",
+  "allerg": "gluten (bread, cereals, oats, pancakes), milk (milk, yogurt, cheese), egg, soy (soy milk), tree nuts and peanuts (nut bar, peanut butter)",
+  "menu": [
+   [
+    "CARBS",
+    "Fresh bread, 5 types, and toaster; cereals; granola or muesli; oat flakes"
+   ],
+   [
+    "HOT CARBS",
+    "Oat porridge made with oat milk; oat pancakes; foul medames"
+   ],
+   [
+    "SPREADS",
+    "Honey, 100% fruit jam, maple syrup, cinnamon, peanut butter (100% peanut)"
+   ],
+   [
+    "EGGS",
+    "Scrambled, poached and hard-boiled eggs"
+   ],
+   [
+    "DAIRY",
+    "Skimmed and lactose-free milk, hot and cold; soy milk; 0% sugar yogurts; cottage cheese"
+   ],
+   [
+    "COLD PROTEIN",
+    "Low-fat sliced cheese, light mozzarella, chicken and turkey ham"
+   ],
+   [
+    "FRUIT",
+    "5 whole fruits, 5 cut fruits, 3 berries, dates and prunes"
+   ],
+   [
+    "NUTS",
+    "Walnuts, almonds, cashews, hazelnuts"
+   ],
+   [
+    "DRINKS",
+    "Still and sparkling water; fresh orange, carrot and beetroot juice; coffee and tea"
+   ]
+  ],
+  "setout": [
+   [
+    "Fresh bread, 5 types (baguette, white and rye toast, ciabatta)",
+    "70 portions",
+    "Sliced, toaster out"
+   ],
+   [
+    "Loaf bread slices",
+    "4 loaves",
+    "In bags"
+   ],
+   [
+    "Breakfast cereals, 4 types (Fitness, corn flakes, rice krispies)",
+    "3.5 kg",
+    "Jars, lids on"
+   ],
+   [
+    "Granola or muesli; oat flakes",
+    "1.8 kg; 900 g",
+    "Jars"
+   ],
+   [
+    "Honey; maple syrup",
+    "50 portions; 2 bottles",
+    "Individual where possible"
+   ],
+   [
+    "Jam, 100% fruit, 3 flavours",
+    "50 portions",
+    "Individual"
+   ],
+   [
+    "Cinnamon",
+    "2 shaker",
+    ""
+   ],
+   [
+    "Skimmed milk, hot and cold",
+    "12 L",
+    "Jugs"
+   ],
+   [
+    "Lactose-free skimmed milk",
+    "4 L",
+    "Labelled"
+   ],
+   [
+    "Soy milk, no added sugar",
+    "2 L",
+    "Labelled"
+   ],
+   [
+    "Yogurt, 0% sugar: natural plus 2 flavours",
+    "80 pots",
+    "Liquid and solid"
+   ],
+   [
+    "Low-fat sliced cheese; light mozzarella",
+    "1 kg; 700 g",
+    "Chilled"
+   ],
+   [
+    "Cottage cheese, 0.2% fat",
+    "1.8 kg",
+    "Bowl"
+   ],
+   [
+    "Chicken and turkey ham",
+    "1.8 kg",
+    "Slices separated"
+   ],
+   [
+    "Whole fruit, at least 5 types",
+    "105 pieces",
+    "Washed"
+   ],
+   [
+    "Cut fruit, at least 5 types",
+    "7 kg",
+    "Peeled, bite-size"
+   ],
+   [
+    "Berries, 3 types; dates and prunes",
+    "2.6 kg; 900 g",
+    "Rinsed; bowls"
+   ],
+   [
+    "Nuts: walnuts, almonds, cashews, hazelnuts",
+    "1 kg",
+    "Small bowls, labelled"
+   ],
+   [
+    "Peanut butter, 100% peanut",
+    "4 jars",
+    ""
+   ],
+   [
+    "Water: still, sparkling",
+    "72 still, 36 sparkling",
+    "Chilled, plus ice"
+   ],
+   [
+    "Coffee (Americano, cappuccino, espresso), tea, hot water",
+    "Self-service",
+    ""
+   ]
+  ],
+  "recipes": [
+   {
+    "label": "HOT CARBS",
+    "name": "Oat Porridge with Oat Milk",
+    "url": "https://www.youtube.com/results?search_query=porridge+oat+milk+recipe",
+    "basis": "Per bowl, before toppings",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 bowls)",
+      "1.8 kg rolled oats; 8 L oat milk, unsweetened; 4 L water; 15 g salt; 7 g cinnamon."
+     ],
+     [
+      "Method",
+      "Bring the oat milk, water and salt to a simmer. Stir in the oats and cook 8 to 10 minutes, stirring often. Finish with cinnamon."
+     ],
+     [
+      "Service",
+      "No added sugar. Honey, fruit and nuts on the side. Keep 1 L hot oat milk to loosen it."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "HOT CARBS",
+    "name": "Oat Pancakes (Shufan)",
+    "url": "https://www.youtube.com/results?search_query=oat+pancakes+no+sugar",
+    "basis": "Per 2 pancakes",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions of 2)",
+      "1.6 kg oats blended to flour; 400 g wholemeal flour; 50 g baking powder; 16 eggs; 2.4 L skimmed milk; 5 ripe bananas; pinch of salt."
+     ],
+     [
+      "Method",
+      "Whisk the wet ingredients, fold into the dry and rest 10 minutes. Cook 80 small pancakes on a non-stick pan lightly wiped with avocado oil."
+     ],
+     [
+      "Service",
+      "No added sugar. Honey, maple, jam and fruit on the side. Hold covered, no longer than 30 minutes."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "HOT CARBS",
+    "name": "Foul Medames",
+    "url": "https://www.youtube.com/results?search_query=foul+medames+recipe",
+    "basis": "Per 150 g",
+    "div": [
+     "d",
+     30
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 30 portions)",
+      "3 kg cooked fava beans; 60 g garlic; 10 g cumin; 120 ml lemon juice; 40 ml olive oil; 300 g tomato; 50 g parsley."
+     ],
+     [
+      "Method",
+      "Warm the beans in their liquid, crush half, then stir in garlic, cumin and lemon. Finish with diced tomato, parsley and a little olive oil."
+     ],
+     [
+      "Service",
+      "Low oil. No chilli on match day."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "DRINKS",
+    "name": "Fresh Juices: Orange, Carrot, Beetroot",
+    "url": "https://www.youtube.com/results?search_query=fresh+carrot+beetroot+juice",
+    "basis": "Per 250 ml orange juice",
+    "div": [
+     "d",
+     1
+    ],
+    "parts": [
+     [
+      "Batch (60 people)",
+      "10 L orange (about 22 kg oranges); 4 L carrot (about 8 kg carrots); 3 L beetroot (about 7.5 kg beetroot)."
+     ],
+     [
+      "Method",
+      "Juice the same morning. Strain and chill straight away."
+     ],
+     [
+      "Service",
+      "Jugs on ice, labelled. No added sugar."
+     ]
+    ],
+    "mtext": "250 ml orange juice"
+   },
+   {
+    "label": "EGGS",
+    "name": "Scrambled Eggs",
+    "url": "https://www.youtube.com/results?search_query=soft+scrambled+eggs+chef",
+    "basis": "Per 3 eggs",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 35 portions)",
+      "105 eggs; 500 ml skimmed milk; 25 ml olive oil; salt."
+     ],
+     [
+      "Method",
+      "Whisk the eggs and milk. Cook 15 eggs at a time in a non-stick pan over low heat, stirring, until just set."
+     ],
+     [
+      "Service",
+      "Small batches every 15 to 20 minutes. Never held longer than 20 minutes."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "EGGS",
+    "name": "Poached Eggs",
+    "url": "https://www.youtube.com/results?search_query=how+to+poach+eggs+for+a+crowd",
+    "basis": "Per 2 eggs",
+    "div": [
+     "d",
+     25
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 25 portions)",
+      "50 eggs; water; 25 ml white vinegar."
+     ],
+     [
+      "Method",
+      "Poach in barely simmering water with vinegar for 3 minutes. Can be part-poached, held in iced water and reheated 30 seconds in hot water."
+     ],
+     [
+      "Service",
+      "Drained well, served on a warm tray."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "EGGS",
+    "name": "Hard-Boiled Eggs",
+    "url": "https://www.youtube.com/results?search_query=perfect+hard+boiled+eggs",
+    "basis": "Per 2 eggs",
+    "div": [
+     "d",
+     30
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 30 portions)",
+      "60 eggs."
+     ],
+     [
+      "Method",
+      "Lower into boiling water and simmer 9 minutes. Drain."
+     ],
+     [
+      "Service",
+      "Served warm in their shells, or cooled and peeled for the cold buffet."
+     ]
+    ],
+    "mtext": null
+   }
+  ]
+ },
+ {
+  "key": "lunch",
+  "kicker": "MATCH DAY  ·  1.00 PM",
+  "title": "Match Day Lunch",
+  "sub": "The main pre-match meal: nothing spicy at all",
+  "allerg": "gluten (tortillas, pasta, bread), milk (mozzarella, feta, parmesan, yogurt sauces), mustard (slaw, tawook sauce), fish (hammour, tuna), egg (boiled eggs), sesame (hummus, baba ghanouj), celery (bolognese)",
+  "menu": [
+   [
+    "SOUP",
+    "Vegetable purée: vegetables only, no fat, served before the mains"
+   ],
+   [
+    "STARTER",
+    "Chicken quesadillas with light mozzarella, tomato and red onion"
+   ],
+   [
+    "SALADS",
+    "Honey-mustard slaw; watermelon, feta and onion; mushroom and green bean à la grecque; hummus, tabbouleh, baba ghanouj"
+   ],
+   [
+    "MAINS",
+    "Roast chicken legs; shish tawook; fillet mignon, light mushroom sauce; grilled hammour, saffron yogurt"
+   ],
+   [
+    "GARNISH",
+    "Spaghetti, bolognese on the side; penne, tomato sauce; basmati and mild biryani rice; mash; grilled vegetables"
+   ],
+   [
+    "PLAIN PLATE",
+    "On request: grilled chicken with salt only, white rice, steamed broccoli and carrot"
+   ],
+   [
+    "SALAD BAR",
+    "As at dinner: leaves, raw vegetables, herbs, olives, feta, mozzarella, boiled eggs, tuna in water"
+   ],
+   [
+    "DESSERT",
+    "Whole and cut fruit, berries, dates and prunes; low-fat natural yogurt and honey"
+   ],
+   [
+    "DRINKS",
+    "Still and sparkling water; fresh orange, lemonade, carrot and beetroot juice; coffee and tea; 5 breads"
+   ]
+  ],
+  "setout": [
+   [
+    "Salad bar",
+    "As at dinner",
+    "Same items and quantities"
+   ],
+   [
+    "Hummus, baba ghanouj; tabbouleh",
+    "1.8 kg each; 3.5 kg",
+    "Bowls"
+   ],
+   [
+    "Sauces: yogurt, light pesto, tomato sauce",
+    "1 kg, 250 g, 1.8 kg",
+    "On the side"
+   ],
+   [
+    "Olive oil, balsamic, lemon, dried herbs",
+    "On every table",
+    "No sweet chilli today"
+   ],
+   [
+    "Spaghetti, boiled; bolognese on the side",
+    "2.6 kg dry; 3.5 kg",
+    "Main cycle bolognese recipe"
+   ],
+   [
+    "Penne; tomato sauce on the side",
+    "2.6 kg dry; 3.5 kg",
+    "Main cycle tomato sauce recipe"
+   ],
+   [
+    "Basmati rice",
+    "4.2 kg dry",
+    "Dinner recipe"
+   ],
+   [
+    "Grilled vegetables: pumpkin, red onion, asparagus, mushrooms",
+    "7.9 kg",
+    "Dinner recipe"
+   ],
+   [
+    "Bread, 5 types",
+    "70 portions",
+    "Sliced, with toaster"
+   ],
+   [
+    "Whole fruit, at least 5 types",
+    "105 pieces",
+    "Washed"
+   ],
+   [
+    "Cut fruit, at least 5 types",
+    "7 kg",
+    "Peeled, bite-size"
+   ],
+   [
+    "Berries, 3 types; dates and prunes",
+    "2.6 kg; 900 g",
+    "Rinsed; bowls"
+   ],
+   [
+    "Low-fat natural yogurt, honey portions",
+    "50 each",
+    "Chilled"
+   ],
+   [
+    "Water: still, sparkling",
+    "72 still, 36 sparkling",
+    "Chilled, plus ice"
+   ],
+   [
+    "Fresh orange juice; fresh lemonade",
+    "10 L; 5 L",
+    "Lemonade lightly sweetened"
+   ],
+   [
+    "Carrot juice; beetroot juice",
+    "4 L; 3 L",
+    "No added sugar"
+   ],
+   [
+    "Coffee, tea, hot water",
+    "Self-service",
+    ""
+   ]
+  ],
+  "recipes": [
+   {
+    "label": "SOUP",
+    "name": "Vegetable Purée Soup",
+    "url": "https://www.youtube.com/results?search_query=vegetable+puree+soup+no+oil",
+    "basis": "Per 300 ml bowl",
+    "div": [
+     "w",
+     300
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 bowls)",
+      "2.3 kg carrot; 1.7 kg courgette; 1.2 kg potato; 900 g leek; 700 g onion; 5.2 L vegetable stock; salt."
+     ],
+     [
+      "Method",
+      "Simmer all the vegetables in the stock for 25 minutes and blend smooth. Season with salt only."
+     ],
+     [
+      "Service",
+      "No oil, butter or cream. Served before the main course."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "STARTER",
+    "name": "Chicken Quesadillas",
+    "url": "https://www.youtube.com/results?search_query=healthy+chicken+quesadilla",
+    "basis": "Per 2 wedges",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions of 2 wedges)",
+      "40 tortillas; 2.7 kg cooked chicken breast; 800 g light mozzarella; 800 g tomato; 400 g red onion."
+     ],
+     [
+      "Method",
+      "Fill half of each tortilla with chicken, cheese, sliced tomato and onion. Fold and toast in a dry pan or on the plancha until golden. Cut each in two."
+     ],
+     [
+      "Service",
+      "No oil and nothing spicy. Hold covered, no longer than 20 minutes."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "SALAD",
+    "name": "Honey-Mustard Slaw",
+    "url": "https://www.youtube.com/results?search_query=cabbage+carrot+slaw+yogurt+honey+mustard",
+    "basis": "Per 100 g",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions)",
+      "2.4 kg white cabbage; 1.1 kg carrot; 400 g onion. Dressing: 400 g skimmed yogurt; 40 g mild mustard; 50 g honey; 40 ml lemon juice."
+     ],
+     [
+      "Method",
+      "Shred the cabbage and onion fine and grate the carrot. Whisk the dressing."
+     ],
+     [
+      "Service",
+      "Dressed at service. Mild mustard only."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "SALAD",
+    "name": "Watermelon, Feta & Red Onion Salad",
+    "url": "https://www.youtube.com/results?search_query=watermelon+feta+salad",
+    "basis": "Per 100 g",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions)",
+      "3.2 kg watermelon; 550 g reduced-fat feta; 200 g red onion; 40 g mint; 25 ml olive oil; 3 limes."
+     ],
+     [
+      "Method",
+      "Cut the watermelon into 3 cm cubes and drain. Add crumbled feta, thin onion and torn mint."
+     ],
+     [
+      "Service",
+      "Lime and oil at service. Kept chilled at 5°C or below."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "SALAD",
+    "name": "Mushroom, Green Bean & Cherry Tomato à la Grecque",
+    "url": "https://www.youtube.com/results?search_query=mushrooms+a+la+grecque+recipe",
+    "basis": "Per 100 g",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions)",
+      "1.6 kg chestnut mushrooms; 1.3 kg green beans; 800 g cherry tomatoes; 80 g parmesan. Dressing: 275 ml water; 80 ml lemon juice; 40 ml olive oil; 7 g coriander seed; bay; thyme."
+     ],
+     [
+      "Method",
+      "Simmer the dressing 5 minutes, add the mushrooms and cook 5 minutes, then cool. Blanch the beans 3 minutes and chill. Combine with halved tomatoes."
+     ],
+     [
+      "Service",
+      "Parmesan shavings on top at service."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "MAIN",
+    "name": "Roast Chicken Legs with Lemon & Herbs",
+    "url": "https://www.youtube.com/results?search_query=roast+chicken+legs+lemon+herbs+skinless",
+    "basis": "Per leg",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 legs)",
+      "60 chicken legs, skin off, on the bone (about 15 kg); 80 ml olive oil; 7 lemons; 60 g parsley and rosemary; 35 g garlic; salt."
+     ],
+     [
+      "Method",
+      "Marinate overnight, covered, in the fridge. Roast at 200°C for 35 to 40 minutes to 75°C at the bone."
+     ],
+     [
+      "Service",
+      "Skin off. Nothing spicy."
+     ]
+    ],
+    "mtext": "11.5 kg chicken thigh; 80 ml olive oil; 7 lemons; 35 g garlic"
+   },
+   {
+    "label": "MAIN",
+    "name": "Grilled Shish Tawook with Mustard-Yogurt Sauce",
+    "url": "https://www.youtube.com/results?search_query=shish+tawook+recipe",
+    "basis": "Per 2 skewers",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg chicken breast in 3 cm cubes; 1.2 kg low-fat yogurt; 120 g garlic; 190 ml lemon juice; 80 g tomato paste; 35 g sweet paprika; 80 ml olive oil. Sauce: 1.2 kg low-fat yogurt; 80 g mild mustard; 35 g honey."
+     ],
+     [
+      "Method",
+      "Marinate overnight. Thread 120 skewers and grill to 75°C."
+     ],
+     [
+      "Service",
+      "Sweet paprika only, no chilli. Sauce on the side."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "MAIN",
+    "name": "Roast Fillet Mignon with Light Mushroom Sauce",
+    "url": "https://www.youtube.com/results?search_query=roast+beef+tenderloin+mushroom+sauce",
+    "basis": "Per 150 g",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 portions)",
+      "9 kg beef tenderloin, trimmed; 60 ml olive oil; thyme. Sauce: 2 kg mushrooms; 400 g shallots; 2 L beef stock; 800 ml skimmed milk; 60 g cornflour."
+     ],
+     [
+      "Method",
+      "Sear the beef and roast at 200°C to 63°C core for quality, then rest 10 minutes and slice. For the sauce, soften the shallots and mushrooms, add stock and milk, and thicken with cornflour."
+     ],
+     [
+      "Service",
+      "Low-fat sauce on the side. Well-done slices for anyone who asks."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "MAIN",
+    "name": "Grilled Hammour with Saffron Yogurt Sauce",
+    "url": "https://www.youtube.com/results?search_query=grilled+hammour+fish",
+    "basis": "Per 150 g fillet",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 fillets)",
+      "9 kg hammour (60 x 150 g); 60 ml olive oil; 5 lemons; parsley. Sauce: 1.6 kg low-fat yogurt; 2 g saffron bloomed in 60 ml hot water; lemon zest; 20 g garlic."
+     ],
+     [
+      "Method",
+      "Season and grill or bake at 200°C for 8 to 10 minutes to 63°C. Stir the saffron water, zest and garlic into the yogurt."
+     ],
+     [
+      "Service",
+      "Sauce on the side. Fish in a single layer."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "GARNISH",
+    "name": "Mild Biryani Rice",
+    "url": "https://www.youtube.com/results?search_query=mild+vegetable+biryani+rice",
+    "basis": "Per 200 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 35 portions)",
+      "2.8 kg basmati, soaked; 700 g onion; 35 ml olive oil; 12 cardamom pods; 2 cinnamon sticks; 5 bay leaves; 1 g saffron; 6 g turmeric; 4.2 L chicken stock; 350 g peas."
+     ],
+     [
+      "Method",
+      "Soften the onion, toast the whole spices, add rice and stock. Cover and cook 15 minutes, add peas and saffron, rest 10 minutes."
+     ],
+     [
+      "Service",
+      "Aromatic, not hot: no chilli or black pepper. Plain basmati alongside."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "GARNISH",
+    "name": "Mashed Potatoes, Lactose and Butter Free",
+    "url": "https://www.youtube.com/results?search_query=mashed+potatoes+olive+oil+no+butter",
+    "basis": "Per 200 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 35 portions)",
+      "7 kg potatoes; 1 L lactose-free skimmed milk; 45 ml olive oil; salt."
+     ],
+     [
+      "Method",
+      "Boil the potatoes until soft, drain and steam dry. Mash with warm milk, oil and salt."
+     ],
+     [
+      "Service",
+      "No butter or cream. Hold covered at 63°C or above."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "PLAIN PLATE",
+    "name": "Plain Plate on Request",
+    "url": "https://www.youtube.com/results?search_query=grilled+chicken+breast+rice+broccoli+meal+prep",
+    "basis": "Per plate",
+    "div": [
+     "d",
+     5
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 10 plates)",
+      "For 10 plates: 1.5 kg chicken breast; 800 g basmati; 800 g broccoli; 700 g carrot; salt."
+     ],
+     [
+      "Method",
+      "Grill the chicken with salt only to 75°C. Cook the rice in water and salt. Steam the broccoli and carrot."
+     ],
+     [
+      "Service",
+      "No herbs, spices or sauce. Ready for any player who asks."
+     ]
+    ],
+    "mtext": "750 g chicken breast; 400 g basmati; 400 g broccoli; 350 g carrot"
+   }
+  ]
+ },
+ {
+  "key": "snack",
+  "kicker": "MATCH DAY  ·  5.00 PM",
+  "title": "Pre-Match Snack",
+  "sub": "Light, easy carbohydrate, about three hours before kick-off",
+  "allerg": "gluten (bread, wraps, cereals, oats, pasta), milk (milk, yogurt, cheese), egg, tree nuts and peanuts (nuts, peanut butter), soy (soy milk)",
+  "menu": [
+   [
+    "CARBS",
+    "Fresh bread, 6 types, and toaster; cereals; granola or muesli; oat flakes"
+   ],
+   [
+    "HOT CARBS",
+    "Oat porridge with oat milk; oat pancakes; plain spaghetti, tomato sauce on the side"
+   ],
+   [
+    "SANDWICHES",
+    "Chicken or turkey ham with light cream cheese"
+   ],
+   [
+    "WRAPS",
+    "Avocado, lettuce and grilled chicken or turkey"
+   ],
+   [
+    "SPREADS",
+    "Honey, 100% fruit jam, maple syrup, cinnamon, peanut butter"
+   ],
+   [
+    "EGGS AND DAIRY",
+    "Scrambled and boiled eggs; skimmed milk; 0% and protein yogurts; low-fat cheeses; ham"
+   ],
+   [
+    "FRUIT",
+    "5 whole fruits, 5 cut fruits, 3 berries, dates and prunes"
+   ],
+   [
+    "NUTS",
+    "Walnuts, almonds, cashews, hazelnuts"
+   ],
+   [
+    "DRINKS",
+    "Still and sparkling water; fresh orange, carrot and beetroot juice; coffee and tea"
+   ]
+  ],
+  "setout": [
+   [
+    "Fresh bread, 6 types; loaf slices",
+    "70 portions; 4 loaves",
+    "Toaster out"
+   ],
+   [
+    "Cereals, 4 types; granola; oat flakes",
+    "2.6 kg; 900 g; 900 g",
+    "Jars"
+   ],
+   [
+    "Oat porridge; oat pancakes",
+    "Half the breakfast batch",
+    "Breakfast recipes"
+   ],
+   [
+    "Scrambled eggs; hard-boiled eggs",
+    "80 eggs; 50 eggs",
+    "Breakfast recipes"
+   ],
+   [
+    "Honey, jam, maple, cinnamon, peanut butter",
+    "50 portions",
+    "Individual"
+   ],
+   [
+    "Skimmed milk, hot and cold",
+    "8 L",
+    "Jugs"
+   ],
+   [
+    "Yogurts, 0% sugar; protein yogurts, drinking and solid",
+    "30; 30",
+    "Chilled"
+   ],
+   [
+    "Low-fat sliced cheese, light mozzarella, cottage cheese",
+    "700 g, 500 g, 900 g",
+    "Chilled"
+   ],
+   [
+    "Chicken and turkey ham",
+    "1 kg",
+    "Slices separated"
+   ],
+   [
+    "Whole fruit, 5 types",
+    "105 pieces",
+    "Bananas first"
+   ],
+   [
+    "Cut fruit, 5 types; berries, 3 types",
+    "5.2 kg; 1.8 kg",
+    "Bite-size"
+   ],
+   [
+    "Dates and prunes",
+    "900 g",
+    "Bowls"
+   ],
+   [
+    "Nuts",
+    "700 g",
+    "Small bowls, labelled"
+   ],
+   [
+    "Water: still, sparkling",
+    "72 still, 36 sparkling",
+    "Chilled, plus ice"
+   ],
+   [
+    "Fresh orange, carrot and beetroot juice",
+    "6 L, 3 L, 3 L",
+    "No added sugar"
+   ]
+  ],
+  "recipes": [
+   {
+    "label": "SANDWICHES",
+    "name": "Chicken Ham & Light Cream Cheese Sandwiches",
+    "url": "https://www.youtube.com/results?search_query=chicken+sandwich+cream+cheese",
+    "basis": "Per sandwich",
+    "div": [
+     "d",
+     50
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 50 sandwiches)",
+      "3.5 kg sliced bread (100 slices, white and rye); 1.5 kg chicken or turkey ham; 750 g light cream cheese."
+     ],
+     [
+      "Method",
+      "Spread thinly with cream cheese, fill with ham and cut each sandwich in half."
+     ],
+     [
+      "Service",
+      "No vegetables or sauce. Covered and chilled until service."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "WRAPS",
+    "name": "Avocado & Grilled Chicken Wraps",
+    "url": "https://www.youtube.com/results?search_query=chicken+avocado+wrap",
+    "basis": "Per wrap",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 wraps)",
+      "2.4 kg large wheat tortillas (40 wraps); 3.2 kg grilled chicken breast or turkey slices; 1.1 kg avocado (8 avocados); 400 g lettuce; 25 ml lemon juice."
+     ],
+     [
+      "Method",
+      "Slice the avocado last and toss with lemon. Fill the wraps with lettuce, chicken and avocado, roll tightly and cut in half on the diagonal."
+     ],
+     [
+      "Service",
+      "Made within an hour of service. No spicy sauces."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "HOT CARBS",
+    "name": "Plain Spaghetti with Tomato Sauce",
+    "url": "https://www.youtube.com/results?search_query=simple+tomato+sauce+spaghetti",
+    "basis": "Per portion",
+    "div": [
+     "d",
+     30
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 30 portions)",
+      "2.4 kg spaghetti; 20 g salt. Tomato sauce: 3 kg crushed tomato; 200 g onion; 40 g garlic; 40 ml olive oil; basil."
+     ],
+     [
+      "Method",
+      "Cook the spaghetti al dente. Soften the onion and garlic in the oil, add tomato and simmer 25 minutes, then blend."
+     ],
+     [
+      "Service",
+      "Pasta plain, sauce on the side."
+     ]
+    ],
+    "mtext": null
+   }
+  ]
+ },
+ {
+  "key": "dressing",
+  "kicker": "MATCH DAY  ·  6.30 PM",
+  "title": "Dressing Room",
+  "sub": "A quick top-up before kick-off",
+  "allerg": "gluten (pancakes, cookies, bars), egg (pancakes, cookies), tree nuts (nuts), peanuts (some cereal bars)",
+  "menu": [
+   [
+    "PANCAKES",
+    "Mini oat pancakes made with oat milk, no added sugar"
+   ],
+   [
+    "WHOLE FRUIT",
+    "Bananas, apples, pears"
+   ],
+   [
+    "CUT FRUIT",
+    "Watermelon, seedless grapes, melon"
+   ],
+   [
+    "DRIED FRUIT",
+    "Dates and prunes, honey portions"
+   ],
+   [
+    "BARS AND COOKIES",
+    "Cereal bars, 2 flavours, no chocolate; low-fat oat cookies, no chocolate"
+   ],
+   [
+    "NUTS",
+    "Walnuts, almonds, cashews, hazelnuts, in small pots"
+   ],
+   [
+    "DRINKS",
+    "Coffee, tea, hot water; still water"
+   ]
+  ],
+  "setout": [
+   [
+    "Mini oat pancakes",
+    "80",
+    "Covered, warm or room temperature"
+   ],
+   [
+    "Bananas; apples; pears",
+    "30; 15; 15",
+    "Whole"
+   ],
+   [
+    "Watermelon; seedless grapes; melon",
+    "4 kg; 2 kg; 3 kg",
+    "Cut, in lidded tubs"
+   ],
+   [
+    "Dates and prunes",
+    "900 g",
+    "Pots"
+   ],
+   [
+    "Honey portions",
+    "50",
+    "Individual"
+   ],
+   [
+    "Cereal bars, 2 flavours, no chocolate",
+    "70",
+    "Wrapped"
+   ],
+   [
+    "Low-fat oat cookies, 2 types",
+    "70",
+    "Homemade or bought, no chocolate"
+   ],
+   [
+    "Nuts",
+    "900 g",
+    "Small pots, labelled"
+   ],
+   [
+    "Coffee, tea, hot water",
+    "Flasks",
+    ""
+   ]
+  ],
+  "recipes": [
+   {
+    "label": "PANCAKES",
+    "name": "Mini Oat Pancakes with Oat Milk",
+    "url": "https://www.youtube.com/results?search_query=mini+oat+pancakes",
+    "basis": "Per 2 mini pancakes",
+    "div": [
+     "d",
+     40
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 portions of 2)",
+      "800 g oats blended to flour; 200 g wholemeal flour; 25 g baking powder; 8 eggs; 1.2 L oat milk; 3 ripe bananas."
+     ],
+     [
+      "Method",
+      "Whisk, rest 10 minutes and cook 80 small pancakes on a non-stick pan lightly wiped with avocado oil."
+     ],
+     [
+      "Service",
+      "No added sugar. Packed in covered boxes for the dressing room."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "COOKIES",
+    "name": "Low-Fat Oat Cookies (No Chocolate)",
+    "url": "https://www.youtube.com/results?search_query=healthy+oat+banana+cookies",
+    "basis": "Per cookie",
+    "div": [
+     "d",
+     45
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 45 cookies)",
+      "450 g rolled oats; 225 g wholemeal flour; 3 eggs; 150 g honey; 90 ml olive oil; 3 ripe bananas; 90 g raisins; 8 g baking powder; cinnamon."
+     ],
+     [
+      "Method",
+      "Mix everything, rest 10 minutes and spoon 45 cookies onto lined trays. Bake at 180°C for 12 minutes and cool."
+     ],
+     [
+      "Service",
+      "Stored airtight. Made the day before is fine."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "BARS",
+    "name": "Oat & Date Bars (Homemade Cereal Bars)",
+    "url": "https://www.youtube.com/results?search_query=oat+date+bars+no+bake",
+    "basis": "Per bar",
+    "div": [
+     "d",
+     45
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 45 bars)",
+      "900 g rolled oats; 600 g dates; 180 g honey; 90 ml olive oil; 90 g dried cranberries."
+     ],
+     [
+      "Method",
+      "Blend the dates with the honey and oil. Mix with the oats and cranberries, press into a lined tray and bake at 170°C for 18 minutes. Cool and cut into 40."
+     ],
+     [
+      "Service",
+      "A homemade option if the hotel has no suitable cereal bars."
+     ]
+    ],
+    "mtext": null
+   }
+  ]
+ },
+ {
+  "key": "postdr",
+  "kicker": "MATCH DAY  ·  FULL TIME",
+  "title": "Post-Match Recovery",
+  "sub": "In the dressing room, within 30 minutes of the final whistle",
+  "allerg": "milk (smoothie, rice pudding, protein milk, yogurt dressing), gluten (wraps, oats, cereal bars), mustard (wraps), tree nuts and peanuts (some cereal bars)",
+  "menu": [
+   [
+    "RECOVERY SHAKE",
+    "Banana, oat and date smoothie made with skimmed milk"
+   ],
+   [
+    "PROTEIN MILK",
+    "Almarai protein milk, chilled"
+   ],
+   [
+    "WRAPS",
+    "Grilled chicken and honey-mustard wraps, cut in half"
+   ],
+   [
+    "RICE PUDDING",
+    "Rice pudding pots made with skimmed milk and honey"
+   ],
+   [
+    "WHOLE FRUIT",
+    "Bananas, apples, oranges"
+   ],
+   [
+    "CUT FRUIT",
+    "Watermelon, pineapple, grapes"
+   ],
+   [
+    "BARS AND DATES",
+    "Cereal bars, no chocolate; dates"
+   ],
+   [
+    "DRINKS",
+    "Still water, sports drinks as agreed with the nutritionist"
+   ],
+   [
+    "NUTRITIONIST",
+    "Recovery supplements, handed out by the nutritionist"
+   ]
+  ],
+  "setout": [
+   [
+    "Recovery smoothie",
+    "60 x 300 ml",
+    "Labelled bottles, on ice"
+   ],
+   [
+    "Almarai protein milk",
+    "60 bottles",
+    "On ice"
+   ],
+   [
+    "Chicken and honey-mustard wraps",
+    "80 halves",
+    "Covered, chilled"
+   ],
+   [
+    "Rice pudding pots",
+    "60 pots",
+    "Lidded, chilled, with spoons"
+   ],
+   [
+    "Bananas; apples; oranges",
+    "60; 20; 20",
+    "Whole"
+   ],
+   [
+    "Watermelon; pineapple; grapes",
+    "4 kg; 3 kg; 2 kg",
+    "Cut, in lidded tubs on ice"
+   ],
+   [
+    "Cereal bars, no chocolate",
+    "40",
+    "In a basket"
+   ],
+   [
+    "Dates",
+    "1 kg",
+    "In small pots"
+   ],
+   [
+    "Still water",
+    "120 bottles",
+    "Chilled"
+   ],
+   [
+    "Sports drinks",
+    "60 bottles",
+    "As agreed with the nutritionist"
+   ],
+   [
+    "Napkins, spoons, bin bags",
+    "For 60",
+    "On the table"
+   ]
+  ],
+  "recipes": [
+   {
+    "label": "RECOVERY SHAKE",
+    "name": "Banana, Oat & Date Recovery Smoothie",
+    "url": "https://www.youtube.com/results?search_query=banana+oat+date+smoothie",
+    "basis": "Per 300 ml bottle",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 x 300 ml)",
+      "30 ripe bananas, peeled (about 3.6 kg); 1.2 kg rolled oats; 600 g pitted dates; 12 L skimmed milk; 1.5 kg low-fat Greek yogurt; 40 g cinnamon."
+     ],
+     [
+      "Method",
+      "Soak the oats and dates in half the milk for 20 minutes. Blend in batches with the bananas, yogurt, cinnamon and the rest of the milk until smooth. Chill straight away."
+     ],
+     [
+      "Service",
+      "Made that afternoon, bottled in 300 ml labelled bottles and kept at 5°C or below. Travels to the stadium in a cool box on ice."
+     ]
+    ],
+    "mtext": "3600 g banana; 1200 g rolled oats; 600 g dates; 12000 ml skimmed milk; 1500 g greek yogurt"
+   },
+   {
+    "label": "WRAPS",
+    "name": "Grilled Chicken & Honey-Mustard Wraps",
+    "url": "https://www.youtube.com/results?search_query=grilled+chicken+honey+mustard+wrap",
+    "basis": "Per half wrap",
+    "div": [
+     "d",
+     80
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 40 wraps, 80 halves)",
+      "40 large wholemeal tortillas; 4 kg chicken breast; 1.2 kg low-fat Greek yogurt; 120 g honey; 120 g Dijon mustard; 1 kg shredded lettuce; 1 kg tomato, sliced; 40 ml olive oil; salt and pepper."
+     ],
+     [
+      "Method",
+      "Grill the chicken to 75°C, cool and slice. Mix the yogurt, honey and mustard. Spread on the tortillas, add lettuce, tomato and chicken, roll tightly and cut each wrap in half."
+     ],
+     [
+      "Service",
+      "Wrapped in film, labelled and kept at 5°C or below in a cool box. Nothing spicy."
+     ]
+    ],
+    "mtext": null
+   },
+   {
+    "label": "RICE PUDDING",
+    "name": "Rice Pudding Pots with Skimmed Milk & Honey",
+    "url": "https://www.youtube.com/results?search_query=rice+pudding+with+milk",
+    "basis": "Per pot",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 people: 60 pots)",
+      "1.5 kg pudding rice; 10 L skimmed milk; 400 g honey; 15 g cinnamon; 2 vanilla pods or 20 ml vanilla extract."
+     ],
+     [
+      "Method",
+      "Simmer the rice in the milk with the vanilla for 35 to 40 minutes, stirring often, until thick and creamy. Stir in the honey and cinnamon. Portion into 60 pots and chill fast."
+     ],
+     [
+      "Service",
+      "Lidded, labelled pots with spoons, kept at 5°C or below."
+     ]
+    ],
+    "mtext": null
+   }
+  ]
+ },
+ {
+  "key": "postmeal",
+  "kicker": "FULL TIME  ·  AT THE STADIUM",
+  "title": "Post-Match Meal",
+  "sub": "Made by the hotel kitchen, boxed and delivered to us at the stadium 15 minutes before the full-time whistle",
+  "allerg": "gluten (flatbread wrap, spaghetti), milk (light garlic yoghurt, low-fat mozzarella), celery (bolognese)",
+  "menu": [
+   [
+    "OPTION 1 · 30 BOXES",
+    "Big chicken shawarma: marinated grilled chicken breast strips (200 g), light garlic yoghurt and pickles (40 g), flatbread wrap (80 g)"
+   ],
+   [
+    "SIDE · OPTION 1",
+    "Honey paprika sweet potato wedges (250 g)"
+   ],
+   [
+    "OPTION 2 · 12 BOXES",
+    "Grilled honey-glazed chicken fillets (200 g)"
+   ],
+   [
+    "SIDE · OPTION 2",
+    "Jasmine rice tossed with sweetcorn (250 g)"
+   ],
+   [
+    "OPTION 3 · 13 BOXES",
+    "Spaghetti bolognese with low-fat mozzarella on top (400 g)"
+   ],
+   [
+    "IN EVERY BOX",
+    "1 fruit salad"
+   ],
+   [
+    "DRINK",
+    "100% apple juice or 100% orange juice, one per box"
+   ],
+   [
+    "DELIVERY",
+    "At the stadium 15 minutes before the full-time whistle"
+   ],
+   [
+    "LABELS",
+    "Every box marked Option 1, 2 or 3, with allergens"
+   ]
+  ],
+  "setout": [
+   [
+    "Option 1 boxes: chicken shawarma wrap and sweet potato wedges",
+    "30",
+    "Labelled Option 1"
+   ],
+   [
+    "Option 2 boxes: honey-glazed chicken, jasmine rice and sweetcorn",
+    "12",
+    "Labelled Option 2"
+   ],
+   [
+    "Option 3 boxes: spaghetti bolognese with low-fat mozzarella",
+    "13",
+    "Labelled Option 3"
+   ],
+   [
+    "Fruit salad pots",
+    "55",
+    "Lidded, one in every box"
+   ],
+   [
+    "100% apple juice and 100% orange juice",
+    "55 bottles, mixed",
+    "Chilled, one with every box"
+   ],
+   [
+    "Insulated hot bags",
+    "For 55 boxes",
+    "Boxes at 63°C or above"
+   ],
+   [
+    "Cutlery, napkins, wet wipes",
+    "For 55",
+    "Packed with the boxes"
+   ],
+   [
+    "Delivery to the stadium",
+    "15 min before full time",
+    "Handed to the travelling staff"
+   ]
+  ],
+  "recipes": [
+   {
+    "label": "OPTION 1",
+    "name": "Big Chicken Shawarma Wrap",
+    "url": "https://www.youtube.com/results?search_query=chicken+shawarma+wrap+grilled+chicken+breast+garlic+yoghurt",
+    "basis": "Per wrap",
+    "div": [
+     "d",
+     30
+    ],
+    "parts": [
+     [
+      "Batch (30 boxes: 30 wraps)",
+      "7.5 kg chicken breast (200 g grilled strips per wrap); marinade of 600 g low-fat yoghurt, juice of 4 lemons, 30 g garlic, 20 g sweet paprika, 15 g cumin, 10 g cinnamon, 5 g turmeric, 40 ml olive oil, salt; light garlic yoghurt of 900 g low-fat Greek yoghurt, 15 g garlic, juice of 1 lemon, salt; 300 g pickles; 30 flatbread wraps (80 g)."
+     ],
+     [
+      "Method",
+      "Marinate the chicken overnight. Grill or chargrill to a 75°C core, rest 5 minutes and slice into strips. Warm the flatbreads, add 200 g chicken and 40 g garlic yoghurt and pickles, roll tight and wrap in foil."
+     ],
+     [
+      "Service",
+      "Mild spices only, nothing spicy. Boxed hot with the wedges at 63°C or above."
+     ]
+    ],
+    "mtext": "7500 g chicken breast; 600 g greek yogurt; 900 g greek yogurt; 300 g pickles; 2400 g flatbread; 40 ml olive oil"
+   },
+   {
+    "label": "SIDE",
+    "name": "Honey Paprika Sweet Potato Wedges",
+    "url": "https://www.youtube.com/results?search_query=honey+paprika+sweet+potato+wedges+oven",
+    "basis": "Per 250 g",
+    "div": [
+     "d",
+     30
+    ],
+    "parts": [
+     [
+      "Batch (30 boxes: 30 x 250 g)",
+      "9.5 kg sweet potato, skin on; 90 ml avocado oil; 20 g sweet paprika; 120 g honey; salt."
+     ],
+     [
+      "Method",
+      "Cut into wedges, toss with the oil, paprika and salt and roast at 210°C for 25 to 30 minutes, turning once. Drizzle with honey for the last 5 minutes."
+     ],
+     [
+      "Service",
+      "250 g in each Option 1 box, beside the wrap. Hot at 63°C or above."
+     ]
+    ],
+    "mtext": "9500 g sweet potato; 90 ml avocado oil; 120 g honey"
+   },
+   {
+    "label": "OPTION 2",
+    "name": "Grilled Honey-Glazed Chicken Fillets",
+    "url": "https://www.youtube.com/results?search_query=honey+glazed+grilled+chicken+breast",
+    "basis": "Per 200 g fillet",
+    "div": [
+     "d",
+     12
+    ],
+    "parts": [
+     [
+      "Batch (12 boxes: 12 fillets)",
+      "3 kg chicken breast (200 g cooked per box); glaze of 150 g honey, juice of 2 lemons, 15 g garlic, 30 ml olive oil, 5 g thyme, salt."
+     ],
+     [
+      "Method",
+      "Season and grill the fillets to a 75°C core, brushing with the glaze for the last 3 minutes. Rest, then slice or leave whole."
+     ],
+     [
+      "Service",
+      "Boxed hot with the rice at 63°C or above."
+     ]
+    ],
+    "mtext": "3000 g chicken breast; 150 g honey; 30 ml olive oil"
+   },
+   {
+    "label": "SIDE",
+    "name": "Jasmine Rice Tossed with Sweetcorn",
+    "url": "https://www.youtube.com/results?search_query=jasmine+rice+with+sweetcorn",
+    "basis": "Per 250 g",
+    "div": [
+     "d",
+     12
+    ],
+    "parts": [
+     [
+      "Batch (12 boxes: 12 x 250 g)",
+      "1.1 kg jasmine rice; 1.6 L water or light stock; 750 g sweetcorn; 20 ml olive oil; chopped parsley; salt."
+     ],
+     [
+      "Method",
+      "Rinse the rice, cook in the water or stock with a lid for 12 minutes, rest 10 minutes and fork through. Toss with the hot sweetcorn, olive oil and parsley."
+     ],
+     [
+      "Service",
+      "250 g in each Option 2 box, under the chicken. Hot at 63°C or above."
+     ]
+    ],
+    "mtext": "1100 g jasmine rice; 750 g sweetcorn; 20 ml olive oil"
+   },
+   {
+    "label": "OPTION 3",
+    "name": "Spaghetti Bolognese with Low-Fat Mozzarella",
+    "url": "https://www.youtube.com/results?search_query=spaghetti+bolognese+lean+beef",
+    "basis": "Per 400 g box",
+    "div": [
+     "d",
+     13
+    ],
+    "parts": [
+     [
+      "Batch (13 boxes: 13 x 400 g)",
+      "1.3 kg spaghetti; 2 kg lean beef mince; 400 g onion; 200 g carrot; 200 g celery; 15 g garlic; 1.8 kg passata; 300 ml beef stock; 20 ml olive oil; 10 g dried oregano; 400 g low-fat mozzarella; salt."
+     ],
+     [
+      "Method",
+      "Brown the mince and drain. Soften the vegetables and garlic in the oil, add the mince, passata, stock and oregano and simmer 30 minutes. Cook the spaghetti, toss with the sauce and top each box with about 30 g mozzarella."
+     ],
+     [
+      "Service",
+      "400 g per box. Nothing spicy. Hot at 63°C or above."
+     ]
+    ],
+    "mtext": "1300 g spaghetti; 2000 g lean beef mince; 400 g onion; 200 g carrot; 1800 g passata; 400 g light mozzarella; 20 ml olive oil"
+   },
+   {
+    "label": "FRUIT",
+    "name": "Fruit Salad",
+    "url": "https://www.youtube.com/results?search_query=fruit+salad",
+    "basis": "Per 150 g pot",
+    "div": [
+     "w",
+     150
+    ],
+    "parts": [
+     [
+      "Batch (55 boxes: 55 pots)",
+      "2.5 kg melon; 2 kg pineapple; 1.25 kg grapes; 1.25 kg strawberries; 750 g mango; 500 g kiwi; 250 ml fresh orange juice; mint."
+     ],
+     [
+      "Method",
+      "Cut all the fruit into even 2 cm pieces, toss gently with the orange juice and mint, and portion 150 g into lidded pots."
+     ],
+     [
+      "Service",
+      "One pot in every box, kept chilled at 5°C or below until packing."
+     ]
+    ],
+    "mtext": "2500 g melon; 2000 g pineapple; 1250 g grapes; 1250 g strawberries; 750 g mango; 500 g kiwi; 250 ml orange juice"
+   }
+  ]
+ }
+]

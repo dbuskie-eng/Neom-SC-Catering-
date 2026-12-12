@@ -1,0 +1,16 @@
+{
+ "name": "NEOM SC Catering",
+ "short_name": "NEOM Catering",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f3f6fc",
+ "theme_color": "#0B3AA8",
+ "icons": [
+  {
+   "src": "img/touch.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "menu": [
+  [
+   "PASTA",
+   "Penne, spaghetti or rigatoni"
+  ],
+  [
+   "PROTEIN",
+   "Diced chicken"
+  ],
+  [
+   "PROTEIN",
+   "Flaked salmon"
+  ],
+  [
+   "SAUCE",
+   "Beef bolognese"
+  ],
+  [
+   "SAUCE",
+   "Tomato and basil"
+  ],
+  [
+   "SAUCE",
+   "Light béchamel"
+  ],
+  [
+   "SAUCE",
+   "Garlic oil"
+  ],
+  [
+   "VEG",
+   "Mushrooms, tomato, onion, peppers, spinach"
+  ],
+  [
+   "FINISH",
+   "Parmesan, parsley or chives, chilli"
+  ]
+ ],
+ "allerg": "gluten (pasta), milk (béchamel, parmesan), fish (salmon), celery (bolognese)",
+ "items": [
+  [
+   "Diced chicken",
+   "1.2 kg",
+   "Cooked at the kitchen to 75°C, cooled, 2 cm dice"
+  ],
+  [
+   "Salmon fillet",
+   "1.2 kg",
+   "Baked at the kitchen to 63°C, cooled, flaked"
+  ],
+  [
+   "Sliced mushrooms",
+   "400 g",
+   "Sautéed at the kitchen, cooled"
+  ],
+  [
+   "Diced tomatoes",
+   "400 g",
+   "Fresh, deseeded, 1 cm dice"
+  ],
+  [
+   "Diced onions",
+   "400 g",
+   "Softened at the kitchen, cooled"
+  ],
+  [
+   "Diced peppers",
+   "400 g",
+   "Softened at the kitchen, cooled"
+  ],
+  [
+   "Spinach",
+   "150 g",
+   "Fresh, washed, wilts in the pan"
+  ],
+  [
+   "Chilli flakes",
+   "50 g",
+   "Small pot"
+  ],
+  [
+   "Beef bolognese",
+   "1.5 kg",
+   "House recipe, cooked, cooled, on ice"
+  ],
+  [
+   "Tomato and basil sauce",
+   "1.3 kg",
+   "House recipe, cooked, cooled, on ice"
+  ],
+  [
+   "Light béchamel",
+   "800 g",
+   "House recipe, film on the surface, on ice"
+  ],
+  [
+   "Garlic oil",
+   "500 ml",
+   "Made that morning, travels chilled"
+  ],
+  [
+   "Chopped parsley or chives",
+   "100 g",
+   "Chopped on site if possible"
+  ],
+  [
+   "Salt",
+   "50 g",
+   "Small pot"
+  ],
+  [
+   "Pepper",
+   "50 g",
+   "Small pot"
+  ],
+  [
+   "Olive oil",
+   "1 bottle",
+   "For finishing"
+  ],
+  [
+   "Avocado oil",
+   "1 bottle",
+   "For the pan"
+  ],
+  [
+   "Grated parmesan",
+   "400 g",
+   "Lidded tub, chilled"
+  ],
+  [
+   "Penne",
+   "1.4 kg",
+   "Par-cooked, chilled, own tray"
+  ],
+  [
+   "Spaghetti",
+   "800 g",
+   "Par-cooked, chilled, own tray"
+  ],
+  [
+   "Rigatoni",
+   "800 g",
+   "Par-cooked, chilled, own tray"
+  ]
+ ],
+ "recipes": [
+  {
+   "label": "SAUCE",
+   "name": "Beef Bolognese",
+   "url": "https://www.youtube.com/results?search_query=beef+bolognese+sauce+recipe+no+wine",
+   "parts": [
+    [
+     "Batch (60 people: 1.5 kg)",
+     "900 g lean beef mince; 110 g onion, 80 g carrot and 80 g celery, all fine dice; 15 g garlic; 45 g tomato paste; 600 g crushed tomato; 225 ml beef stock; 4 g dried oregano; 1 bay leaf; 10 ml olive oil. Halal, no wine."
+    ],
+    [
+     "Method",
+     "Brown the mince in batches and drain off the fat. Soften the vegetables and garlic in the oil, add the paste and cook 2 minutes. Add the beef, tomato, stock and herbs and simmer 45 minutes until thick."
+    ],
+    [
+     "Travel",
+     "Cool to 5°C within 90 minutes and travel chilled in a lidded tub. On site it sits on ice at 5°C or below and is heated in the pan with each bowl to 75°C."
+    ]
+   ]
+  },
+  {
+   "label": "SAUCE",
+   "name": "Tomato and Basil Sauce",
+   "url": "https://www.youtube.com/results?search_query=simple+tomato+basil+pasta+sauce",
+   "parts": [
+    [
+     "Batch (60 people: 1.3 kg)",
+     "1.4 kg crushed tomato; 100 g onion; 20 g garlic; 20 ml olive oil; 15 g basil; 5 g salt."
+    ],
+    [
+     "Method",
+     "Soften the onion and garlic in the oil without colour. Add the tomato and salt and simmer 25 minutes. Blend smooth and stir in torn basil at the end."
+    ],
+    [
+     "Travel",
+     "Excellent traveller. Cool to 5°C within 90 minutes, travel chilled and keep on ice at the station. Heated in the pan with each bowl to 75°C."
+    ]
+   ]
+  },
+  {
+   "label": "SAUCE",
+   "name": "Light Béchamel",
+   "url": "https://www.youtube.com/results?search_query=light+bechamel+sauce+cornflour+semi+skimmed",
+   "parts": [
+    [
+     "Batch (60 people: 800 g)",
+     "800 ml skimmed milk; 30 g cornflour; half an onion; 1 bay leaf; 15 g parmesan; pinch of nutmeg; salt and white pepper."
+    ],
+    [
+     "Method",
+     "Warm the milk with the onion and bay for 10 minutes, then lift them out. Mix the cornflour with a little cold milk, whisk it in and simmer 2 minutes, stirring, until thick. Finish with parmesan, nutmeg and seasoning."
+    ],
+    [
+     "Travel",
+     "Cool fast with film pressed on the surface and keep on ice at 5°C or below. Loosen with a splash of milk in the pan and heat with each bowl to 75°C."
+    ]
+   ]
+  },
+  {
+   "label": "SAUCE",
+   "name": "Garlic Oil",
+   "url": "https://www.youtube.com/results?search_query=how+to+make+garlic+oil",
+   "parts": [
+    [
+     "Batch (60 people: 500 ml)",
+     "500 ml olive oil; 60 g garlic, thinly sliced."
+    ],
+    [
+     "Method",
+     "Warm the oil and garlic on the lowest heat for 8 to 10 minutes until the garlic is pale gold. Strain, cool quickly and chill."
+    ],
+    [
+     "Travel",
+     "Garlic in oil is a food-safety risk at room temperature. Make it that morning, keep it at 5°C or below, and throw away what's left after service."
+    ]
+   ]
+  },
+  {
+   "label": "PASTA",
+   "name": "Penne, Spaghetti and Rigatoni",
+   "url": "https://www.youtube.com/results?search_query=how+to+par+cook+pasta+for+service",
+   "parts": [
+    [
+     "Batch (60 people: 3 kg dry, about 37 bowls)",
+     "1.4 kg penne; 800 g spaghetti; 800 g rigatoni; 10 g salt per litre of water; 30 ml olive oil per kg of pasta."
+    ],
+    [
+     "Method",
+     "Boil each shape separately in plenty of salted water. Take penne and rigatoni out 2 minutes before the packet time and spaghetti 1 minute before. Cool fast in iced water, drain well and toss with the oil."
+    ],
+    [
+     "Travel",
+     "Chilled at 5°C or below in lidded trays, one shape per tray, cooled within 2 hours of cooking. On site, finish in the pan with the sauce or dip in boiling water for 60 seconds."
+    ]
+   ]
+  },
+  {
+   "label": "LIVE STATION",
+   "name": "Cooking a Bowl to Order",
+   "url": "https://www.youtube.com/results?search_query=chicken+or+salmon+pasta+one+pan",
+   "parts": [
+    [
+     "At the kitchen",
+     "Cook the chicken in avocado oil to 75°C. Bake the salmon at 200°C to 63°C and flake it. Sauté the mushrooms, onions and peppers. Cool on trays to 5°C within 90 minutes and pack in separate labelled tubs."
+    ],
+    [
+     "Per portion on site",
+     "About 180 g par-cooked pasta (80 g dry); 60 to 80 g cooked chicken or salmon; a handful of vegetables; 100 g sauce. Heat 5 ml avocado oil in a pan, add the protein and vegetables for 1 to 2 minutes, then the sauce and pasta, and toss until it reaches 75°C. Finish with herbs, parmesan and chilli."
+    ],
+    [
+     "Travel",
+     "Chilled at 5°C or below in separate tubs. Reheat once only, to 75°C."
+    ]
+   ]
+  }
+ ]
+}

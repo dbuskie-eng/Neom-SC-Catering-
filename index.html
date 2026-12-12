@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#0B3AA8">
+<title>NEOM SC Catering</title>
+<meta property="og:title" content="NEOM SC Catering">
+<meta property="og:description" content="Menus, recipes, videos, set-out lists and set-ups for the NEOM SC catering team.">
+<meta property="og:image" content="img/thumb.png">
+<link rel="icon" type="image/png" href="img/touch.png">
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NEOM SC Catering">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="img/touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Noto+Serif:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:only light;--blue:#0B3AA8;--deep:#082a7a;--gold:#F2C14E;--red:#C73A24;--green:#1E7A46;--sky:#2A5DA8;
+--bg:light-dark(#f3f6fc,#0b1326);--card:light-dark(#fff,#141f3a);--ink:light-dark(#1D2440,#e8ecf7);--soft:light-dark(#5b6380,#a9b3cf);--line:light-dark(#dbe2f0,#26345a);--tint:light-dark(#EEF3FB,#1a2950);--note:light-dark(#FFF6DC,#3a3016)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:only light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Lato,Calibri,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif",Cambria,Georgia,serif;line-height:1.12;margin:0}
+a{color:inherit}
+button{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;min-height:56px}
+.bar img{width:34px;height:34px;background:#fff;border-radius:8px;padding:3px}
+.bar .t{flex:1;font-weight:900;font-size:17px;line-height:1.2}
+.bar .t small{display:block;font-weight:400;font-size:12.5px;color:#D6E7FF}
+.back{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:10px;min-width:44px;height:44px;font-size:22px;cursor:pointer}
+.back:focus-visible,.tile:focus-visible,.row:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:16px 16px 60px}
+</style>
+<header class="bar" id="bar"><button class="back" id="back" aria-label="Back" hidden>&#8592;</button><img src="img/badge.png" alt=""><div class="t" id="bt">NEOM SC Catering<small>Loading…</small></div></header>
+<style>
+.hero{background:var(--blue);color:#fff;margin:-16px -16px 18px;padding:26px 20px 30px;border-bottom:6px solid var(--gold)}
+.hero h1{font-size:clamp(30px,8vw,44px);margin:4px 0 10px}
+.hero p{color:#D6E7FF;margin:0;max-width:40em}
+.kick{font-size:12.5px;font-weight:900;color:var(--red);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.hero .kick{color:var(--gold)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;min-height:150px;position:relative}
+.tile .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:20px}
+.tile h3{font-size:19px;margin-top:4px}
+.tile p{margin:0;font-size:14px;color:var(--soft)}
+.tile.soon{opacity:.75;border-style:dashed}
+.tag.who{background:var(--gold);color:#1D2440}
+.tile .brand{height:44px;width:auto;max-width:100%;object-fit:contain;object-position:left}
+.brandhead{display:block;height:56px;width:auto;margin:4px 0 12px}
+.tile .brand.ev{height:58px}.tile .brand.hotels{height:46px;width:100%;display:block}.brandhead.hotels{height:64px;width:220px;max-width:100%}.brandhead.ev{height:72px}
+.tag{display:inline-block;background:var(--tint);color:var(--blue);font-size:12.5px;font-weight:900;border-radius:20px;padding:2px 10px;align-self:flex-start}
+h2.sec{font-size:24px;margin:26px 0 10px;color:light-dark(var(--blue),#9fbaf5)}
+h2.sec:first-child{margin-top:4px}
+.lead{font-size:17px;color:var(--soft);font-style:italic;margin:0 0 14px}
+.list{display:grid;gap:8px}
+.row{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;min-height:56px}
+.row b{display:block}.row span{font-size:14px;color:var(--soft)}
+.row .n{flex:none;width:36px;height:36px;font-size:12px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:900}
+.row .go{margin-left:auto;color:var(--soft);font-size:20px}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:8px 0 18px}
+.chip{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:10px;padding:9px 12px;text-decoration:none;min-height:44px}
+.chip small{display:block;font-size:12.5px;color:var(--soft);font-weight:700}
+.search{width:100%;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card .l{font-size:12.5px;font-weight:900;letter-spacing:.04em;text-transform:uppercase}
+.card .v{font-weight:700;margin-top:2px}
+.card .d{font-size:14px;color:var(--soft);margin-top:3px}
+.big{font-family:"Noto Serif",serif;font-size:32px;line-height:1.1}
+.note{background:var(--note);border-left:4px solid var(--gold);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:15px}
+.menu{display:grid;gap:6px;margin-bottom:10px}
+.menu div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.menu .c{font-size:12.5px;font-weight:900;text-transform:uppercase;padding-top:2px}
+.menu .m{display:block;font-size:13.5px;color:var(--green);font-weight:700;margin-top:2px}
+@media(max-width:420px){.menu div{grid-template-columns:1fr;gap:2px}}
+details.rec{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+details.rec summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;align-items:center;gap:10px;min-height:56px}
+details.rec summary::-webkit-details-marker{display:none}
+details.rec summary .l{font-size:12.5px;font-weight:900;text-transform:uppercase;display:block}
+details.rec summary b{font-size:16.5px}
+details.rec summary::after{content:"+";margin-left:auto;font-size:24px;color:var(--soft)}
+details.rec[open] summary::after{content:"–"}
+.rb{padding:0 14px 14px}
+.rb p{margin:8px 0 0;font-size:15px}.rb p b{color:light-dark(var(--sky),#9fbaf5)}
+.mac{margin-top:10px;background:var(--tint);border-radius:8px;padding:7px 10px;color:var(--green);font-weight:700;font-size:14px}
+.watch{display:inline-flex;align-items:center;gap:6px;margin-top:10px;background:var(--blue);color:#fff;text-decoration:none;font-weight:900;border-radius:10px;padding:10px 16px;min-height:44px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px;margin-bottom:14px}
+.it{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--green);border-radius:10px;padding:8px 12px}
+.it .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.it b{font-size:15px}.it .q{flex:none;font-weight:900;font-size:13.5px;color:var(--blue);background:var(--tint);border-radius:20px;padding:1px 9px;max-width:50%;text-align:right}
+.it .s{font-size:13.5px;color:var(--soft);margin-top:2px}
+h3.grp{font-family:Lato,sans-serif;font-size:13.5px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;margin:16px 0 8px;padding-bottom:4px;border-bottom:2px solid currentColor}
+figure{margin:12px 0 18px}figure img{width:100%;border-radius:12px;border:1px solid var(--line);background:#fff;display:block}
+figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.rules{counter-reset:r;display:grid;gap:6px;padding:0;margin:0 0 12px;list-style:none}
+.rules li{counter-increment:r;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px 10px 50px;position:relative;font-size:15px}
+.rules li::before{content:counter(r);position:absolute;left:10px;top:9px;width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;font-size:14px;display:grid;place-items:center}
+.rules.b li::before{background:var(--sky)}
+.steps{display:grid;gap:8px}
+.soonbox{text-align:center;background:var(--card);border:2px dashed var(--line);border-radius:16px;padding:40px 20px}
+.soonbox h2{font-size:26px;margin:8px 0}
+.contact{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.contact div{background:var(--blue);color:#fff;border-radius:14px;padding:16px}
+.contact .l{color:var(--gold);font-size:12.5px;font-weight:900;text-transform:uppercase}
+.contact h3{font-size:20px;margin:4px 0}
+.contact p{margin:0 0 4px;font-size:15px;color:#e5ecff}
+.contact a{display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:700;color:#fff;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px;overflow-wrap:anywhere}
+.contact a:focus-visible,.contact button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.contact .em{display:block;padding:8px 0 4px;font-size:15px;font-weight:700;overflow-wrap:anywhere}
+.contact .eb{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.contact .eb a,.contact .eb button{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:0;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;font:700 14px Lato,sans-serif;text-decoration:none;cursor:pointer}
+.foot{text-align:center;color:var(--soft);font-size:13.5px;margin-top:30px}
+.hint{font-size:14px;color:var(--soft)}
+</style>
+<main id="app"><p class="hint">Loading the catering app…</p></main>
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const files = ['days','breakfast','lunchlive','cold','macros','hotel','hotel_macros','weeks','postmatch_home','home_hotel'];
+const D = {};
+const col = (c) => /CHICKEN|FISH|MEAT|MADE|MAIN|STARTER|EGG|PROTEIN|SANDWICH|WRAP|PLAIN/i.test(c) ? 'var(--red)' : /VEG|SALAD|FRUIT|COLD|NUTS/i.test(c) ? 'var(--green)' : /SAUDI|MIDDLE|BAKERY|SAUCE/i.test(c) ? 'light-dark(#1D2440,#cfd7ee)' : 'light-dark(var(--sky),#9fbaf5)';
+const base = (b) => b.replace(/,.*$/, '').replace(/ (with|before|after)\b.*$/, '').replace(/ \(.*\)/, '');
+const mac = (m) => m ? `<div class="mac">${esc(base(m[0]))}: ${m[1]}g protein · ${m[2]}g carbs · ${m[3]}g fat · ${m[4]}g fibre</div>` : '';
+const rec = (label, name, parts, url, m, id) => `<details class="rec"${id ? ` id="${id}"` : ''}><summary><div><span class="l" style="color:${col(label)}">${esc(label)}</span><b>${esc(name)}</b></div></summary><div class="rb">${parts.map(([h, t]) => `<p><b>${esc(h)}:</b> ${esc(t)}</p>`).join('')}${mac(m)}${url ? `<a class="watch" href="${esc(url)}" target="_blank" rel="noopener">&#9654; Watch video</a>` : ''}</div></details>`;
+const items = (title, rows, c = 'var(--green)') => (title ? `<h3 class="grp" style="color:${c}">${esc(title)}</h3>` : '') + `<div class="items">${rows.map((r) => `<div class="it" style="border-left-color:${c}"><div class="top"><b>${esc(r[0])}</b><span class="q">${esc(r[1])}</span></div>${r[2] ? `<div class="s">${esc(r[2])}</div>` : ''}</div>`).join('')}</div>`;
+const cards = (arr) => `<div class="cards">${arr.map((x) => `<div class="card"><div class="l" style="color:${x[2] || col(x[0])}">${esc(x[0])}</div><div class="v">${esc(x[1])}</div>${x[3] ? `<div class="d">${esc(x[3])}</div>` : ''}</div>`).join('')}</div>`;
+const pic = (f, cap) => `<figure><img src="img/${f}.jpg" alt="${esc(cap)}" loading="lazy"><figcaption>${esc(cap)}. Rough example: use the space in the best way.</figcaption></figure>`;
+const note = (b, t) => `<div class="note"><b>${esc(b)}</b> ${esc(t)}</div>`;
+const rules = (a, cls = '') => `<ol class="rules ${cls}">${a.map((r) => `<li>${esc(r)}</li>`).join('')}</ol>`;
+const row = (href, n, t, s) => `<a class="row" href="#${href}"><span class="n">${esc(n)}</span><div><b>${esc(t)}</b>${s ? `<span>${esc(s)}</span>` : ''}</div><span class="go">&#8250;</span></a>`;
+const allerg = (s) => note('Allergens to label:', s.replace('Allergens to label: ', ''));
+const em = (a) => `<span class="em">${a}<span class="eb"><button type="button" data-copy="${a}">Copy</button><a href="https://mail.google.com/mail/?view=cm&amp;to=${a}" target="_blank" rel="noopener">Gmail</a><a href="https://outlook.office.com/mail/deeplink/compose?to=${a}" target="_blank" rel="noopener">Outlook</a></span></span>`;
+const CONTACTS = `<h2 class="sec">Contacts</h2><div class="contact"><div><span class="l">Catering</span><h3>David Buskie</h3><p>Catering team chef</p><a href="https://wa.me/447961139399" target="_blank" rel="noopener">WhatsApp +44 7961 139399</a><span class="em">Saudi +966 54 448 9316<span class="eb"><button type="button" data-copy="+966544489316">Copy</button><a href="https://wa.me/966544489316" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+966544489316" target="_blank" rel="noopener">Call</a></span></span>${em('David.buskie@neomsc.sa')}${em('dbuskie@gmail.com')}</div><div><span class="l">Nutrition</span><h3>Ricardo Cotovio</h3><p>Nutritionist</p><a href="https://wa.me/351912046867" target="_blank" rel="noopener">WhatsApp +351 912 046 867</a>${em('Ricardo.cotovio@neom.sa')}${em('nt.ricardocotovio@gmail.com')}</div></div>`;
+
+/* ---------- views ---------- */
+const V = {};
+V.home = () => ({ t: 'NEOM SC Catering', s: 'Everything in one place', p: null, h: `
+<section class="hero"><p class="kick">Saudi Pro League · Al Watani, Tabuk</p><h1>NEOM SC Catering</h1><p>Menus, recipes, videos, set-out lists and set-ups for the catering team, home and away. Created by David Buskie, catering team chef.</p></section>
+<div class="tiles">
+<a class="tile" href="#guide" style="grid-column:1/-1;min-height:120px"><img class="brand ev" src="img/eventti.png" alt="Eventti"><span class="tag who">Eventti</span><h3>The Complete Guide</h3><p>Breakfast, live station, 28 lunch days, cold bar, fruit bar and home post-match.</p></a>
+<a class="tile" href="#home-hotel"><img class="brand" src="img/hilton.png" alt="Hilton Garden Inn"><span class="tag who">Hilton Garden Inn</span><h3>Home hotel</h3><p>MD-1 dinner, match day breakfast and lunch: menus and hotel rules.</p></a>
+<a class="tile" href="#away"><svg class="brand hotels" viewBox="0 -4 158 62" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Various hotels"><rect x="0" y="55" width="158" height="2" fill="#B8C3DD"/><rect x="2" y="16" width="26" height="40" rx="2" fill="#2A5DA8"/><polygon points="0,16 15.0,7 30,16" fill="#2A5DA8"/><rect x="6.6" y="21" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="15.6" y="21" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="6.6" y="29" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="15.6" y="29" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="6.6" y="37" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="15.6" y="37" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="11.5" y="48" width="7" height="8" fill="#F2C14E"/><rect x="32" y="4" width="30" height="52" rx="2" fill="#0B3AA8"/><line x1="47.0" y1="4" x2="47.0" y2="-6" stroke="#0B3AA8" stroke-width="1.6"/><polygon points="47.0,-6 54.0,-3.5 47.0,-1" fill="#F2C14E"/><rect x="36.6" y="9" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.9" y="9" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="51.3" y="9" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="36.6" y="17" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.9" y="17" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="51.3" y="17" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="36.6" y="25" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.9" y="25" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="51.3" y="25" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="36.6" y="33" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.9" y="33" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="51.3" y="33" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.5" y="48" width="7" height="8" fill="#F2C14E"/><rect x="66" y="22" width="24" height="34" rx="2" fill="#C73A24"/><polygon points="64,22 78.0,13 92,22" fill="#C73A24"/><rect x="70.6" y="27" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="78.6" y="27" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="70.6" y="35" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="78.6" y="35" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="74.5" y="48" width="7" height="8" fill="#F2C14E"/><rect x="94" y="10" width="32" height="46" rx="2" fill="#1D2440"/><line x1="110.0" y1="10" x2="110.0" y2="0" stroke="#1D2440" stroke-width="1.6"/><polygon points="110.0,0 117.0,2.5 110.0,5" fill="#F2C14E"/><rect x="98.6" y="15" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.6" y="15" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="114.6" y="15" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="98.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="114.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="98.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="114.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="98.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="114.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.5" y="48" width="7" height="8" fill="#F2C14E"/><rect x="130" y="18" width="24" height="38" rx="2" fill="#1E7A46"/><polygon points="128,18 142.0,9 156,18" fill="#1E7A46"/><rect x="134.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="142.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="134.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="142.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="134.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="142.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="138.5" y="48" width="7" height="8" fill="#F2C14E"/></svg><span class="tag who">Various hotels</span><h3>Away hotel</h3><p>MD-1 dinner to post-match: menus, set-out, recipes and set-ups.</p></a>
+
+</div>
+<div class="note" style="margin-top:18px"><b>Keep it on your phone.</b> Open this link, then use your browser's Share menu and choose Add to Home Screen. It then opens like an app.</div>
+${CONTACTS}<h2 class="sec">Documents</h2><p class="hint">Open, download or print the full documents. They open in Google Drive.</p><h3 class="grp" style="color:var(--blue)">Book versions (PDF)</h3><div class="list"><a class="row" href="https://drive.google.com/file/d/15XJqu3Qb8rACYq5k0OX5aflL1QTV6IZt/view?usp=sharing" target="_blank" rel="noopener"><span class="n" style="background:var(--red)">PDF</span><div><b>The Complete Guide for Catering at NEOM SC</b><span>Book · 137 pages</span></div><span class="go">&#8599;</span></a><a class="row" href="https://drive.google.com/file/d/1YmVILYcNNpxZa1ANQs5lhk3DYR0HigIs/view?usp=sharing" target="_blank" rel="noopener"><span class="n" style="background:var(--red)">PDF</span><div><b>The Complete Guide for Away Games</b><span>Book · 51 pages</span></div><span class="go">&#8599;</span></a></div><h3 class="grp" style="color:var(--blue)">PowerPoint versions</h3><div class="list"><a class="row" href="https://drive.google.com/file/d/1G9yfBuSO6yJ7ToytAL1tar_MjN3jW0rP/view?usp=sharing" target="_blank" rel="noopener"><span class="n" style="background:#D98E04">PPT</span><div><b>The Complete Guide for Catering at NEOM SC</b><span>PowerPoint</span></div><span class="go">&#8599;</span></a><a class="row" href="https://drive.google.com/file/d/1gNN-mB6c7i8_mWWAY8w99whgK5sG8QPy/view?usp=sharing" target="_blank" rel="noopener"><span class="n" style="background:#D98E04">PPT</span><div><b>The Complete Guide for Away Games</b><span>PowerPoint</span></div><span class="go">&#8599;</span></a></div><h3 class="grp" style="color:var(--blue)">At a glance versions</h3><div class="list"><a class="row" href="https://drive.google.com/file/d/18waXF_tuNKrzv0FTuhgvEuu7i7I-aegZ/view?usp=sharing" target="_blank" rel="noopener"><span class="n" style="background:var(--red)">PDF</span><div><b>The Complete Guide for Catering at a Glance</b><span>Book · 14 pages</span></div><span class="go">&#8599;</span></a><a class="row" href="https://drive.google.com/file/d/1nFIBleKLdUTlBIHfDpiP_P2owe8CncXb/view?usp=sharing" target="_blank" rel="noopener"><span class="n" style="background:var(--red)">PDF</span><div><b>The Complete Guide for Away Games at a Glance</b><span>Book · 22 pages</span></div><span class="go">&#8599;</span></a></div><div class="list" style="margin-top:8px"><a class="row" href="https://drive.google.com/file/d/1iittVMa7x1AsL8ffZdRd4MVszN92pAyZ/view?usp=sharing" target="_blank" rel="noopener"><span class="n" style="background:#D98E04">PPT</span><div><b>The Complete Guide for Catering at a Glance</b><span>PowerPoint</span></div><span class="go">&#8599;</span></a><a class="row" href="https://drive.google.com/file/d/1Tp3Pa1UdSxIo6r9irrwMkV2fpRZtKvL0/view?usp=sharing" target="_blank" rel="noopener"><span class="n" style="background:#D98E04">PPT</span><div><b>The Complete Guide for Away Games at a Glance</b><span>PowerPoint</span></div><span class="go">&#8599;</span></a></div><p class="hint" style="margin-top:10px"><a href="https://drive.google.com/drive/folders/1zzoJPTl3TSysYvNwQbQjzZTF-sntdgpv" target="_blank" rel="noopener">Open the whole folder</a></p><p class="foot">Created by David Buskie · NEOM SC</p>` });
+const soon = (t, txt) => ({ t, s: 'Coming soon', p: 'home', h: `<div class="soonbox"><span class="tag">Coming soon</span><h2>${esc(t)}</h2><p class="hint">${esc(txt)}</p></div>` });
+const glist = (title, arr, c) => `<h3 class="grp" style="color:${c}">${esc(title)}</h3><div class="items">${arr.map((t) => `<div class="it" style="border-left-color:${c}"><b>${esc(t)}</b></div>`).join('')}</div>`;
+const HHC = { dinner: 'var(--sky)', breakfast: 'var(--green)', lunch: 'var(--red)' };
+V['home-hotel'] = () => ({ t: 'Home hotel', s: 'Hilton Garden Inn, Tabuk', p: 'home', h: `
+<img class="brandhead" src="img/hilton.png" alt="Hilton Garden Inn"><p class="lead">For the Hilton Garden Inn in Tabuk on home match weekends: the hotel kitchen cooks the MD-1 dinner and match day meals for us.</p>
+${note('Meal times will differ.', D.home_hotel.note)}
+<h2 class="sec">Before the weekend</h2><div class="list">${row('hh-overview', '1', 'Overview and hotel rules', 'Plan, example timings and kitchen rules')}</div>
+<h2 class="sec">The meals</h2><div class="list">${D.home_hotel.meals.map((m, i) => row('hh-' + m.key, i + 2, m.title, m.kicker.replace('  ·  ', ', '))).join('')}</div>
+<h2 class="sec">For the nutritionist</h2><div class="list">${row('hh-notes', D.home_hotel.meals.length + 2, 'Changes and still to confirm', 'What changed from the menu, and what is still open')}</div>` });
+V['hh-overview'] = () => { const H = D.home_hotel; return { t: 'Overview and hotel rules', s: 'Home hotel · Hilton Garden Inn', p: 'home-hotel', h: `
+<h2 class="sec">A fully customised plan for home games</h2><p class="lead">On home match weekends the team stays at the Hilton Garden Inn in Tabuk and the hotel kitchen cooks for us. Everything they need is here: what to cook, how much, and the rules to cook it by.</p>
+${cards([['60', 'People, players and staff', 'var(--sky)', '60 portions of every meat, fish and chicken main. Sides and salads sized so there is enough without waste.'], ['3', 'Meals from MD-1 to lunch', '#D98E04', 'MD-1 dinner, match day breakfast and lunch. Snacks and post-match are confirmed with the nutritionist each game.'], ['1', 'Set of standards, home or away', 'var(--red)', 'Lean, light, sauces on the side, no shellfish, nothing spicy on match day.']])}
+<h2 class="sec">The hotel stay at a glance</h2>${note('Example times only.', H.note)}${cards(H.timeline.map((t, i) => [t[0] + ' · ' + t[2], t[1], i < 3 ? 'var(--sky)' : 'var(--soft)', t[3]]))}
+${H.rules.map((r, i) => `<h2 class="sec">Kitchen rules: ${esc(r[0].toLowerCase())}</h2>${rules(r[1], i % 2 ? 'b' : '')}`).join('')}
+<h2 class="sec">Dining room</h2>${pic('hotel_room', 'Hotel dining room set-up')}` }; };
+V['hh-notes'] = () => ({ t: 'Changes and still to confirm', s: 'Home hotel · Hilton Garden Inn', p: 'home-hotel', h: `
+<h2 class="sec">What changed from the nutritionist's menu</h2><p class="lead">For Ricardo to check before the next home game.</p>${rules(D.home_hotel.changes, 'b')}
+<h2 class="sec">Still to confirm</h2>${rules(D.home_hotel.confirm)}${CONTACTS}` });
+const hhMeal = (m) => () => ({ t: m.day + ' ' + m.name.toLowerCase(), s: 'Home hotel · ' + m.time, p: 'home-hotel', h: `
+<p class="kick">${esc(m.day)} · ${esc(m.time)}</p><h2 class="sec" style="margin-top:0">${esc(m.day + ' ' + m.name.toLowerCase())}</h2><p class="lead">${esc(m.note)}</p>
+${cards([['Example time', m.time, '#D98E04', 'Times move with kick-off.'], ['Serves', 'Team and staff, 60', 'var(--sky)']])}
+${m.groups.map((g) => glist(g[0], g[1], HHC[m.key])).join('')}` });
+V['post-match'] = () => V.guide();
+
+/* guide */
+V.guide = () => {
+  const wk = D.weeks.map((w, wi) => `<h3 class="grp" style="color:var(--blue)">Week ${wi + 1}</h3><div class="chips">${w.map((d, di) => `<a class="chip" href="#g-w${wi + 1}d${di + 1}"><small>Day ${di + 1}</small>${esc(d[0])}</a>`).join('')}</div>`).join('');
+  return { t: 'The Complete Guide', s: 'Catering at NEOM SC · Eventti', p: 'home', h: `
+<img class="brandhead ev" src="img/eventti.png" alt="Eventti">
+<input class="search" id="q" type="search" placeholder="Search dishes and recipes" aria-label="Search dishes and recipes"><div id="res"></div>
+<div id="idx"><h2 class="sec">Every day</h2><div class="list">
+${row('g-overview', '1', 'Overview and standards', 'The plan, nutrition, food safety, travel and fats')}
+${row('g-breakfast', '2', 'Breakfast', 'Standard breakfast, recipes, order lists and set-up')}
+${row('g-live', '3', 'Lunch live station', 'Live pasta station, items, recipes and set-up')}
+${row('g-cold', '4', 'Cold bar and fruit bar', 'Salad bar, house recipes, salads of the day, fruit bar')}
+${row('g-setups', '5', 'Lunch set-ups', 'Hot buffet layout and lunch room plan')}
+</div><h2 class="sec">The 4-week lunch menu cycle</h2>${wk}<h2 class="sec">Home game post-match</h2><div class="list">${row('pm-home', '6', 'Home game post-match', 'Protein smoothies and three take-away boxes, made by Eventti')}</div></div>` };
+};
+V['g-overview'] = () => ({ t: 'Overview and standards', s: 'The Complete Guide', p: 'guide', h: `
+<h2 class="sec">A fully customised plan</h2><p class="lead">Every menu, recipe, quantity and method has been built around how we actually work: food produced far from the training ground and served hours later.</p>
+${cards([['100 km', 'From the central production unit to Al Watani', 'var(--sky)', 'Every dish is cooked, packed and driven to Tabuk, so it is chosen and tested to travel.'], ['Held', 'Cooked early and held until service', '#D98E04', 'Because of the distance the food travels, cooking early and holding it is the only way it can be ready in time for service. Every dish is made to hold its quality, texture and temperature until it is served.'], ['On site', 'Finished fresh at Al Watani', 'var(--red)', 'Eggs, pancakes, porridge and the live pasta station are made at the training ground, where cooking ahead would not work.']])}
+<h2 class="sec">Nutrition guidelines</h2><p class="lead">The most recommended foods, on time and safely, so the players can compete at their best.</p>
+${cards([['Carbohydrate', 'High in carbohydrate and fibre', 'var(--sky)', 'Rice, pasta, potato, grains, pulses and wholegrain bread at every meal.'], ['Fat', 'Moderate in fat', 'var(--green)', 'Emphasis on omega-3 and olive oil. Avoid excess fat, especially omega-6 and trans fats.'], ['Protein', 'Moderate in protein', 'var(--red)', 'Lean meat, chicken, fish, eggs and dairy, in the portions on the recipes.'], ['Fluids', 'High fluid intake', 'var(--sky)', 'Water, fresh juices and milk drinks at every service.'], ['Micronutrients', 'Rich in vitamins and minerals', 'var(--green)', 'Colourful vegetables and fruit in every meal.'], ['Players', 'Built for the players', '', 'Food they enjoy that meets their nutrient, dietary and sporting needs.']])}
+<h2 class="sec">Lunch: nine hot dishes, one theme</h2>${cards([['Soup', '12 litres, 40 bowls'], ['Chicken', '120 thighs or 60 breasts'], ['Fish', '60 fillets of 150 g'], ['Meat', '12 kg raw, 60 portions'], ['Starch', 'About 6 kg, 30 portions'], ['Saudi dish', 'About 11.5 kg, 33 portions'], ['Middle Eastern dish', 'About 9.5 kg, 32 portions'], ['Vegetable 1', '4.5 kg, 30 portions'], ['Vegetable 2', '4.5 kg, 30 portions']])}
+<p class="hint">Chicken, fish and meat are 60 portions each. Soup, carbs and veg cover about half the squad each, plus 10% spare.</p>
+<h2 class="sec">Temperature and food safety</h2>${rules(['Cook all food to a 75°C core.', 'A lower core, such as fish at 63°C, is for quality reasons only.', 'Probe the thickest part with a sanitised probe and record every reading.', 'Preheat ovens before food goes in so it reaches temperature fast.', 'Thaw frozen items completely before cooking.', 'Serve hot food hot and keep it hot on the buffet. If it can\'t be kept hot, call straight away.', 'Never reheat food more than once.', 'Keep ovens, cookers, microwaves and utensils clean and well maintained.'])}
+<h2 class="sec">Ingredient and cooking rules</h2>${rules(['No shellfish on MD-1, the day before a match. Fish is fine every day.', 'No mayonnaise, cream, crème fraîche or oily dressings. Use skimmed yogurt, tomato juice and mustard.', 'Skimmed milk in mashed potato, soups, stews and sauces.', 'No deep-frying and no roasting in vegetable oil. Grill, bake or steam.', 'Cook vegetables without butter, margarine or vegetable oils.', 'Lean cuts only, with visible fat trimmed before cooking.', 'Marinate meat and fish overnight in a covered container in the fridge.', 'Fresh fruit only, never sweetened tinned fruit.', 'Season with herbs and aromatics: parsley, coriander, chives, mint, rosemary, garlic, onion, leek, peppers.', 'Bread must be fresh daily, never the day before.'], 'b')}
+<h2 class="sec">Built to survive the 100 km drive</h2>${cards([['75°C', 'Cooked and dispatched', 'var(--green)', 'Core temperature for chicken and mince, and the minimum for every hot dish leaving the kitchen.'], ['63°C', 'On arrival', '#D98E04', 'Hot food must still read this at Al Watani. Fish is also cooked to this core.'], ['5°C', 'Cold chain', '#2F9BE0', 'Salads, fruit, dairy and cold sauces stay at or below this from kitchen to buffet.']])}
+${rules(['Sauces, glazes and gravies travel in their own container', 'Roasted and crusted items vent before the lid goes on', 'Fresh herbs, citrus, nuts and garnish are added on site', 'Fish travels in a single layer', 'Rice sits underneath, protein on top, lid sealed tight', 'Anything that thickens goes with extra hot stock', 'Hot food under 60°C for over two hours is discarded'], 'b')}
+${note('Halal throughout:', 'no alcohol, and soy sauce, miso, gochujang, Worcestershire and curry pastes must be halal-certified.')}
+<h2 class="sec">Cook with healthy fats</h2>${cards([['First choice for heat', 'Avocado oil', 'var(--green)', 'Roasting, searing, grilling and stir-frying.'], ['First choice for flavour', 'Olive oil', 'var(--sky)', 'Dressings, marinades, braises and finishing. Extra virgin for cold use.'], ['Low-fat where used', 'Cheese', 'var(--red)', 'Low-fat cheddar, cottage cheese, light cream cheese, reduced-fat feta or mozzarella.'], ['Only if the dish needs it', 'Butter and ghee', '', 'Never on vegetables. Low-fat butter only where a dish needs it, weighed.']])}
+<h2 class="sec">Running it from a distance</h2>${rules(['Kitchen: cook to the recipe, with batch, method, travel note and video link.', 'Dispatch: every hot dish probed at 75°C or above and photographed before the lid goes on.', 'Arrival: 63°C or above at Al Watani. Reheat once to 75°C, or discard.', 'Service: herbs, citrus, nuts, sauces and garnish added at the buffet.', 'Daily log: temperatures, times and photos logged per dish and sent the same day.'], 'b')}` });
+const BKR = () => D.breakfast.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, D.macros.other[r.mkey || r.name], 'b' + i)).join('');
+V['g-breakfast'] = () => { const b = D.breakfast; return { t: 'Breakfast', s: 'Every day · The Complete Guide', p: 'guide', h: `
+<h2 class="sec">Standard breakfast</h2><p class="lead">One standard breakfast, the same every day.</p>${cards(b.menu)}${allerg(b.allerg)}
+<h2 class="sec">Recipes</h2>${BKR()}
+<h2 class="sec">What the team needs at Al Watani</h2>${items('', b.live, 'var(--red)')}<p class="hint">Omelette fillings are cooked and cooled at the kitchen, reheated once to 75°C.</p>
+<h2 class="sec">Bread, cereals and dairy</h2>${note('Bread must be fresh daily.', 'Bought or baked that morning, never yesterday\'s.')}${items('Bread', b.bread, '#D98E04')}${items('Cereal (glass jars, lids on)', b.cereal, '#D98E04')}${items('Dairy (fridge, 5°C or below)', b.dairy, 'var(--green)')}
+<h2 class="sec">Condiments, drinks and extras</h2>${items('Condiments (original packaging)', b.condiments, 'var(--red)')}${items('Drinks and extras', b.other, 'var(--sky)')}${items('Nuts, seeds and dried fruit', b.nuts, '#8A5A2B')}<p class="hint">Small bowls or lidded jars, each one labelled. Keep nuts apart and mark them as an allergen.</p>
+<h2 class="sec">Set-ups</h2>${pic('breakfast_station_fit', 'Breakfast station set-up')}${pic('room_breakfast', 'Dining room set-up for breakfast')}` }; };
+V['g-live'] = () => { const l = D.lunchlive; return { t: 'Lunch live station', s: 'Every day · The Complete Guide', p: 'guide', h: `
+<h2 class="sec">Live pasta station</h2><p class="lead">Chicken, salmon and vegetables are cooked and cooled at the kitchen, then reheated once on site to 75°C. Sauces are served cold on ice.</p>${cards(l.menu)}${allerg(l.allerg)}
+<h2 class="sec">Recipes</h2>${l.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, D.macros.other[r.mkey || r.name], 'l' + i)).join('')}
+<h2 class="sec">What the station needs</h2>${items('', l.items, 'var(--sky)')}<p class="hint">Breads, cereals, dairy and drinks match breakfast.</p>
+${pic('live_station_fit', 'Live pasta station set-up')}` }; };
+V['g-cold'] = () => { const c = D.cold; return { t: 'Cold bar and fruit bar', s: 'Every day · The Complete Guide', p: 'guide', h: `
+<h2 class="sec">Cold chain rules</h2>${rules(c.rules, 'b')}
+<h2 class="sec">Salad bar standing items</h2>${items('', c.items)}${pic('salad_bar_fit', 'Salad bar layout')}
+<h2 class="sec">House recipes</h2>${c.house.map((h, i) => rec('Recipe', h.name, [['Makes', h.yield], ...h.parts], h.url, D.macros.other[h.name], 'h' + i)).join('')}
+<h2 class="sec">Salads of the day</h2><p class="lead">2 large bowls, about 3 kg, matched to each day's theme.</p>${c.salads.map((r, i) => { const m = r[0].match(/W(\d) D(\d)/); return rec(`Week ${m[1]} · Day ${m[2]}`, r[1], [['Ingredients', r[2]], ['Dressing', r[3]], ['Method', r[4]]], r[5], D.macros.other['SALAD ' + r[0]], 's' + i); }).join('')}${allerg(c.allerg)}
+<h2 class="sec">Fruit bar</h2>${items('', c.fruit)}${note('Match days:', 'When a match is the next day, double the bananas, mango and pineapple. After a match or heavy session, double the berries and pomegranate.')}${pic('fruit_bar_fit', 'Fruit bar layout')}` }; };
+V['g-setups'] = () => ({ t: 'Lunch set-ups', s: 'The Complete Guide', p: 'guide', h: `${pic('hot_buffet_fit', 'Hot lunch buffet layout')}${pic('room_lunch', 'Dining room set-up for lunch')}` });
+const dayView = (w, d) => () => {
+  const x = D.days[(w - 1) * 7 + (d - 1)];
+  const menu = x.rec.map((r) => { const m = D.macros.lunch[`${w}-${d}-${r.course}`]; return `<div><span class="c" style="color:${col(r.course)}">${esc(r.course)}</span><span><b>${esc(r.name)}</b>${m ? `<span class="m">P ${m[1]} · C ${m[2]} · F ${m[3]} · Fibre ${m[4]}</span>` : ''}</span></div>`; }).join('');
+  const salad = D.cold.salads[(w - 1) * 7 + (d - 1)];
+  const nav = [d > 1 ? `<a class="chip" href="#g-w${w}d${d - 1}"><small>Previous</small>Day ${d - 1}</a>` : '', d < 7 ? `<a class="chip" href="#g-w${w}d${d + 1}"><small>Next</small>Day ${d + 1}</a>` : (w < 4 ? `<a class="chip" href="#g-w${w + 1}d1"><small>Next</small>Week ${w + 1}, Day 1</a>` : '')].join('');
+  return { t: x.theme, s: `Week ${w} · Day ${d} · Lunch`, p: 'guide', h: `
+<p class="kick">Week ${w} · Day ${d} · Lunch</p><h2 class="sec" style="margin-top:0">${esc(x.theme)}</h2>
+<div class="menu">${menu}<div><span class="c" style="color:var(--green)">Salad of the day</span><span><b>${esc(salad[1])}</b></span></div></div>
+<p class="hint">P protein · C carbs · F fat, grams per portion.</p>${allerg(x.allerg)}
+<h2 class="sec">Recipes</h2>${x.rec.map((r, i) => rec(r.course, r.name, r.parts, r.url, D.macros.lunch[`${w}-${d}-${r.course}`], 'r' + i)).join('')}
+<div class="chips">${nav}</div>` };
+};
+
+/* away */
+const KEYRULE = { dinner: 'Sauces and dressings on the side', breakfast: 'Eggs cooked in small batches', lunch: 'Nothing spicy at all', snack: 'Light and easy to digest', dressing: 'Quick, familiar carbohydrate', postdr: 'Carbohydrate, protein and fluids within 30 minutes', postmeal: 'At the stadium 15 minutes before full time' };
+V.away = () => ({ t: 'Away hotel', s: 'Various hotels', p: 'home', h: `
+<svg class="brandhead hotels" viewBox="0 -4 158 62" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Various hotels"><rect x="0" y="55" width="158" height="2" fill="#B8C3DD"/><rect x="2" y="16" width="26" height="40" rx="2" fill="#2A5DA8"/><polygon points="0,16 15.0,7 30,16" fill="#2A5DA8"/><rect x="6.6" y="21" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="15.6" y="21" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="6.6" y="29" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="15.6" y="29" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="6.6" y="37" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="15.6" y="37" width="7.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="11.5" y="48" width="7" height="8" fill="#F2C14E"/><rect x="32" y="4" width="30" height="52" rx="2" fill="#0B3AA8"/><line x1="47.0" y1="4" x2="47.0" y2="-6" stroke="#0B3AA8" stroke-width="1.6"/><polygon points="47.0,-6 54.0,-3.5 47.0,-1" fill="#F2C14E"/><rect x="36.6" y="9" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.9" y="9" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="51.3" y="9" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="36.6" y="17" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.9" y="17" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="51.3" y="17" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="36.6" y="25" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.9" y="25" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="51.3" y="25" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="36.6" y="33" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.9" y="33" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="51.3" y="33" width="5.5" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="43.5" y="48" width="7" height="8" fill="#F2C14E"/><rect x="66" y="22" width="24" height="34" rx="2" fill="#C73A24"/><polygon points="64,22 78.0,13 92,22" fill="#C73A24"/><rect x="70.6" y="27" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="78.6" y="27" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="70.6" y="35" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="78.6" y="35" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="74.5" y="48" width="7" height="8" fill="#F2C14E"/><rect x="94" y="10" width="32" height="46" rx="2" fill="#1D2440"/><line x1="110.0" y1="10" x2="110.0" y2="0" stroke="#1D2440" stroke-width="1.6"/><polygon points="110.0,0 117.0,2.5 110.0,5" fill="#F2C14E"/><rect x="98.6" y="15" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.6" y="15" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="114.6" y="15" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="98.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="114.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="98.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="114.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="98.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="114.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="106.5" y="48" width="7" height="8" fill="#F2C14E"/><rect x="130" y="18" width="24" height="38" rx="2" fill="#1E7A46"/><polygon points="128,18 142.0,9 156,18" fill="#1E7A46"/><rect x="134.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="142.6" y="23" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="134.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="142.6" y="31" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="134.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="142.6" y="39" width="6.2" height="4.5" rx="0.8" fill="#FFFFFF" opacity=".85"/><rect x="138.5" y="48" width="7" height="8" fill="#F2C14E"/></svg>
+<p class="lead">For whichever hotel hosts the team on an away trip: send them this section before the trip.</p>
+<h2 class="sec">Before the trip</h2><div class="list">${row('a-overview', '1', 'Overview and hotel rules', 'Plan, timings, nutrition, kitchen rules and room set-up')}</div>
+<h2 class="sec">The meals</h2><div class="list">${D.hotel.map((m, i) => row('a-' + m.key, i + 2, m.title, m.kicker.replace('  ·  ', ', '))).join('')}</div>` });
+V['a-overview'] = () => ({ t: 'Overview and hotel rules', s: 'Away hotel', p: 'away', h: `
+<h2 class="sec">A fully customised plan for away games</h2><p class="lead">On away trips the hotel kitchen cooks for us, so everything they need is here: what to cook, how much, how to set it out and when.</p>
+${cards([['60', 'Travelling, players and staff', 'var(--sky)', 'Meat, fish and chicken are 60 portions of every main. Sides and salads sized so there is enough without waste.'], ['Every meal', 'MD-1 to the journey home', '#D98E04', 'Each meal timed around kick-off.'], ['1', 'Set of standards, home or away', 'var(--red)', 'Lean, light, nothing spicy on match day, no shellfish on MD-1 or match day, sauces on the side.']])}
+<h2 class="sec">The hotel stay at a glance</h2>${cards([['MD-1 · 9.00 PM', 'Arrival dinner', 'var(--sky)', 'Refuel after travel with familiar, carbohydrate-rich food'], ['Match day · 6.00 to 9.30 AM', 'Breakfast', 'var(--green)', 'Steady carbohydrate and protein to start the day'], ['Match day · 1.00 PM', 'Lunch', 'var(--red)', 'The main pre-match meal. Nothing spicy at all'], ['Match day · 5.00 PM', 'Pre-match snack', '#D98E04', 'Light, easy carbohydrate'], ['Match day · 6.30 PM', 'Dressing room', '', 'A quick top-up before kick-off'], ['Full time · 15 min before the whistle', 'Post-match meal', 'var(--sky)', 'Boxed by the hotel and delivered to the stadium']])}
+<p class="hint">Times are a guide for an evening kick-off. Follow the menu unless the travelling nutritionist says otherwise.</p>
+<h2 class="sec">Kitchen rules: temperature and safety</h2>${rules(['Cook all food to a 75°C core.', 'A lower core, such as fish at 63°C, is for quality reasons only.', 'Probe the thickest part with a sanitised probe and record every reading.', 'Preheat ovens before food goes in.', 'Thaw frozen items completely before cooking.', 'Keep hot food at 63°C or above on the buffet, cold food at 5°C or below.', 'Never reheat food more than once.', 'Keep ovens, cookers, microwaves and utensils clean and well maintained.'])}
+<h2 class="sec">Kitchen rules: ingredients and cooking</h2>${rules(['No shellfish on MD-1 or match day. Fish is fine.', 'Nothing spicy on match day: no chilli, hot sauce or strong spice.', 'No mayonnaise, cream, crème fraîche or oily dressings. Sauces on the side.', 'Skimmed milk in mashed potato, soups, stews and sauces.', 'No deep-frying and no roasting in vegetable oil. Grill, bake or steam.', 'Cook vegetables without butter, margarine or vegetable oils.', 'Lean cuts only, visible fat trimmed. Chicken skinless.', 'Marinate meat and fish overnight in a covered container in the fridge.', 'Fresh fruit only, never sweetened tinned fruit.', 'Season with salt and herbs: parsley, coriander, chives, mint, rosemary, garlic, onion.'], 'b')}
+<h2 class="sec">Dining room and service</h2>${cards([['Private room', 'Away from other guests', 'var(--sky)', 'Set up before each meal.'], ['Buffet order', 'Soup to dessert', 'var(--green)', 'Soup and starters, salads, sides, mains and vegetables, then fruit and dessert. Drinks station and a supplement table.'], ['On every table', 'Water, juice and seasoning', 'var(--sky)', 'Water and juice, salt, pepper, olive oil, vinegar, fresh lemon juice.'], ['Labels', 'English and Arabic', 'var(--red)', 'Allergens, "contains lactose" and a seafood alert where needed.'], ['Temperatures', 'Probe every 30 minutes', 'var(--red)', 'Hot 63°C or above, cold 5°C or below.'], ['Equipment', 'Ready before service', '', 'Large plates, toaster, ice and a coffee machine.']])}
+${pic('hotel_room', 'Hotel dining room set-up')}` });
+const mealView = (m, parent = 'away', where = 'Various hotels') => () => ({ t: m.title, s: where + ' · ' + m.kicker.replace('  ·  ', ' · '), p: parent, h: `
+<p class="kick">${esc(m.kicker.replace('  ·  ', ' · '))}</p><h2 class="sec" style="margin-top:0">${esc(m.title)}</h2><p class="lead">${esc(m.sub)}</p>
+${cards([['Key rule', m.rule || KEYRULE[m.key] || '', 'var(--red)'], ['Serves', 'Team and staff, 60', 'var(--sky)']])}
+${m.note ? note('Note:', m.note) : ''}
+<h2 class="sec">Menu</h2>${cards(m.menu)}${allerg(m.allerg)}
+<h2 class="sec">${m.key === 'home' ? 'What to prepare' : 'What the hotel sets out'}</h2>${items('', m.setout, 'var(--blue)')}
+<h2 class="sec">Recipes</h2>${m.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, (m.macros || D.macros.other)[r.mkey || r.name], 'r' + i)).join('')}
+${m.key === 'home' ? '' : `<h2 class="sec">Set-up</h2>${pic('hb_' + m.key, m.title + ' set-up')}`}` });
+/* search */
+let IDX = [];
+const buildIdx = () => {
+  D.days.forEach((x, i) => { const w = Math.floor(i / 7) + 1, d = i % 7 + 1; x.rec.forEach((r) => IDX.push([r.name, `Week ${w} · Day ${d} · ${r.course}`, `g-w${w}d${d}`])); });
+  D.breakfast.recipes.forEach((r) => IDX.push([r.name, 'Breakfast', 'g-breakfast']));
+  D.lunchlive.recipes.forEach((r) => IDX.push([r.name, 'Lunch live station', 'g-live']));
+  D.cold.house.forEach((r) => IDX.push([r.name, 'House recipe', 'g-cold']));
+  D.cold.salads.forEach((r) => IDX.push([r[1], 'Salad of the day · ' + r[0], 'g-cold']));
+  D.hotel.forEach((m) => m.recipes.forEach((r) => IDX.push([r.name, 'Away hotel · ' + m.title, 'a-' + m.key])));
+  D.postmatch_home.recipes.forEach((r) => IDX.push([r.name, 'Home game post-match', 'pm-home']));
+  D.home_hotel.meals.forEach((m) => m.recipes.forEach((r) => IDX.push([r.name, 'Home hotel · ' + m.title, 'hh-' + m.key])));
+};
+
+/* router */
+const route = () => {
+  let k = location.hash.slice(1) || 'home';
+  let v = V[k];
+  const md = k.match(/^g-w([1-4])d([1-7])$/); if (md) v = dayView(+md[1], +md[2]);
+  const am = k.match(/^a-(.+)$/); if (am && am[1] !== 'overview') { const m = D.hotel.find((x) => x.key === am[1]); if (m) v = mealView(m); }
+  const hm = k.match(/^hh-(h[a-z]+)$/); if (hm) { const m = D.home_hotel.meals.find((x) => x.key === hm[1]); if (m) v = mealView(m, 'home-hotel', 'Hilton Garden Inn'); }
+  if (k === 'pm-home') v = mealView(Object.assign({ rule: 'Reduce the addition of fat in all options' }, D.postmatch_home), 'guide', 'Eventti');
+  if (k === 'pm-away') { location.replace('#a-postmeal'); return; }
+  if (!v) { k = 'home'; v = V.home; }
+  const r = v();
+  $('#bt').innerHTML = `${esc(r.t)}<small>${esc(r.s)}</small>`;
+  const b = $('#back'); b.hidden = !r.p; b.onclick = () => { location.hash = r.p === 'home' ? '' : r.p; if (r.p === 'home') route(); };
+  $('#app').innerHTML = r.h; window.scrollTo(0, 0);
+  try { localStorage.setItem('neom-last', k); } catch (e) {}
+  const q = $('#q');
+  if (q) q.oninput = () => {
+    const s = q.value.trim().toLowerCase(); const res = $('#res'), idx = $('#idx');
+    if (s.length < 2) { res.innerHTML = ''; idx.hidden = false; return; }
+    const hits = IDX.filter((x) => (x[0] + ' ' + x[1]).toLowerCase().includes(s)).slice(0, 40);
+    idx.hidden = true;
+    res.innerHTML = hits.length ? `<div class="list">${hits.map((h) => `<a class="row" href="#${h[2]}"><div><b>${esc(h[0])}</b><span>${esc(h[1])}</span></div><span class="go">&#8250;</span></a>`).join('')}</div>` : '<p class="hint">No dishes found.</p>';
+  };
+};
+window.addEventListener('hashchange', route);
+document.addEventListener('click', (e) => {
+  const b = e.target.closest && e.target.closest('[data-copy]'); if (!b) return;
+  const done = (t) => { b.textContent = t; setTimeout(() => { b.textContent = 'Copy'; }, 1800); };
+  try { navigator.clipboard.writeText(b.dataset.copy).then(() => done('Copied'), () => done('Hold the address to copy')); } catch (err) { done('Hold the address to copy'); }
+});
+Promise.all(files.map((f) => fetch(`data/${f}.json`).then((r) => r.json()).then((j) => { D[f] = j; })))
+  .then(() => { Object.assign(D.macros.other, D.hotel_macros); buildIdx(); route(); })
+  .catch(() => { $('#app').innerHTML = '<p class="hint">The catering app could not load. Check your connection and open the link again.</p>'; });
+}
+</script>
+</body>
+</html>

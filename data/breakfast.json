@@ -1,0 +1,609 @@
+{
+ "menu": [
+  [
+   "MADE AT AL WATANI",
+   "Omelettes made to order"
+  ],
+  [
+   "MADE AT AL WATANI",
+   "Scrambled eggs"
+  ],
+  [
+   "MADE AT AL WATANI",
+   "Protein pancakes"
+  ],
+  [
+   "MADE AT AL WATANI",
+   "Oat-milk porridge"
+  ],
+  [
+   "MADE AT AL WATANI",
+   "Boiled eggs"
+  ],
+  [
+   "BAKERY",
+   "Healthy cake of the day"
+  ],
+  [
+   "COLD BAR",
+   "Salad bar standing items"
+  ],
+  [
+   "FRUIT BAR",
+   "Whole and cut fruit, berries"
+  ],
+  [
+   "DRINKS",
+   "Fresh orange, pomegranate, carrot and beetroot juice"
+  ]
+ ],
+ "allerg": "egg, milk, gluten (oats, bread, pancakes, cake), tree nuts and peanuts (nut bar, peanut butter), soy (soy milk), sesame (hummus), fish (smoked salmon, tuna)",
+ "live": [
+  [
+   "Small diced chicken breast",
+   "500 g",
+   "Cooked at the kitchen to 75°C, cooled, 1 cm dice"
+  ],
+  [
+   "Small diced turkey",
+   "300 g",
+   "Cooked, cooled, 1 cm dice"
+  ],
+  [
+   "Small diced beef ham",
+   "300 g",
+   "Halal, cooked, 1 cm dice"
+  ],
+  [
+   "Sliced mushrooms",
+   "250 g",
+   "Sautéed at the kitchen, cooled"
+  ],
+  [
+   "Small diced tomatoes",
+   "250 g",
+   "Fresh, deseeded, 1 cm dice"
+  ],
+  [
+   "Small diced onions",
+   "250 g",
+   "Softened at the kitchen, cooled"
+  ],
+  [
+   "Small diced peppers",
+   "250 g",
+   "Softened at the kitchen, cooled"
+  ],
+  [
+   "Spinach",
+   "120 g",
+   "Fresh, washed, wilts in the pan"
+  ],
+  [
+   "Chilli flakes",
+   "50 g",
+   "Small pot"
+  ],
+  [
+   "Light mozzarella",
+   "250 g",
+   "Grated or torn"
+  ],
+  [
+   "Salt",
+   "50 g",
+   "Small pot"
+  ],
+  [
+   "Pepper",
+   "50 g",
+   "Small pot"
+  ],
+  [
+   "Olive oil",
+   "1 bottle",
+   "For scrambled eggs"
+  ],
+  [
+   "Avocado oil",
+   "1 bottle",
+   "For the pan and flat top"
+  ],
+  [
+   "Eggs for scrambled",
+   "50 eggs",
+   "Chilled, cooked at Al Watani"
+  ],
+  [
+   "Eggs for omelette",
+   "75 eggs",
+   "Chilled, cooked to order at Al Watani"
+  ],
+  [
+   "Protein pancakes",
+   "60 x 100 g",
+   "Mixed and cooked at Al Watani"
+  ],
+  [
+   "Rolled oats",
+   "2 kg",
+   "For porridge, cooked at Al Watani"
+  ],
+  [
+   "Oat milk",
+   "6 L",
+   "Chilled, for porridge"
+  ],
+  [
+   "Eggs for boiling",
+   "60 eggs",
+   "Chilled, boiled at Al Watani"
+  ]
+ ],
+ "recipes": [
+  {
+   "label": "MADE AT AL WATANI",
+   "name": "Omelettes Made to Order",
+   "url": "https://www.youtube.com/results?search_query=how+to+make+an+omelette+chef",
+   "parts": [
+    [
+     "Batch (60 people: 75 eggs, 25 omelettes)",
+     "3 eggs per omelette, salt and pepper. Fillings from the live station list: cooked chicken, turkey and beef ham; cooked mushrooms, onion and peppers; fresh tomato and spinach; light mozzarella; chilli."
+    ],
+    [
+     "Method",
+     "Whisk 3 eggs per order. Heat 5 ml avocado oil in a 20 cm non-stick pan over medium heat and reheat the player's cooked fillings for 1 to 2 minutes until piping hot. Pour in the eggs, draw the edges in, add cheese and fold when just set. Serve straight away."
+    ],
+    [
+     "Travel",
+     "Made to order at Al Watani training ground. Meat and vegetable fillings are cooked at the kitchen, cooled to 5°C within 90 minutes and travel chilled in labelled tubs. Reheat once only, to 75°C."
+    ]
+   ]
+  },
+  {
+   "label": "MADE AT AL WATANI",
+   "name": "Scrambled Eggs",
+   "url": "https://www.youtube.com/results?search_query=soft+scrambled+eggs+chef",
+   "parts": [
+    [
+     "Batch (60 people: 50 eggs, 25 portions)",
+     "50 eggs; 250 ml skimmed milk; 25 ml olive oil; salt and pepper."
+    ],
+    [
+     "Method",
+     "Whisk the eggs and milk. Cook 10 eggs at a time in a non-stick pan over low heat, stirring constantly for 4 to 5 minutes. Take off the heat while still soft as they keep cooking. Make the next batch when the dish is half empty."
+    ],
+    [
+     "Travel",
+     "Cooked at Al Watani training ground, never at the kitchen: scrambled eggs go rubbery and grey in a hot box."
+    ]
+   ]
+  },
+  {
+   "label": "MADE AT AL WATANI",
+   "name": "Protein Pancakes",
+   "url": "https://www.youtube.com/results?search_query=oat+protein+pancakes+recipe",
+   "parts": [
+    [
+     "Batch (60 people: 60 x 100 g)",
+     "1.9 kg oats blended to flour; 550 g vanilla whey protein, halal-certified; 50 g baking powder; 15 g salt; 20 eggs; 2.1 L skimmed milk; 800 g low-fat Greek yogurt; 5 ripe bananas, mashed."
+    ],
+    [
+     "Method",
+     "At Al Watani, whisk the wet ingredients, fold into the dry and rest 10 minutes. Ladle 100 g onto a flat top lightly wiped with avocado oil over medium heat. Flip when bubbles form, about 2 minutes, and cook 1 to 2 minutes more."
+    ],
+    [
+     "Travel",
+     "Mixed and cooked at Al Watani training ground. The dry mix can be weighed at the kitchen and sent in a sealed tub; eggs, milk, yogurt and bananas travel chilled. Top with fruit, honey, maple syrup or peanut butter."
+    ]
+   ]
+  },
+  {
+   "label": "MADE AT AL WATANI",
+   "name": "Oat-Milk Porridge",
+   "url": "https://www.youtube.com/results?search_query=creamy+porridge+oat+milk+recipe",
+   "parts": [
+    [
+     "Batch (60 people: 2 kg oats, about 45 bowls)",
+     "2 kg rolled oats; 6 L oat milk; 4 L water; 10 g salt; 5 g cinnamon."
+    ],
+    [
+     "Method",
+     "At Al Watani, bring the oat milk, water and salt to a simmer. Stir in the oats and cook 8 to 10 minutes, stirring often, until thick and creamy. Finish with cinnamon."
+    ],
+    [
+     "Travel",
+     "Cooked at Al Watani training ground and held hot on the buffet at 63°C or above. Stir in a little hot oat milk if it thickens. Toppings come from the nut, seed, dried fruit and fruit bars."
+    ]
+   ]
+  },
+  {
+   "label": "MADE AT AL WATANI",
+   "name": "Boiled Eggs",
+   "url": "https://www.youtube.com/results?search_query=perfect+hard+boiled+eggs",
+   "parts": [
+    [
+     "Batch (60 people: 60 eggs, 30 portions)",
+     "60 eggs at room temperature; enough water to cover by 2 cm."
+    ],
+    [
+     "Method",
+     "At Al Watani, lower the eggs into boiling water and simmer 9 minutes for a firm yolk. Drain."
+    ],
+    [
+     "Travel",
+     "Raw eggs travel chilled from the kitchen. Cooked at Al Watani and served hot in their shells. Salt, pepper and chilli flakes go on the buffet."
+    ]
+   ]
+  },
+  {
+   "label": "BAKERY",
+   "name": "Healthy Cake of the Day: Banana, Oat & Date Loaf",
+   "url": "https://www.youtube.com/results?search_query=healthy+banana+oat+loaf+no+sugar",
+   "parts": [
+    [
+     "Batch (60 people: 3 loaves, 30 slices)",
+     "9 ripe bananas; 450 g oats blended to flour; 300 g wholemeal flour; 225 g chopped dates; 6 eggs; 300 g low-fat Greek yogurt; 120 ml avocado oil; 90 g honey; 15 g baking powder; 8 g bicarbonate of soda; 8 g cinnamon."
+    ],
+    [
+     "Method",
+     "Mash the bananas and whisk in the eggs, yogurt, oil and honey. Fold in the dry ingredients and dates. Bake in two lined loaf tins at 170°C for 50 to 55 minutes until a skewer comes out clean."
+    ],
+    [
+     "Travel",
+     "Cool fully, wrap and slice on site. Vary it by swapping the bananas for grated carrot and raisins, or folding in blueberries."
+    ]
+   ]
+  },
+  {
+   "label": "DRINKS",
+   "name": "Freshly Squeezed Orange Juice",
+   "url": "https://www.youtube.com/results?search_query=fresh+orange+juice+commercial+juicer",
+   "parts": [
+    [
+     "Batch (60 people: 6 L)",
+     "About 13 kg oranges, chilled."
+    ],
+    [
+     "Method",
+     "Squeeze the same morning. Roll the oranges first for more juice, halve and press. Strain through a coarse sieve and chill straight away."
+    ],
+    [
+     "Travel",
+     "Sealed, labelled jugs at 5°C or below in the cold box. Use within the service."
+    ]
+   ]
+  },
+  {
+   "label": "DRINKS",
+   "name": "Freshly Squeezed Pomegranate Juice",
+   "url": "https://www.youtube.com/results?search_query=how+to+juice+pomegranate",
+   "parts": [
+    [
+     "Batch (60 people: 3 L)",
+     "About 8 kg pomegranates, chilled."
+    ],
+    [
+     "Method",
+     "Halve and press on a citrus press, or seed them and pulse very briefly in a blender so the seeds don't crack and turn the juice bitter. Strain through a fine sieve and chill straight away."
+    ],
+    [
+     "Travel",
+     "Sealed, labelled jugs at 5°C or below in the cold box. Use within the service."
+    ]
+   ]
+  },
+  {
+   "label": "DRINKS",
+   "name": "Fresh Carrot Juice",
+   "url": "https://www.youtube.com/results?search_query=fresh+carrot+juice+juicer",
+   "parts": [
+    [
+     "Batch (60 people: 3 L)",
+     "About 6 kg carrots, chilled; juice of 2 lemons."
+    ],
+    [
+     "Method",
+     "Squeeze the same morning. Top, tail and scrub the carrots (no need to peel), cut to fit the juicer and press. Stir in the lemon juice, strain through a coarse sieve and chill straight away."
+    ],
+    [
+     "Travel",
+     "Sealed, labelled jugs at 5°C or below in the cold box. Use within the service. Stir before serving as it settles."
+    ]
+   ]
+  },
+  {
+   "label": "DRINKS",
+   "name": "Fresh Beetroot Juice",
+   "url": "https://www.youtube.com/results?search_query=fresh+beetroot+juice+juicer",
+   "parts": [
+    [
+     "Batch (60 people: 2 L)",
+     "About 5 kg raw beetroot, chilled; juice of 2 lemons."
+    ],
+    [
+     "Method",
+     "Squeeze the same morning. Wear gloves. Scrub and top the beetroot, cut into quarters and press. Stir in the lemon juice, strain through a fine sieve and chill straight away."
+    ],
+    [
+     "Travel",
+     "Sealed, labelled jugs at 5°C or below in the cold box. Use within the service. Stir before serving. Beetroot stains, so use its own jug and label."
+    ]
+   ]
+  }
+ ],
+ "bread": [
+  [
+   "White sourdough",
+   "1 loaf",
+   "Sliced on site"
+  ],
+  [
+   "Brown bloomer",
+   "1 loaf",
+   "Sliced on site"
+  ],
+  [
+   "White baguette",
+   "1 loaf",
+   "Cut on site"
+  ],
+  [
+   "Sliced white bread",
+   "2 loaves",
+   "In its bag"
+  ],
+  [
+   "Sliced brown bread",
+   "2 loaves",
+   "In its bag"
+  ],
+  [
+   "Arabic bread",
+   "2 packets",
+   "Warmed if possible"
+  ]
+ ],
+ "cereal": [
+  [
+   "Bran flakes",
+   "300 g"
+  ],
+  [
+   "Cornflakes",
+   "300 g"
+  ],
+  [
+   "Granola",
+   "300 g"
+  ],
+  [
+   "Oat flakes",
+   "300 g"
+  ]
+ ],
+ "dairy": [
+  [
+   "Semi-skimmed milk, 1 L",
+   "5 bottles"
+  ],
+  [
+   "Alpro oat milk, 1 L",
+   "2 bottles"
+  ],
+  [
+   "Alpro almond milk, 1 L",
+   "2 bottles"
+  ],
+  [
+   "Alpro soy milk, 1 L",
+   "2 bottles"
+  ],
+  [
+   "Actimel, original, 93 ml (100 g)",
+   "12 bottles"
+  ],
+  [
+   "Actimel, strawberry, 93 ml (100 g)",
+   "12 bottles"
+  ],
+  [
+   "Almarai protein milkshake, 400 ml, mixed flavours",
+   "40 bottles"
+  ],
+  [
+   "Almarai plain Greek-style yogurt, 150 g",
+   "10 tubs"
+  ],
+  [
+   "Almarai pomegranate protein yogurt, 150 g",
+   "10 tubs"
+  ],
+  [
+   "Almarai strawberry yogurt, 150 g",
+   "10 tubs"
+  ],
+  [
+   "Almarai protein mango yogurt drink",
+   "10 tubs"
+  ],
+  [
+   "Almarai protein yogurt, 150 g",
+   "10 tubs"
+  ],
+  [
+   "Almarai full-fat yogurt, 150 g",
+   "10 tubs"
+  ],
+  [
+   "Almarai low-fat yogurt, 150 g",
+   "10 tubs"
+  ]
+ ],
+ "condiments": [
+  [
+   "Strawberry jam",
+   "1 jar, 340 g"
+  ],
+  [
+   "Raspberry jam",
+   "1 jar, 340 g"
+  ],
+  [
+   "Peanut butter",
+   "1 jar, 340 g"
+  ],
+  [
+   "Maple syrup",
+   "1 bottle, 250 ml"
+  ],
+  [
+   "Honey",
+   "1 jar, 500 g"
+  ],
+  [
+   "Balsamic vinegar",
+   "1 bottle, 500 ml"
+  ],
+  [
+   "Olive oil",
+   "1 bottle, 1 L"
+  ],
+  [
+   "Extra virgin olive oil",
+   "1 bottle, 500 ml"
+  ],
+  [
+   "Avocado oil",
+   "1 bottle, 500 ml"
+  ],
+  [
+   "Apple cider vinegar",
+   "1 bottle, 500 ml"
+  ]
+ ],
+ "other": [
+  [
+   "Still water",
+   "80 bottles"
+  ],
+  [
+   "Sparkling water",
+   "60 bottles"
+  ],
+  [
+   "Fresh orange juice",
+   "6 L"
+  ],
+  [
+   "Fresh pomegranate juice",
+   "3 L"
+  ],
+  [
+   "Fresh carrot juice",
+   "3 L"
+  ],
+  [
+   "Fresh beetroot juice",
+   "2 L"
+  ],
+  [
+   "Instant coffee",
+   "30 sachets"
+  ],
+  [
+   "Coffee beans",
+   "2 bags"
+  ],
+  [
+   "Tea selection",
+   "30 sachets"
+  ],
+  [
+   "Sugar sticks, white",
+   "30 sachets"
+  ],
+  [
+   "Sugar sticks, brown",
+   "30 sachets"
+  ],
+  [
+   "Stevia",
+   "30 sachets"
+  ],
+  [
+   "Healthy cake of the day",
+   "3 loaves"
+  ],
+  [
+   "Nature Valley bars, 42 g packet of 2",
+   "15 packets"
+  ]
+ ],
+ "nuts": [
+  [
+   "Cashews and almonds",
+   "75 g"
+  ],
+  [
+   "Hazelnuts",
+   "75 g"
+  ],
+  [
+   "Flaked almonds",
+   "75 g"
+  ],
+  [
+   "Pistachios",
+   "75 g"
+  ],
+  [
+   "Dried dates",
+   "75 g"
+  ],
+  [
+   "Raisins",
+   "75 g"
+  ],
+  [
+   "Dried pineapple",
+   "75 g"
+  ],
+  [
+   "Dried ginger",
+   "75 g"
+  ],
+  [
+   "Dried raspberries",
+   "75 g"
+  ],
+  [
+   "Dried mango",
+   "75 g"
+  ],
+  [
+   "Dried cranberries",
+   "75 g"
+  ],
+  [
+   "Dried tropical mix",
+   "75 g"
+  ],
+  [
+   "Chia seeds",
+   "75 g"
+  ],
+  [
+   "Flaxseed",
+   "75 g"
+  ],
+  [
+   "Pumpkin seeds",
+   "75 g"
+  ],
+  [
+   "Cinnamon powder",
+   "75 g"
+  ]
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "rules": [
+  "Everything is cut the same morning, never the night before. Pickles, pestos, hummus and romesco are the exception and keep 3 days chilled.",
+  "Hold and transport at 5°C or below, in a separate cold box with ice packs. Never in the same box as hot food.",
+  "Leaves travel washed, spun dry and undressed. Every dressing travels in its own bottle and goes on at the buffet.",
+  "Avocado is the last item cut. Toss the slices in lemon juice and press film onto the surface, or cut it on site.",
+  "Cut fruit travels drained in lidded tubs, one fruit per tub. Berries are rinsed just before packing and never soaked.",
+  "On the buffet, bowls sit on ice. Anything not on ice is replaced after 2 hours. Nothing goes back to the kitchen for re-use.",
+  "Label every tub: item, time cut, allergens."
+ ],
+ "items": [
+  [
+   "Sliced fresh avocado",
+   "800 g",
+   "Ripe, 5 mm slices, tossed in lemon"
+  ],
+  [
+   "Sliced cucumber",
+   "600 g",
+   "Skin on, 5 mm rounds"
+  ],
+  [
+   "Homemade guacamole",
+   "500 g",
+   "House recipe, film on the surface"
+  ],
+  [
+   "Sliced peppers",
+   "300 g",
+   "Three colours, 5 mm strips"
+  ],
+  [
+   "Grated carrot",
+   "300 g",
+   "Coarse grate, undressed"
+  ],
+  [
+   "Pickled beetroot",
+   "300 g",
+   "Sliced or 1.5 cm dice, drained"
+  ],
+  [
+   "Sweetcorn",
+   "400 g",
+   "Drained and rinsed"
+  ],
+  [
+   "Rocket",
+   "200 g",
+   "Washed, spun dry"
+  ],
+  [
+   "Olives",
+   "300 g",
+   "Pitted, drained"
+  ],
+  [
+   "Sun-dried tomatoes",
+   "100 g",
+   "Drained of oil, halved"
+  ],
+  [
+   "Pickled Egyptian vegetables",
+   "200 g",
+   "Drained"
+  ],
+  [
+   "Smoked salmon",
+   "500 g",
+   "Slices separated, on ice"
+  ],
+  [
+   "Boiled egg halves",
+   "30 eggs",
+   "Boiled 9 minutes, halved on site"
+  ],
+  [
+   "Cottage cheese",
+   "200 g",
+   "In its own bowl"
+  ],
+  [
+   "Diced feta",
+   "300 g",
+   "1.5 cm dice, drained"
+  ],
+  [
+   "Low-fat sliced cheddar",
+   "200 g",
+   "Slices separated"
+  ],
+  [
+   "Mozzarella balls",
+   "300 g",
+   "Drained"
+  ],
+  [
+   "Low-fat tinned tuna",
+   "500 g",
+   "In water, drained, flaked"
+  ],
+  [
+   "Low-fat Philadelphia",
+   "300 g",
+   "In its own bowl"
+  ],
+  [
+   "Sliced chicken",
+   "800 g",
+   "Roast breast, 5 mm slices, no skin"
+  ],
+  [
+   "Sliced turkey",
+   "500 g",
+   "Slices separated"
+  ],
+  [
+   "Homemade red pesto",
+   "100 g",
+   "House recipe. Contains nuts and milk"
+  ],
+  [
+   "Homemade green pesto",
+   "100 g",
+   "House recipe. Contains nuts and milk"
+  ],
+  [
+   "Homemade hummus",
+   "1 kg",
+   "House recipe. Contains sesame"
+  ],
+  [
+   "Sliced beef mortadella",
+   "200 g",
+   "Halal, slices separated"
+  ],
+  [
+   "Little gem lettuce",
+   "300 g",
+   "Leaves separated"
+  ],
+  [
+   "Baby spinach",
+   "300 g",
+   "Washed, spun dry"
+  ],
+  [
+   "Mixed salad leaves",
+   "300 g",
+   "Washed, spun dry"
+  ],
+  [
+   "Sliced fresh ginger",
+   "50 g",
+   "Peeled, paper-thin"
+  ],
+  [
+   "Capers",
+   "50 g",
+   "Rinsed, drained"
+  ],
+  [
+   "Cherry tomatoes",
+   "800 g",
+   "Whole, washed"
+  ],
+  [
+   "Romesco",
+   "300 g",
+   "House recipe. Contains nuts"
+  ],
+  [
+   "Sliced turmeric",
+   "50 g",
+   "Peeled, paper-thin"
+  ],
+  [
+   "Fresh mint",
+   "50 g",
+   "Picked leaves"
+  ],
+  [
+   "Arabic salad (lunch)",
+   "2 large bowls",
+   "House recipe"
+  ],
+  [
+   "Tabbouleh (lunch)",
+   "2 large bowls",
+   "House recipe"
+  ],
+  [
+   "Salad of the day (lunch)",
+   "2 large bowls",
+   "See the 28-day table"
+  ]
+ ],
+ "house": [
+  {
+   "name": "Arabic salad",
+   "yield": "2 large bowls, about 3 kg",
+   "parts": [
+    [
+     "Batch",
+     "1.2 kg tomato and 1 kg cucumber in 1 cm dice; 300 g red onion; 150 g parsley; 40 g mint. Dressing: 100 ml lemon juice; 100 ml olive oil; 10 g sumac; 12 g salt."
+    ],
+    [
+     "Method",
+     "Dice and mix the vegetables. Dressing travels separately and goes on at the buffet."
+    ]
+   ],
+   "url": "https://www.youtube.com/results?search_query=arabic+salad+recipe"
+  },
+  {
+   "name": "Tabbouleh",
+   "yield": "2 large bowls, about 2.5 kg",
+   "parts": [
+    [
+     "Batch",
+     "900 g parsley, chopped fine by knife; 120 g mint; 150 g fine bulgur, soaked in the lemon juice; 800 g tomato in small dice; 200 g spring onion; 200 ml lemon juice; 150 ml olive oil; 12 g salt."
+    ],
+    [
+     "Method",
+     "Chop by hand, never in a machine. Mix herbs, bulgur and onion. Tomato, oil and salt go in on site so it stays dry and green. Contains gluten."
+    ]
+   ],
+   "url": "https://www.youtube.com/results?search_query=tabbouleh+recipe"
+  },
+  {
+   "name": "Guacamole",
+   "yield": "500 g",
+   "parts": [
+    [
+     "Batch",
+     "4 ripe avocados (about 400 g flesh); 60 g tomato; 30 g red onion; 15 g coriander; 30 ml lime juice; 4 g salt."
+    ],
+    [
+     "Method",
+     "Crush with a fork, leaving it chunky. Press film onto the surface. Make it last."
+    ]
+   ],
+   "url": "https://www.youtube.com/results?search_query=guacamole+recipe"
+  },
+  {
+   "name": "Hummus",
+   "yield": "about 1 kg, keeps 3 days",
+   "parts": [
+    [
+     "Batch",
+     "600 g cooked chickpeas, warm; 150 g tahini; 80 ml lemon juice; 10 g garlic; 100 ml iced water; 8 g salt."
+    ],
+    [
+     "Method",
+     "Blend the chickpeas hot for 3 minutes, add the rest and blend until smooth."
+    ]
+   ],
+   "url": "https://www.youtube.com/results?search_query=hummus+recipe"
+  },
+  {
+   "name": "Green pesto",
+   "yield": "about 400 g, keeps 3 days",
+   "parts": [
+    [
+     "Batch",
+     "120 g basil; 60 g pine nuts or almonds, toasted; 50 g parmesan; 10 g garlic; 150 ml olive oil; 4 g salt."
+    ],
+    [
+     "Method",
+     "Blend in short pulses so the basil stays green. Cover with a film of oil."
+    ]
+   ],
+   "url": "https://www.youtube.com/results?search_query=basil+pesto+recipe"
+  },
+  {
+   "name": "Red pesto",
+   "yield": "about 400 g, keeps 3 days",
+   "parts": [
+    [
+     "Batch",
+     "150 g sun-dried tomatoes; 50 g almonds, toasted; 40 g parmesan; 10 g garlic; 20 g basil; 120 ml olive oil."
+    ],
+    [
+     "Method",
+     "Blend to a coarse paste."
+    ]
+   ],
+   "url": "https://www.youtube.com/results?search_query=sun+dried+tomato+pesto+recipe"
+  },
+  {
+   "name": "Romesco",
+   "yield": "about 600 g, keeps 3 days",
+   "parts": [
+    [
+     "Batch",
+     "350 g roasted red peppers; 80 g almonds, toasted; 100 g roasted tomato; 10 g garlic; 10 g smoked paprika; 30 ml red wine vinegar; 80 ml olive oil; 5 g salt."
+    ],
+    [
+     "Method",
+     "Blend to a coarse sauce."
+    ]
+   ],
+   "url": "https://www.youtube.com/results?search_query=romesco+sauce+recipe"
+  }
+ ],
+ "salads": [
+  [
+   "W1 D1",
+   "Fattoush",
+   "800 g cos lettuce; 600 g tomato; 500 g cucumber; 200 g radish; 150 g spring onion; 80 g mint and parsley; 250 g baked pita chips, packed dry",
+   "120 ml olive oil; 100 ml lemon; 40 ml pomegranate molasses; 15 g sumac",
+   "Cut the leaves and vegetables into 2 cm pieces and mix with the herbs. Dress and add the pita chips at the buffet so they stay crisp.",
+   "https://www.youtube.com/results?search_query=fattoush+salad+recipe"
+  ],
+  [
+   "W1 D2",
+   "Rocket, Roasted Pepper & White Bean",
+   "300 g rocket; 900 g roasted peppers; 900 g cannellini beans; 300 g cherry tomato; basil",
+   "100 ml olive oil; 50 ml balsamic vinegar",
+   "Rinse and drain the beans, cut the peppers into strips and mix with the tomato and basil. Fold in the rocket and dress at the buffet.",
+   "https://www.youtube.com/results?search_query=rocket+roasted+pepper+white+bean+salad+recipe"
+  ],
+  [
+   "W1 D3",
+   "Asian Slaw",
+   "1 kg white and red cabbage; 500 g carrot; 300 g mangetout; 200 g spring onion; coriander; sesame",
+   "80 ml lime; 60 ml light soy; 30 ml sesame oil; 20 g honey",
+   "Shred the cabbage finely, cut the carrot and mangetout into thin strips and mix. Whisk the dressing. Dress and add the sesame at the buffet.",
+   "https://www.youtube.com/results?search_query=asian+slaw+recipe+sesame+lime"
+  ],
+  [
+   "W1 D4",
+   "Pipirrana",
+   "1 kg tomato; 700 g cucumber; 500 g green pepper; 250 g onion, all 1 cm dice; 150 g olives",
+   "120 ml olive oil; 60 ml red wine vinegar",
+   "Dice everything to 1 cm and mix with the olives. Chill for 30 minutes. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=pipirrana+recipe"
+  ],
+  [
+   "W1 D5",
+   "Beetroot, Apple & Rocket",
+   "1.2 kg roasted beetroot; 600 g apple; 250 g rocket; 100 g pumpkin seeds",
+   "100 ml olive oil; 50 ml cider vinegar; 20 g wholegrain mustard",
+   "Roast the beetroot, cool and cut into wedges. Slice the apple last and toss in a little lemon. Layer over the rocket, add the seeds and dress at the buffet.",
+   "https://www.youtube.com/results?search_query=beetroot+apple+rocket+salad+recipe"
+  ],
+  [
+   "W1 D6",
+   "Mango, Black Bean & Sweetcorn",
+   "800 g mango; 900 g black beans; 500 g sweetcorn; 300 g red pepper; coriander",
+   "100 ml lime; 80 ml olive oil; chilli",
+   "Dice the mango and pepper to 1.5 cm, rinse and drain the beans and corn, and mix with the coriander. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=mango+black+bean+corn+salad+recipe"
+  ],
+  [
+   "W1 D7",
+   "Chickpea & Pomegranate with Sumac Onions",
+   "1.5 kg chickpeas; 300 g red onion; 250 g pomegranate seeds; 400 g cucumber; 150 g parsley",
+   "100 ml lemon; 100 ml olive oil; 10 g sumac",
+   "Slice the onion thin and rub with the sumac and a pinch of salt. Mix with the drained chickpeas, cucumber, parsley and pomegranate. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=chickpea+pomegranate+salad+sumac+onions"
+  ],
+  [
+   "W2 D1",
+   "Moroccan Carrot & Orange",
+   "1.8 kg carrot ribbons; 600 g orange segments; 100 g raisins; mint",
+   "100 ml orange juice; 60 ml lemon; 80 ml olive oil; 10 g cumin; 5 g cinnamon",
+   "Peel the carrot into ribbons, segment the oranges and mix with the raisins. Whisk the dressing with the spices. Dress and add the mint at the buffet.",
+   "https://www.youtube.com/results?search_query=moroccan+carrot+orange+salad+recipe"
+  ],
+  [
+   "W2 D2",
+   "Greek Salad",
+   "1 kg tomato; 800 g cucumber; 300 g green pepper; 200 g red onion; 200 g Kalamata olives; 400 g feta",
+   "120 ml olive oil; 40 ml red wine vinegar; oregano",
+   "Cut the tomato and cucumber into chunks, slice the pepper and onion thin and add the olives. Feta in 1.5 cm dice goes on top. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=greek+salad+recipe"
+  ],
+  [
+   "W2 D3",
+   "Kachumber",
+   "1 kg cucumber; 1 kg tomato; 400 g red onion; 100 g coriander; green chilli",
+   "100 ml lemon; 8 g roasted cumin",
+   "Dice the cucumber, tomato and onion to 1 cm, deseeding the tomato. Mix with the coriander and chilli. Add the lemon, cumin and salt at the buffet.",
+   "https://www.youtube.com/results?search_query=kachumber+salad+recipe"
+  ],
+  [
+   "W2 D4",
+   "Mexican Quinoa & Pepper",
+   "600 g dry quinoa, cooked and cooled; 500 g peppers; 300 g cherry tomato; 200 g spring onion; coriander",
+   "100 ml lime; 80 ml olive oil; 8 g cumin",
+   "Rinse the quinoa, simmer 12 minutes, drain and cool on a tray. Mix with the diced peppers, tomato, spring onion and coriander. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=mexican+quinoa+salad+recipe"
+  ],
+  [
+   "W2 D5",
+   "Piyaz: White Bean, Onion & Parsley",
+   "1.6 kg white beans; 400 g tomato; 250 g red onion; 150 g parsley; 6 boiled eggs, quartered",
+   "100 ml olive oil; 80 ml lemon; 30 ml vinegar; 10 g sumac",
+   "Rinse and drain the beans and mix with diced tomato, thin onion and parsley. Dress at the buffet and lay the egg quarters on top.",
+   "https://www.youtube.com/results?search_query=piyaz+turkish+bean+salad+recipe"
+  ],
+  [
+   "W2 D6",
+   "Smashed Cucumber with Garlic & Sesame",
+   "2.5 kg cucumber, smashed, cut 3 cm, salted 15 minutes and drained; 40 g garlic; coriander; 30 g sesame",
+   "80 ml rice vinegar; 60 ml light soy; 30 ml sesame oil; chilli",
+   "Smash, cut, salt and drain the cucumber as listed. Mix with the crushed garlic. Dress and add the coriander and sesame at the buffet.",
+   "https://www.youtube.com/results?search_query=smashed+cucumber+salad+recipe"
+  ],
+  [
+   "W2 D7",
+   "Jarjeer: Rocket & Sumac Onion",
+   "900 g rocket; 400 g red onion, thin; 500 g tomato",
+   "100 ml lemon; 100 ml olive oil; 15 g sumac",
+   "Slice the onion thin and rub with the sumac. Cut the tomato into wedges. Toss with the rocket and dress at the buffet, never before.",
+   "https://www.youtube.com/results?search_query=jarjeer+rocket+salad+sumac+onion"
+  ],
+  [
+   "W3 D1",
+   "Cucumber & Edamame with Sesame",
+   "1.5 kg cucumber, thin; 900 g edamame; 200 g radish; spring onion",
+   "100 ml rice vinegar; 40 ml light soy; 20 g honey; 20 ml sesame oil",
+   "Slice the cucumber and radish thin. Blanch the edamame 2 minutes and chill. Mix with the spring onion. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=japanese+cucumber+edamame+salad"
+  ],
+  [
+   "W3 D2",
+   "Puy Lentil Salad",
+   "800 g dry Puy lentils, cooked; 300 g carrot, fine dice; 200 g shallot; 150 g parsley",
+   "100 ml olive oil; 50 ml red wine vinegar; 30 g Dijon mustard",
+   "Simmer the lentils 20 to 25 minutes until just tender, drain and cool. Fold in the carrot, shallot and parsley. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=french+lentil+salad+recipe"
+  ],
+  [
+   "W3 D3",
+   "Shirazi Salad",
+   "1.2 kg cucumber; 1.2 kg tomato; 300 g red onion, all 5 mm dice; 20 g dried mint",
+   "120 ml lime; 60 ml olive oil",
+   "Dice everything to 5 mm, deseeding the tomato. Mix with the dried mint. Add the lime, oil and salt at the buffet.",
+   "https://www.youtube.com/results?search_query=shirazi+salad+recipe"
+  ],
+  [
+   "W3 D4",
+   "Light Coleslaw",
+   "1.4 kg white cabbage; 400 g red cabbage; 500 g carrot; 100 g spring onion",
+   "400 g low-fat yogurt; 40 g Dijon; 40 ml cider vinegar; 15 g honey",
+   "Shred the cabbages finely, grate the carrot and mix with the spring onion. Whisk the yogurt dressing. Mix together at the buffet.",
+   "https://www.youtube.com/results?search_query=healthy+coleslaw+yogurt+dressing"
+  ],
+  [
+   "W3 D5",
+   "Glass Noodle & Vegetable Salad",
+   "400 g dry glass noodles; 500 g carrot; 500 g cucumber; 300 g red pepper; 150 g mint and coriander; 80 g peanuts, packed separately",
+   "100 ml lime; 60 ml fish sauce; 30 g palm sugar; chilli; garlic",
+   "Soak the noodles in hot water 5 minutes, rinse cold, drain and cut. Mix with the vegetables in thin strips and the herbs. Dress and add the peanuts at the buffet.",
+   "https://www.youtube.com/results?search_query=yum+woon+sen+glass+noodle+salad+recipe"
+  ],
+  [
+   "W3 D6",
+   "Light Potato, Pea & Carrot Salad",
+   "1.5 kg potato, 1.5 cm dice, boiled; 500 g carrot; 400 g peas; 6 boiled eggs",
+   "400 g skimmed yogurt; 30 g mustard; lemon",
+   "Boil the potato and carrot until just tender, blanch the peas and chill everything. Fold through the dressing at the buffet and top with quartered eggs.",
+   "https://www.youtube.com/results?search_query=ensalada+rusa+recipe"
+  ],
+  [
+   "W3 D7",
+   "Cabbage, Carrot & Lime with Coriander",
+   "1.5 kg cabbage, fine; 600 g carrot; 300 g cucumber; 100 g coriander; green chilli",
+   "120 ml lime; 60 ml olive oil; 5 g cumin",
+   "Shred the cabbage finely, grate the carrot and slice the cucumber and chilli thin. Mix with the coriander. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=cabbage+carrot+lime+coriander+salad"
+  ],
+  [
+   "W4 D1",
+   "Egyptian Aubergine Salad",
+   "2.5 kg aubergine slices, roasted; 300 g peppers, fine dice; 60 g garlic; 100 g parsley; chilli",
+   "100 ml vinegar; 60 ml lemon; 60 ml olive oil; 10 g cumin",
+   "Roast the aubergine slices at 220°C for 20 minutes and cool. Mix the peppers, garlic, parsley and chilli into the dressing and spoon it over at the buffet.",
+   "https://www.youtube.com/results?search_query=egyptian+aubergine+salad+recipe"
+  ],
+  [
+   "W4 D2",
+   "Bean Sprout & Carrot with Sesame",
+   "1.5 kg bean sprouts, blanched 1 minute; 600 g carrot; 400 g spinach, blanched; spring onion; sesame",
+   "50 ml light soy; 40 ml sesame oil; 20 g garlic",
+   "Blanch the sprouts and spinach as listed, chill in iced water and squeeze dry. Mix with carrot strips and spring onion. Dress and add the sesame at the buffet.",
+   "https://www.youtube.com/results?search_query=korean+bean+sprout+salad+kongnamul+muchim"
+  ],
+  [
+   "W4 D3",
+   "Black-Eyed Bean, Tomato & Coriander",
+   "1.6 kg cooked black-eyed beans; 500 g tomato; 250 g red onion; 150 g coriander and parsley",
+   "100 ml olive oil; 60 ml vinegar",
+   "Rinse and drain the beans and mix with diced tomato, fine-cut onion and the herbs. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=black+eyed+bean+salad+recipe"
+  ],
+  [
+   "W4 D4",
+   "Fennel, Orange & Olive",
+   "1.5 kg fennel, shaved; 800 g orange segments; 200 g black olives; 150 g rocket",
+   "100 ml olive oil; 60 ml orange juice; 30 ml lemon",
+   "Shave the fennel thin into lemon water and drain well. Segment the oranges. Mix with the olives and rocket and dress at the buffet.",
+   "https://www.youtube.com/results?search_query=sicilian+fennel+orange+salad+recipe"
+  ],
+  [
+   "W4 D5",
+   "Rocket & Date with Pomegranate",
+   "700 g rocket; 300 g dates, sliced; 300 g pomegranate seeds; 500 g cucumber; 100 g toasted almonds, packed separately",
+   "100 ml olive oil; 50 ml lemon; 30 ml pomegranate molasses",
+   "Slice the dates and cucumber and mix with the pomegranate and rocket. Dress and add the almonds at the buffet.",
+   "https://www.youtube.com/results?search_query=rocket+date+pomegranate+salad"
+  ],
+  [
+   "W4 D6",
+   "Tunisian Salad",
+   "900 g tomato; 800 g cucumber; 400 g green apple; 300 g green pepper; 200 g onion, all 5 mm dice; 20 g dried mint",
+   "100 ml olive oil; 80 ml lemon",
+   "Dice everything to 5 mm, cutting the apple last. Mix with the dried mint. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=tunisian+salad+slata+tounsia+recipe"
+  ],
+  [
+   "W4 D7",
+   "Cabbage & Mint Salad",
+   "2 kg white cabbage, fine; 300 g tomato; 60 g fresh mint; 20 g garlic",
+   "120 ml lemon; 100 ml olive oil",
+   "Shred the cabbage very fine, dice the tomato, chop the mint and crush the garlic. Mix together. Dress at the buffet.",
+   "https://www.youtube.com/results?search_query=lebanese+cabbage+mint+salad+malfouf"
+  ]
+ ],
+ "allerg": "Allergens to label: sesame (W1 D3, W2 D6, W3 D1, W4 D2), soy (W1 D3, W2 D6, W3 D1, W4 D2), gluten (W1 D1 pita, soy sauce), milk (W2 D2, W3 D4, W3 D6), egg (W2 D5, W3 D6), mustard (W1 D5, W3 D2, W3 D4, W3 D6), fish and peanuts (W3 D5), tree nuts (W4 D5).",
+ "fruit": [
+  [
+   "Whole apples",
+   "10",
+   "Washed, dried, no bruises"
+  ],
+  [
+   "Bananas",
+   "10",
+   "Just ripe, yellow with no green, whole"
+  ],
+  [
+   "Pears",
+   "10",
+   "Ripe, washed, whole"
+  ],
+  [
+   "Grapes",
+   "500 g",
+   "Washed, snipped into small bunches"
+  ],
+  [
+   "Diced pineapple",
+   "1 kg",
+   "Peeled, cored, 2.5 cm dice"
+  ],
+  [
+   "Kiwi",
+   "300 g",
+   "Peeled, 5 mm slices or quarters"
+  ],
+  [
+   "Oranges",
+   "10",
+   "Whole, or cut in 6 wedges on site"
+  ],
+  [
+   "Diced mango",
+   "500 g",
+   "Ripe, 2.5 cm dice"
+  ],
+  [
+   "Pomegranate seeds",
+   "100 g",
+   "Picked clean, no pith"
+  ],
+  [
+   "Strawberries",
+   "1 kg",
+   "Rinsed, hulled, halved if large"
+  ],
+  [
+   "Raspberries",
+   "1 kg",
+   "Unwashed until packing, single layer"
+  ],
+  [
+   "Blackberries",
+   "500 g",
+   "Rinsed just before packing"
+  ],
+  [
+   "Blueberries",
+   "500 g",
+   "Rinsed, dried"
+  ],
+  [
+   "Diced watermelon",
+   "1 kg",
+   "Rind off, 3 cm dice, drained"
+  ],
+  [
+   "Diced melon",
+   "1 kg",
+   "Rind and seeds off, 3 cm dice"
+  ],
+  [
+   "Sliced lemons",
+   "200 g",
+   "3 mm slices, pips out"
+  ],
+  [
+   "Sliced limes",
+   "200 g",
+   "3 mm slices"
+  ]
+ ],
+ "fnote": "On Carb Load days double the bananas, mango and pineapple. On Recovery days double the berries and pomegranate."
+}
