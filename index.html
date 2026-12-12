@@ -337,6 +337,8 @@ const route = () => {
     res.innerHTML = hits.length ? `<div class="list">${hits.map((h) => `<a class="row" href="#${h[2]}"><div><b>${esc(h[0])}</b><span>${esc(h[1])}</span></div><span class="go">&#8250;</span></a>`).join('')}</div>` : '<p class="hint">No dishes found.</p>';
   };
 };
+{ try { const q = new URLSearchParams(location.search).get('p'); if (q && /^[a-z0-9-]+$/.test(q)) { history.replaceState(null, '', location.pathname + '#p-' + q); } } catch (err) {} }
+if ('launchQueue' in window) { window.launchQueue.setConsumer((lp) => { try { const u = new URL(lp.targetURL); const q = u.searchParams.get('p'); const h = q ? 'p-' + q : u.hash.slice(1); if (h && location.hash.slice(1) !== h) { location.hash = h; } } catch (err) {} }); }
 window.addEventListener('hashchange', route);
 document.addEventListener('click', (e) => {
   const b = e.target.closest && e.target.closest('[data-copy]'); if (!b) return;

@@ -28,5 +28,11 @@
  ],
  "id": "./",
  "description": "Menus, recipes, videos and set-ups for the NEOM SC catering team.",
- "orientation": "portrait"
+ "orientation": "portrait",
+ "launch_handler": {
+  "client_mode": [
+   "navigate-existing",
+   "auto"
+  ]
+ }
 }
