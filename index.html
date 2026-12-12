@@ -60,6 +60,7 @@ main{max-width:860px;margin:0 auto;padding:16px 16px 60px}
 .row .go{flex:none;width:32px;height:32px;border-radius:50%;background:var(--tint);color:var(--blue);display:grid;place-items:center;font-size:22px;font-weight:900}
 .chip{position:relative;padding-right:30px}.chip::after{content:"\203A";position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--blue);font-size:22px;font-weight:900}
 details.rec summary::after{width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff!important;display:grid;place-items:center;font-size:22px;flex:none}
+.vnote{background:var(--tint);border-left:4px solid var(--blue);border-radius:8px;padding:9px 12px;margin:0 0 10px;font-size:14.5px;color:var(--ink)}.vnote b{color:var(--blue)}
 .taphint{font-size:14px;color:var(--soft);margin:0 0 10px;font-weight:700}
 details.rec{border:1.5px solid #c9d6f0;box-shadow:0 1px 4px rgba(11,58,168,.08)}details.rec summary:hover{background:var(--tint);border-radius:12px}
 
@@ -153,6 +154,7 @@ const rules = (a, cls = '') => `<ol class="rules ${cls}">${a.map((r) => `<li>${e
 const row = (href, n, t, s) => `<a class="row" href="#${href}"><span class="n">${esc(n)}</span><div><b>${esc(t)}</b>${s ? `<span>${esc(s)}</span>` : ''}</div><span class="go">&#8250;</span></a>`;
 const allerg = (s) => note('Allergens to label:', s.replace('Allergens to label: ', ''));
 const em = (a) => `<span class="em">${a}<span class="eb"><button type="button" data-copy="${a}">Copy</button><a href="https://mail.google.com/mail/?view=cm&amp;to=${a}" target="_blank" rel="noopener">Gmail</a><a href="https://outlook.office.com/mail/deeplink/compose?to=${a}" target="_blank" rel="noopener">Outlook</a></span></span>`;
+const VNOTE = `<div class="vnote">&#9654; <b>Watch video</b> links are for visual reference only. Always follow the recipes provided where possible.</div>`;
 const CONTACTS = `<h2 class="sec">Contacts</h2><div class="contact"><div><span class="l">Catering</span><h3>David Buskie</h3><p>Catering team chef</p><a class="wa" href="https://wa.me/447961139399" data-wa="447961139399"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg><span>WhatsApp<small>+44 7961 139399</small></span><b>Tap to chat</b></a><span class="em">Saudi +966 54 448 9316<span class="eb"><button type="button" data-copy="+966544489316">Copy</button><a class="wa2" href="https://wa.me/966544489316" data-wa="966544489316">WhatsApp</a><a href="tel:+966544489316" target="_blank" rel="noopener">Call</a></span></span>${em('David.buskie@neomsc.sa')}${em('dbuskie@gmail.com')}</div><div><span class="l">Nutrition</span><h3>Ricardo Cotovio</h3><p>Nutritionist</p><a class="wa" href="https://wa.me/351912046867" data-wa="351912046867"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg><span>WhatsApp<small>+351 912 046 867</small></span><b>Tap to chat</b></a>${em('Ricardo.cotovio@neom.sa')}${em('nt.ricardocotovio@gmail.com')}</div></div>`;
 
 /* ---------- views ---------- */
@@ -220,21 +222,21 @@ ${note('Halal throughout:', 'no alcohol, and soy sauce, miso, gochujang, Worcest
 const BKR = () => D.breakfast.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, D.macros.other[r.mkey || r.name], 'b' + i)).join('');
 V['g-breakfast'] = () => { const b = D.breakfast; return { t: 'Breakfast', s: 'Every day · The Complete Guide', p: 'guide', h: `
 <h2 class="sec">Standard breakfast</h2><p class="lead">One standard breakfast, the same every day.</p>${cards(b.menu)}${allerg(b.allerg)}
-<h2 class="sec">Recipes</h2>${BKR()}
+<h2 class="sec">Recipes</h2>${VNOTE}${BKR()}
 <h2 class="sec">What the team needs at Al Watani</h2>${items('', b.live, 'var(--red)')}<p class="hint">Omelette fillings are cooked and cooled at the kitchen, reheated once to 75°C.</p>
 <h2 class="sec">Bread, cereals and dairy</h2>${note('Bread must be fresh daily.', 'Bought or baked that morning, never yesterday\'s.')}${items('Bread', b.bread, '#D98E04')}${items('Cereal (glass jars, lids on)', b.cereal, '#D98E04')}${items('Dairy (fridge, 5°C or below)', b.dairy, 'var(--green)')}
 <h2 class="sec">Condiments, drinks and extras</h2>${items('Condiments (original packaging)', b.condiments, 'var(--red)')}${items('Drinks and extras', b.other, 'var(--sky)')}${items('Nuts, seeds and dried fruit', b.nuts, '#8A5A2B')}<p class="hint">Small bowls or lidded jars, each one labelled. Keep nuts apart and mark them as an allergen.</p>
 <h2 class="sec">Set-ups</h2>${pic('breakfast_station_fit', 'Breakfast station set-up')}${pic('room_breakfast', 'Dining room set-up for breakfast')}` }; };
 V['g-live'] = () => { const l = D.lunchlive; return { t: 'Lunch live station', s: 'Every day · The Complete Guide', p: 'guide', h: `
 <h2 class="sec">Live pasta station</h2><p class="lead">Chicken, salmon and vegetables are cooked and cooled at the kitchen, then reheated once on site to 75°C. Sauces are served cold on ice.</p>${cards(l.menu)}${allerg(l.allerg)}
-<h2 class="sec">Recipes</h2>${l.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, D.macros.other[r.mkey || r.name], 'l' + i)).join('')}
+<h2 class="sec">Recipes</h2>${VNOTE}${l.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, D.macros.other[r.mkey || r.name], 'l' + i)).join('')}
 <h2 class="sec">What the station needs</h2>${items('', l.items, 'var(--sky)')}<p class="hint">Breads, cereals, dairy and drinks match breakfast.</p>
 ${pic('live_station_fit', 'Live pasta station set-up')}` }; };
 V['g-cold'] = () => { const c = D.cold; return { t: 'Cold bar and fruit bar', s: 'Every day · The Complete Guide', p: 'guide', h: `
 <h2 class="sec">Cold chain rules</h2>${rules(c.rules, 'b')}
 <h2 class="sec">Salad bar standing items</h2>${items('', c.items)}${pic('salad_bar_fit', 'Salad bar layout')}
-<h2 class="sec">House recipes</h2>${c.house.map((h, i) => rec('Recipe', h.name, [['Makes', h.yield], ...h.parts], h.url, D.macros.other[h.name], 'h' + i)).join('')}
-<h2 class="sec">Salads of the day</h2><p class="lead">2 large bowls, about 3 kg, matched to each day's theme.</p>${c.salads.map((r, i) => { const m = r[0].match(/W(\d) D(\d)/); return rec(`Week ${m[1]} · Day ${m[2]}`, r[1], [['Ingredients', r[2]], ['Dressing', r[3]], ['Method', r[4]]], r[5], D.macros.other['SALAD ' + r[0]], 's' + i); }).join('')}${allerg(c.allerg)}
+<h2 class="sec">House recipes</h2>${VNOTE}${c.house.map((h, i) => rec('Recipe', h.name, [['Makes', h.yield], ...h.parts], h.url, D.macros.other[h.name], 'h' + i)).join('')}
+<h2 class="sec">Salads of the day</h2><p class="lead">2 large bowls, about 3 kg, matched to each day's theme.</p>${VNOTE}${c.salads.map((r, i) => { const m = r[0].match(/W(\d) D(\d)/); return rec(`Week ${m[1]} · Day ${m[2]}`, r[1], [['Ingredients', r[2]], ['Dressing', r[3]], ['Method', r[4]]], r[5], D.macros.other['SALAD ' + r[0]], 's' + i); }).join('')}${allerg(c.allerg)}
 <h2 class="sec">Fruit bar</h2>${items('', c.fruit)}${note('Match days:', 'When a match is the next day, double the bananas, mango and pineapple. After a match or heavy session, double the berries and pomegranate.')}${pic('fruit_bar_fit', 'Fruit bar layout')}` }; };
 V['g-setups'] = () => ({ t: 'Lunch set-ups', s: 'The Complete Guide', p: 'guide', h: `${pic('hot_buffet_fit', 'Hot lunch buffet layout')}${pic('room_lunch', 'Dining room set-up for lunch')}` });
 const dayView = (w, d) => () => {
@@ -246,7 +248,7 @@ const dayView = (w, d) => () => {
 <p class="kick">Week ${w} · Day ${d} · Lunch</p><h2 class="sec" style="margin-top:0">${esc(x.theme)}</h2>
 <div class="menu">${menu}<div><span class="c" style="color:var(--green)">Salad of the day</span><span><b>${esc(salad[1])}</b></span></div></div>
 <p class="hint">P protein · C carbs · F fat, grams per portion.</p>${allerg(x.allerg)}
-<h2 class="sec">Recipes</h2>${x.rec.map((r, i) => rec(r.course, r.name, r.parts, r.url, D.macros.lunch[`${w}-${d}-${r.course}`], 'r' + i)).join('')}
+<h2 class="sec">Recipes</h2>${VNOTE}${x.rec.map((r, i) => rec(r.course, r.name, r.parts, r.url, D.macros.lunch[`${w}-${d}-${r.course}`], 'r' + i)).join('')}
 <div class="chips">${nav}</div>` };
 };
 
@@ -272,7 +274,7 @@ ${cards([['Key rule', m.rule || KEYRULE[m.key] || '', 'var(--red)'], ['Serves', 
 ${m.note ? note('Note:', m.note) : ''}
 <h2 class="sec">Menu</h2>${cards(m.menu)}${allerg(m.allerg)}
 <h2 class="sec">${m.setoutTitle || (m.key === 'home' ? 'What to prepare' : 'What the hotel sets out')}</h2>${items('', m.setout, 'var(--blue)')}
-<h2 class="sec">Recipes</h2>${m.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, (m.macros || D.macros.other)[r.mkey || r.name], 'r' + i)).join('')}
+<h2 class="sec">Recipes</h2>${VNOTE}${m.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, (m.macros || D.macros.other)[r.mkey || r.name], 'r' + i)).join('')}
 ${m.key === 'home' ? '' : `<h2 class="sec">Set-up</h2>${pic('hb_' + m.key, m.title + ' set-up')}`}` });
 /* search */
 let IDX = [];
