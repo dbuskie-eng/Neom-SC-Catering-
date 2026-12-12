@@ -62,6 +62,7 @@ main{max-width:860px;margin:0 auto;padding:16px 16px 60px}
 details.rec summary::after{width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff!important;display:grid;place-items:center;font-size:22px;flex:none}
 .vnote{background:var(--tint);border-left:4px solid var(--blue);border-radius:8px;padding:9px 12px;margin:0 0 10px;font-size:14.5px;color:var(--ink)}.vnote b{color:var(--blue)}
 .install{display:flex;align-items:center;gap:12px;background:var(--card);border:1.5px solid var(--blue);border-radius:14px;padding:12px;margin-top:18px}.install img{width:48px;height:48px;border-radius:12px;border:1px solid var(--line)}.install div{flex:1}.install b{display:block}.install span{font-size:14px;color:var(--soft)}.install button{flex:none;background:var(--blue);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:900;min-height:44px}
+.pd{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}.pc{font-size:12.5px;font-weight:900;color:var(--red);text-transform:uppercase;letter-spacing:.04em}.pd h3{margin:2px 0 8px;font-size:18px;color:var(--blue)}.pm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pm div{background:var(--tint);border-radius:8px;text-align:center;padding:6px 2px;font-size:13px;color:var(--soft)}.pm b{display:block;font-size:18px;color:var(--green)}.pp{font-size:13px;color:var(--soft);margin:5px 0 6px}.pa{display:flex;flex-wrap:wrap;gap:6px}.al{background:#FDE7E3;color:#A32712;border:1px solid #F3B7AC;font-weight:900;font-size:14px;border-radius:20px;padding:3px 10px}.ok{background:#E5F3EA;color:var(--green);font-weight:700;font-size:14px;border-radius:20px;padding:3px 10px}
 .taphint{font-size:14px;color:var(--soft);margin:0 0 10px;font-weight:700}
 details.rec{border:1.5px solid #c9d6f0;box-shadow:0 1px 4px rgba(11,58,168,.08)}details.rec summary:hover{background:var(--tint);border-radius:12px}
 
@@ -277,6 +278,22 @@ ${m.note ? note('Note:', m.note) : ''}
 <h2 class="sec">${m.setoutTitle || (m.key === 'home' ? 'What to prepare' : 'What the hotel sets out')}</h2>${items('', m.setout, 'var(--blue)')}
 <h2 class="sec">Recipes</h2>${VNOTE}${m.recipes.map((r, i) => rec(r.label, r.name, r.parts, r.url, (m.macros || D.macros.other)[r.mkey || r.name], 'r' + i)).join('')}
 ${m.key === 'home' ? '' : `<h2 class="sec">Set-up</h2>${pic('hb_' + m.key, m.title + ' set-up')}`}` });
+
+/* player pages (QR) */
+const ALR = [['Gluten', /\b(wheat|flour|freekeh|bulgur|burghul|couscous|pasta|spaghetti|penne|noodle|bread|pitta|pita|tortilla|wraps?|breadcrumbs?|panko|semolina|barley|rye|oats?|orzo|vermicelli|soy sauce|teriyaki|granola|cereals?|bagels?|croissants?|pancakes?)\b/],
+ ['Milk', /\b(milk|yogh?urts?|labneh|cheese|feta|halloumi|mozzarella|parmesan|butter|cream|ghee|cheddar|ricotta|whey)\b/], ['Egg', /\beggs?\b|mayonnaise/],
+ ['Fish', /\b(fish|hammour|hamour|salmon|tuna|cod|sea ?bass|sardines?|anchov\w*|mackerel|tilapia|snapper)\b/], ['Shellfish', /\b(prawns?|shrimps?|crab|lobster|mussels?|squid|calamari|clams?|scallops?)\b/],
+ ['Sesame', /\b(sesame|tahini|hummus|za.?atar)\b/], ['Tree nuts', /\b(almonds?|walnuts?|cashews?|pistachios?|pine nuts?|hazelnuts?|pecans?)\b/], ['Peanuts', /\bpeanuts?\b/],
+ ['Soya', /\b(soy|soya|tofu|edamame|miso)\b/], ['Celery', /\bceler(y|iac)\b/], ['Mustard', /\bmustard\b/]];
+const algs = (t) => { t = String(t || '').toLowerCase(); const nd = t.replace(/\b(oat|almond|soya?|coconut|rice|plant)[ -]milks?\b/g, '$1 drink'); return ALR.filter((r) => r[1].test(r[0] === 'Milk' ? nd : t)).map((r) => r[0]); };
+const pdish = (course, name, txt, m) => `<div class="pd"><div class="pc">${esc(course)}</div><h3>${esc(name)}</h3>${m ? `<div class="pm"><div><b>${m[1]}g</b>protein</div><div><b>${m[2]}g</b>carbs</div><div><b>${m[3]}g</b>fat</div><div><b>${m[4]}g</b>fibre</div></div><div class="pp">${esc(m[0])}</div>` : ''}<div class="pa">${(() => { const a = algs(name + ' ' + txt); return a.length ? a.map((x) => `<span class="al">${esc(x)}</span>`).join('') : '<span class="ok">No major allergens</span>'; })()}</div></div>`;
+const PNOTE = '<div class="note"><b>Allergens:</b> every dish is also labelled on the buffet. If you have an allergy and are unsure, ask the chef before you eat.</div>';
+const playerDay = (w, d) => () => { const x = D.days[(w - 1) * 7 + (d - 1)], sal = D.cold.salads[(w - 1) * 7 + (d - 1)];
+  return { t: x.theme, s: `Lunch · Week ${w} · Day ${d}`, p: 'home', h: `<p class="kick">Lunch · Week ${w} · Day ${d}</p><h2 class="sec" style="margin-top:0">${esc(x.theme)}</h2><p class="lead">Nutrition per portion and allergens for every dish.</p>${PNOTE}` +
+    x.rec.map((r) => pdish(r.course, r.name, r.parts[0] ? r.parts[0][1] : '', D.macros.lunch[`${w}-${d}-${r.course}`])).join('') +
+    pdish('Salad of the day', sal[1], sal[2] + ' ' + sal[3], D.macros.other['SALAD ' + sal[0]]) }; };
+const playerFixed = (title, kick, recs) => () => ({ t: title, s: kick, p: 'home', h: `<p class="kick">${esc(kick)}</p><h2 class="sec" style="margin-top:0">${esc(title)}</h2><p class="lead">Nutrition per portion and allergens for every dish.</p>${PNOTE}` +
+  recs.map((r) => pdish(r.label, r.name, r.parts.map((p) => p[1]).join(' '), D.macros.other[r.mkey || r.name])).join('') });
 /* search */
 let IDX = [];
 const buildIdx = () => {
@@ -302,6 +319,9 @@ const route = () => {
   if (k === 'pm-dressing') v = mealView(Object.assign({}, D.hotel.find((x) => x.key === 'dressing'), { kicker: 'MATCH DAY  ·  BEFORE KICK-OFF', title: 'Home Game Dressing Room', sub: 'Made by Eventti for home games: the same menu as the away dressing room', setoutTitle: 'What Eventti sets out' }), 'guide', 'Eventti');
   if (k === 'pm-home') v = mealView(Object.assign({ rule: 'Reduce the addition of fat in all options' }, D.postmatch_home), 'guide', 'Eventti');
   if (k === 'pm-away') { location.replace('#a-postmeal'); return; }
+  const pq = k.match(/^p-w([1-4])d([1-7])$/); if (pq) v = playerDay(+pq[1], +pq[2]);
+  if (k === 'p-breakfast') v = playerFixed('Breakfast', 'Every day · Breakfast', D.breakfast.recipes);
+  if (k === 'p-live') v = playerFixed('Live pasta station', 'Every day · Lunch', D.lunchlive.recipes);
   if (!v) { k = 'home'; v = V.home; }
   const r = v();
   $('#bt').innerHTML = `${esc(r.t)}<small>${esc(r.s)}</small>`;
