@@ -365,7 +365,7 @@ ${note('Times will change.', 'Training moves during Ramadan, so service times mo
 ${row('rm-overview', '1', 'Ramadan at a glance', 'Dates, a day in Ramadan, what changed, notes for Eventti')}
 ${row('rm-iftar', '2', 'Iftar and pre-training snacks', '6:30 to 9:00 pm: menu, set-out for 60, traditional and healthier recipes')}
 ${row('rm-dinner', '3', 'Post-training dinner', 'From 11:00 pm: the day\'s menu, live pasta station, takeaway for suhoor')}
-${row('rm-extra', '4', 'Hydration and matchdays', 'Between iftar and suhoor, and late kick-offs')}
+${row('rm-extra', '4', 'Matchdays and away games', 'Late kick-offs and the dressing room after away games')}
 ${row('rm-cal', '5', 'The 29 days', 'Date, suhoor and iftar times, and each day\'s full menu and recipes')}
 </div>` }; };
 V['rm-overview'] = () => { const R = D.ramadan; return { t: 'Ramadan at a glance', s: 'Ramadan', p: 'ramadan', h: `
@@ -389,13 +389,13 @@ ${note('Optional:', 'one BBQ night a week outside, with the proteins and vegetab
 <h2 class="sec">Takeaway for suhoor</h2><p class="lead">There is no separate suhoor meal. Players who want food for suhoor can take it from the dinner buffet.</p>${items('Put out at dinner', R.tk, '#1D2440')}
 ${note('For players:', 'fill straight from the buffet, close the lid and label it with the time. Hot food in the fridge at home within 2 hours, reheat until piping hot, eat it the same night.')}
 ${note('For staff:', 'only food still on the buffet at the right temperature. Nothing that has already been on a plate.')}` }; };
-V['rm-extra'] = () => ({ t: 'Hydration and matchdays', s: 'Ramadan', p: 'ramadan', h: `
-<h2 class="sec">Hydration</h2><p class="lead">Players can only drink between sunset and dawn, and they train in that window. Spread fluid across the evening.</p>
-${rules(['At iftar: dates and a glass of water first, then soup.', 'Before training: sip steadily, not all at once.', 'During training: water and electrolyte drinks as the medical team advise.', 'After training: drink with dinner and take a bottle of water home.', 'At suhoor: water, laban and fruit. Go easy on salty food.', 'Tea and coffee earlier in the evening, not late at night.'])}
-${note('Nutritionist to confirm:', 'fluid targets, electrolytes and weigh-ins are set by Ricardo and the medical team.')}
+V['rm-extra'] = () => ({ t: 'Matchdays and away games', s: 'Ramadan', p: 'ramadan', h: `
 <h2 class="sec">Matchdays in Ramadan</h2><p class="lead">Kick-offs are usually after iftar. For Ricardo to confirm.</p>
 ${items('', [['Sunset', 'Iftar: dates, water, soup', 'Small and easy to digest'], ['Pre-match meal', 'Light, familiar carbohydrate', 'About 3 hours before kick-off. The away pre-match snack menu works well'], ['Dressing room', 'As every match', 'Bananas, dates and drinks as the medical team advise'], ['Post-match', 'Recovery meal', 'The usual post-match boxes. Players can take extra home for suhoor']], 'var(--red)')}
-${note('Matchday rules:', 'no shellfish, nothing spicy, nothing fried, the same as every matchday.')}` });
+${note('Matchday rules:', 'no shellfish, nothing spicy, nothing fried, the same as every matchday.')}
+<h2 class="sec">Away games in Ramadan</h2><p class="lead">After away games, the club usually asks for a full Ramadan buffet in the dressing room.</p>
+${items('', [['Option 1', 'Full Ramadan buffet', 'In the dressing room after the game, the same as at Al Watani: traditional dishes with healthier options alongside'], ['Option 2', 'Takeaway boxes', 'Labelled with allergens, to eat there, on the bus or take home for suhoor'], ['Club to confirm', 'Before every away trip', 'Which option, numbers and timings. The catering team chef agrees it with the hotel or caterer']], '#D98E04')}
+${note('Menus to follow:', 'Ramadan away menus will be added by the catering team chef.')}` });
 V['rm-cal'] = () => { const R = D.ramadan; return { t: 'The 29 days', s: 'Ramadan 1448 · 2027', p: 'ramadan', h: `
 <p class="lead">Tap a day for its full dinner menu, recipes and videos.</p>
 <div class="list">${R.cal.map((c) => row('rm-d' + c[0], String(c[0]), `${c[1]} · ${c[6]}`, `Suhoor ends ${c[2]} · Iftar ${c[3]} · Week ${c[4]} Day ${c[5]}`)).join('')}</div>
