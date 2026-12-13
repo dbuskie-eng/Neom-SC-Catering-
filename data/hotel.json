@@ -1884,5 +1884,767 @@
     "mtext": "2500 g melon; 2000 g pineapple; 1250 g grapes; 1250 g strawberries; 750 g mango; 500 g kiwi; 250 ml orange juice"
    }
   ]
+ },
+ {
+  "key": "postbuffet",
+  "kicker": "FULL TIME  ·  DRESSING ROOM BUFFET",
+  "title": "Post-Match Dressing Room Buffet",
+  "sub": "A hot and cold buffet set out in the away dressing room at full time, with take-away boxes so players can take food with them. Example: Al Nassr away, Riyadh, Saturday 7 March.",
+  "rule": "Reduce the addition of fat in all options",
+  "note": "Follow this menu unless the travelling nutritionist says otherwise. The hotel or venue sets the buffet up during the second half so it is ready at the final whistle.",
+  "allerg": "gluten (sambosa pastry, Arabic bread, fattoush, tabbouleh bulgur, burger buns, penne, Om Ali pastry, soy sauce), milk (cheese, labneh, yoghurts, yoghurt sauces, cheddar, mozzarella, low-fat cream, Om Ali), sesame (hummus tahini), mustard (honey mustard sauce), tree nuts (pistachios in Om Ali), soya (sweet and sour sauce), egg (sambosa egg wash, if used), celery (soup stock, if used)",
+  "menu": [
+   [
+    "SOUP",
+    "Lentil soup"
+   ],
+   [
+    "STARTERS",
+    "Baked sambosas: low-fat cheese, beef and vegetable. Hummus and beetroot hummus with Arabic bread. Fattoush, and cucumber and watermelon salad. Low-fat labneh and yoghurts (Almarai)"
+   ],
+   [
+    "SALADS",
+    "Beetroot salad, Arab salad, tabbouleh"
+   ],
+   [
+    "MAINS · 60 EACH",
+    "Grilled lamb awsal. Mini beef burgers with low-fat cheddar and caramelised onions. Chicken biryani"
+   ],
+   [
+    "GARNISH",
+    "White rice. Penne pasta, tomato sauce on the side"
+   ],
+   [
+    "SAUCES AND SIDES",
+    "White yoghurt sauce with herbs, honey mustard, olive oil, sweet and sour sauce, light mozzarella"
+   ],
+   [
+    "DESSERT",
+    "Whole fruit, sliced fresh fruit, berries, Sukkari and Tammar dates with low-fat cream (Almarai Lite), Om Ali"
+   ],
+   [
+    "DRINKS",
+    "100% pomegranate juice and 100% orange juice"
+   ],
+   [
+    "TAKE-AWAY",
+    "60 large take-away boxes"
+   ],
+   [
+    "FAT",
+    "Reduce the addition of fat in all options. Sambosas baked, never fried"
+   ]
+  ],
+  "setout": [
+   [
+    "Lentil soup",
+    "35 bowls",
+    "Hot, 63°C or above"
+   ],
+   [
+    "Baked sambosas: cheese, beef, vegetable",
+    "35 of each",
+    "Hot, labelled by type"
+   ],
+   [
+    "Hummus and beetroot hummus, Arabic bread",
+    "2 bowls, 18 breads",
+    "Chilled, bread fresh"
+   ],
+   [
+    "Fattoush, cucumber and watermelon salad",
+    "35 portions each",
+    "Chilled"
+   ],
+   [
+    "Low-fat labneh and yoghurts",
+    "About 35 pots",
+    "On ice"
+   ],
+   [
+    "Beetroot salad, Arab salad, tabbouleh",
+    "35 portions each",
+    "Chilled"
+   ],
+   [
+    "Grilled lamb awsal",
+    "60 portions",
+    "Hot"
+   ],
+   [
+    "Mini beef burgers",
+    "120 (2 per portion)",
+    "Hot"
+   ],
+   [
+    "Chicken biryani",
+    "60 portions",
+    "Hot"
+   ],
+   [
+    "White rice and penne, tomato sauce on the side",
+    "35 portions each",
+    "Hot"
+   ],
+   [
+    "Sauces: yoghurt herb, honey mustard, sweet and sour, olive oil, light mozzarella",
+    "1 bowl each",
+    "Sauces chilled"
+   ],
+   [
+    "Whole fruit",
+    "10 apples, 30 bananas, 2 kg grapes, 10 oranges",
+    "Washed"
+   ],
+   [
+    "Sliced fruit and berries",
+    "About 8 kg",
+    "Chilled"
+   ],
+   [
+    "Dates with low-fat cream, Om Ali",
+    "2 kg dates, 35 Om Ali",
+    "Om Ali hot"
+   ],
+   [
+    "100% pomegranate and 100% orange juice",
+    "30 bottles each",
+    "Chilled"
+   ],
+   [
+    "Large take-away boxes",
+    "60",
+    "At the end of the buffet"
+   ],
+   [
+    "Plates, cutlery, napkins, bins",
+    "For 60",
+    "Clear away before the team leaves"
+   ]
+  ],
+  "recipes": [
+   {
+    "label": "SOUP",
+    "name": "Lentil Soup",
+    "url": "https://www.youtube.com/results?search_query=arabic+lentil+soup+shorbat+adas",
+    "basis": "Per 250 ml bowl",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "1.5 kg red lentils; 600 g onion; 400 g carrot; 300 g potato; 30 g garlic; 15 g cumin; 5 g turmeric; 30 ml olive oil; 9 L light chicken or vegetable stock; 4 lemons; salt."
+     ],
+     [
+      "Method",
+      "Soften the onion, carrot and garlic in the oil, add the spices, lentils, potato and stock. Simmer 30 minutes until soft, blend smooth and season. No cream or butter."
+     ],
+     [
+      "Service",
+      "Hot at 63°C or above, lemon wedges on the side."
+     ]
+    ]
+   },
+   {
+    "label": "STARTER",
+    "name": "Baked Sambosas: Low-Fat Cheese, Beef and Vegetable",
+    "url": "https://www.youtube.com/results?search_query=baked+sambosa+oven",
+    "basis": "Per 3 sambosas (one of each)",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions: 35 of each, 105 sambosas)",
+      "105 sambosa sheets; cheese: 600 g low-fat white cheese, 200 g low-fat mozzarella, parsley; beef: 1 kg lean beef mince, 300 g onion, 5 g mild baharat; vegetable: 400 g potato, 300 g peas, 300 g carrot, 200 g onion; 50 ml olive oil for brushing; 1 egg wash optional."
+     ],
+     [
+      "Method",
+      "Cook the beef and vegetable fillings and cool. Fill and fold the sheets, brush lightly with olive oil and bake at 200°C for 15 to 18 minutes until golden. Never deep-fry."
+     ],
+     [
+      "Service",
+      "Hot at 63°C or above. Label each type: cheese, beef, vegetable."
+     ]
+    ]
+   },
+   {
+    "label": "STARTER",
+    "name": "Hummus and Beetroot Hummus with Arabic Bread",
+    "url": "https://www.youtube.com/results?search_query=beetroot+hummus",
+    "basis": "Per 60 g hummus and half a bread",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "2 kg cooked chickpeas; 300 g tahini; 6 lemons; 30 g garlic; 60 ml olive oil; ice water; 500 g cooked beetroot (for half the batch); salt; 18 Arabic breads, fresh."
+     ],
+     [
+      "Method",
+      "Blend the chickpeas, tahini, lemon, garlic and ice water until smooth. Split in two and blend the beetroot into one half. Finish each with a thin line of olive oil."
+     ],
+     [
+      "Service",
+      "Chilled at 5°C or below. Bread fresh on the day, cut into quarters."
+     ]
+    ]
+   },
+   {
+    "label": "STARTER",
+    "name": "Fattoush Salad",
+    "url": "https://www.youtube.com/results?search_query=fattoush+salad+baked+bread",
+    "basis": "Per 120 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "1.5 kg cos lettuce; 1 kg tomato; 1 kg cucumber; 400 g radish; 300 g spring onion; 200 g parsley; 100 g mint; 6 Arabic breads baked crisp; dressing of 8 lemons, 40 g sumac, 30 g pomegranate molasses, 60 ml olive oil, salt."
+     ],
+     [
+      "Method",
+      "Bake the bread pieces crisp in the oven, no frying. Chop the vegetables, dress just before service and add the bread last so it stays crisp."
+     ],
+     [
+      "Service",
+      "Chilled. Dressing light, olive oil only."
+     ]
+    ]
+   },
+   {
+    "label": "STARTER",
+    "name": "Cucumber and Watermelon Salad",
+    "url": "https://www.youtube.com/results?search_query=cucumber+watermelon+mint+salad",
+    "basis": "Per 120 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "2.5 kg watermelon; 1.5 kg cucumber; 100 g mint; 4 limes; pinch of salt."
+     ],
+     [
+      "Method",
+      "Cut the watermelon and cucumber into even cubes, toss with torn mint and lime juice just before service."
+     ],
+     [
+      "Service",
+      "Chilled at 5°C or below."
+     ]
+    ]
+   },
+   {
+    "label": "STARTER",
+    "name": "Selection of Labneh and Low-Fat Yoghurts",
+    "url": "https://www.youtube.com/results?search_query=labneh+plate",
+    "basis": "Per pot",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "Almarai low-fat labneh and low-fat yoghurts, about 35 pots in total; za’atar and mint on the side."
+     ],
+     [
+      "Method",
+      "Set out sealed pots on ice."
+     ],
+     [
+      "Service",
+      "Chilled at 5°C or below."
+     ]
+    ]
+   },
+   {
+    "label": "SALAD",
+    "name": "Beetroot Salad",
+    "url": "https://www.youtube.com/results?search_query=beetroot+salad+arabic",
+    "basis": "Per 100 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "3 kg cooked beetroot; 200 g red onion; 100 g parsley; 4 lemons; 30 ml olive oil; salt."
+     ],
+     [
+      "Method",
+      "Dice the beetroot, toss with the onion, parsley, lemon and oil."
+     ],
+     [
+      "Service",
+      "Chilled."
+     ]
+    ]
+   },
+   {
+    "label": "SALAD",
+    "name": "Arab Salad",
+    "url": "https://www.youtube.com/results?search_query=arabic+salad+tomato+cucumber",
+    "basis": "Per 100 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "1.5 kg tomato; 1.5 kg cucumber; 300 g red onion; 300 g pepper; 100 g parsley; 50 g mint; 6 lemons; 40 ml olive oil; salt."
+     ],
+     [
+      "Method",
+      "Dice everything small and even, dress with lemon and oil just before service."
+     ],
+     [
+      "Service",
+      "Chilled."
+     ]
+    ]
+   },
+   {
+    "label": "SALAD",
+    "name": "Tabbouleh",
+    "url": "https://www.youtube.com/results?search_query=tabbouleh",
+    "basis": "Per 100 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "600 g parsley; 100 g mint; 250 g fine bulgur; 1.2 kg tomato; 200 g spring onion; 8 lemons; 50 ml olive oil; salt."
+     ],
+     [
+      "Method",
+      "Soak the bulgur in the lemon juice. Chop the herbs finely, mix with the tomato, onion and bulgur, and dress with the oil."
+     ],
+     [
+      "Service",
+      "Chilled."
+     ]
+    ]
+   },
+   {
+    "label": "MAIN",
+    "name": "Grilled Lamb Awsal",
+    "url": "https://www.youtube.com/results?search_query=lamb+awsal+skewers+grilled",
+    "basis": "Per 150 g cooked",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 portions)",
+      "11 kg lean lamb leg, trimmed and cubed (about 9 kg cooked); marinade of 1 kg low-fat yoghurt, 8 lemons, 40 g garlic, 20 g mild baharat, 10 g cumin, 60 ml olive oil, salt; onion and pepper for the skewers."
+     ],
+     [
+      "Method",
+      "Trim all visible fat. Marinate overnight in a covered container in the fridge. Thread on skewers with onion and pepper and grill to a 75°C core."
+     ],
+     [
+      "Service",
+      "Hot at 63°C or above. Mild, nothing spicy. White yoghurt sauce on the side."
+     ]
+    ]
+   },
+   {
+    "label": "MAIN",
+    "name": "Mini Beef Burgers with Low-Fat Cheddar and Caramelised Onions",
+    "url": "https://www.youtube.com/results?search_query=mini+beef+sliders+caramelised+onions",
+    "basis": "Per 2 mini burgers",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 portions: 120 mini burgers)",
+      "7.2 kg lean beef mince (60 g patties); 120 slices low-fat cheddar (10 g); 120 mini brioche-style or wholemeal buns, fresh; 3 kg onions; 20 ml olive oil; 30 ml balsamic vinegar; salt and pepper."
+     ],
+     [
+      "Method",
+      "Shape 120 patties and grill to a 75°C core. Cook the onions slowly with the oil and a splash of water until golden, finish with balsamic. Top each patty with cheddar and onions and build in the buns."
+     ],
+     [
+      "Service",
+      "Hot at 63°C or above. Sauces on the side."
+     ]
+    ]
+   },
+   {
+    "label": "MAIN",
+    "name": "Chicken Biryani",
+    "url": "https://www.youtube.com/results?search_query=chicken+biryani",
+    "basis": "Per 350 g",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 portions)",
+      "9 kg boneless skinless chicken thigh; 4.8 kg basmati rice; 2.4 kg onion; 1.2 kg low-fat yoghurt; 900 g tomato; 90 g garlic; 90 g ginger; 60 g mild biryani spice; bay leaves; cardamom; 60 ml olive oil; coriander and mint; 7.8 L water; salt."
+     ],
+     [
+      "Method",
+      "Marinate the chicken overnight in the yoghurt, garlic, ginger and spice. Soften the onions in the oil, add the chicken and tomatoes and cook 15 minutes. Layer with the part-cooked rice, add the water, cover tightly and cook 25 minutes until the chicken reads 75°C."
+     ],
+     [
+      "Service",
+      "Hot at 63°C or above. Mild, nothing spicy."
+     ]
+    ]
+   },
+   {
+    "label": "GARNISH",
+    "name": "White Rice",
+    "url": "https://www.youtube.com/results?search_query=steamed+basmati+rice",
+    "basis": "Per 200 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "2.8 kg basmati rice; 4.2 L water; salt."
+     ],
+     [
+      "Method",
+      "Rinse, cook covered for 12 minutes, rest 10 minutes and fork through. No butter."
+     ],
+     [
+      "Service",
+      "Hot at 63°C or above."
+     ]
+    ]
+   },
+   {
+    "label": "GARNISH",
+    "name": "Penne Pasta, Tomato Sauce on the Side",
+    "url": "https://www.youtube.com/results?search_query=penne+simple+tomato+sauce",
+    "basis": "Per 200 g pasta and 80 g sauce",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "2.8 kg dry penne; sauce of 3 kg chopped tomatoes, 400 g onion, 30 g garlic, 30 ml olive oil, basil, salt."
+     ],
+     [
+      "Method",
+      "Cook the penne al dente, drain and toss with a little olive oil. Simmer the sauce 20 minutes and blend smooth."
+     ],
+     [
+      "Service",
+      "Pasta and sauce in separate dishes, both hot at 63°C or above."
+     ]
+    ]
+   },
+   {
+    "label": "SAUCE",
+    "name": "White Yoghurt Sauce with Herbs",
+    "url": "https://www.youtube.com/results?search_query=garlic+yoghurt+herb+sauce",
+    "basis": "Per 30 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "1 kg low-fat Greek yoghurt; 15 g garlic; 2 lemons; 30 g dill; 30 g mint; 30 g parsley; salt."
+     ],
+     [
+      "Method",
+      "Mix everything together and chill."
+     ],
+     [
+      "Service",
+      "Chilled at 5°C or below."
+     ]
+    ]
+   },
+   {
+    "label": "SAUCE",
+    "name": "Honey Mustard Sauce (Yoghurt Base)",
+    "url": "https://www.youtube.com/results?search_query=honey+mustard+yogurt+sauce",
+    "basis": "Per 30 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "800 g low-fat Greek yoghurt; 150 g Dijon mustard; 150 g honey; 1 lemon; salt."
+     ],
+     [
+      "Method",
+      "Whisk together. Made with yoghurt, not mayonnaise, as the guidelines ask."
+     ],
+     [
+      "Service",
+      "Chilled at 5°C or below."
+     ]
+    ]
+   },
+   {
+    "label": "SAUCE",
+    "name": "Sweet and Sour Sauce",
+    "url": "https://www.youtube.com/results?search_query=homemade+sweet+and+sour+sauce",
+    "basis": "Per 30 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "500 ml pineapple juice; 200 ml tomato juice; 100 ml rice vinegar; 100 g honey; 50 ml halal reduced-salt soy sauce; 20 g cornflour."
+     ],
+     [
+      "Method",
+      "Simmer everything except the cornflour, thicken with the cornflour slaked in water and cool. Mild, no chilli."
+     ],
+     [
+      "Service",
+      "Room temperature or chilled."
+     ]
+    ]
+   },
+   {
+    "label": "DESSERT",
+    "name": "Dates with Low-Fat Cream",
+    "url": "https://www.youtube.com/results?search_query=sukkari+dates",
+    "basis": "Per 3 dates and 30 g cream",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "1 kg Sukkari dates; 1 kg Tammar dates; Almarai Lite low-fat cream, about 1 kg."
+     ],
+     [
+      "Method",
+      "Set the two kinds of dates out in separate bowls, cream in a chilled bowl beside them."
+     ],
+     [
+      "Service",
+      "Cream chilled at 5°C or below."
+     ]
+    ]
+   },
+   {
+    "label": "DESSERT",
+    "name": "Om Ali (Lighter Version)",
+    "url": "https://www.youtube.com/results?search_query=om+ali+recipe",
+    "basis": "Per 150 g",
+    "div": [
+     "d",
+     35
+    ],
+    "parts": [
+     [
+      "Batch (35 portions)",
+      "800 g puff pastry or croissants, baked; 3.5 L skimmed milk; 300 g Almarai Lite low-fat cream; 300 g sugar; 10 g cardamom; 5 ml vanilla; 150 g raisins; 100 g pistachios; 50 g coconut flakes."
+     ],
+     [
+      "Method",
+      "Break the baked pastry into a tray with the raisins and nuts. Heat the skimmed milk with the sugar, cardamom and vanilla, pour over and top with the low-fat cream. Bake at 200°C for 15 minutes until golden."
+     ],
+     [
+      "Service",
+      "Hot at 63°C or above."
+     ]
+    ]
+   },
+   {
+    "label": "DESSERT",
+    "name": "Fresh Fruit and Berries",
+    "url": "https://www.youtube.com/results?search_query=fruit+platter",
+    "basis": "Per 150 g",
+    "div": [
+     "d",
+     60
+    ],
+    "parts": [
+     [
+      "Batch (60 portions)",
+      "Whole: 10 apples, 30 bananas, 2 kg grapes, 10 oranges. Peeled and sliced: kiwi, watermelon, melon, pineapple, strawberries, about 6 kg in total. Berries: raspberries, blueberries and pomegranate seeds, about 2 kg."
+     ],
+     [
+      "Method",
+      "Wash the whole fruit. Peel and slice the rest into even pieces on the day."
+     ],
+     [
+      "Service",
+      "Cut fruit and berries chilled at 5°C or below."
+     ]
+    ]
+   }
+  ],
+  "macros": {
+   "Lentil Soup": [
+    "Per 250 ml bowl",
+    9,
+    22,
+    3,
+    5
+   ],
+   "Baked Sambosas: Low-Fat Cheese, Beef and Vegetable": [
+    "Per 3 sambosas (one of each)",
+    14,
+    30,
+    7,
+    2
+   ],
+   "Hummus and Beetroot Hummus with Arabic Bread": [
+    "Per 60 g hummus and half a bread",
+    8,
+    29,
+    8,
+    6
+   ],
+   "Fattoush Salad": [
+    "Per 120 g",
+    3,
+    14,
+    3,
+    3
+   ],
+   "Cucumber and Watermelon Salad": [
+    "Per 120 g",
+    1,
+    9,
+    0,
+    1
+   ],
+   "Selection of Labneh and Low-Fat Yoghurts": [
+    "Per pot",
+    6,
+    6,
+    2,
+    0
+   ],
+   "Beetroot Salad": [
+    "Per 100 g",
+    2,
+    10,
+    1,
+    3
+   ],
+   "Arab Salad": [
+    "Per 100 g",
+    1,
+    5,
+    2,
+    1
+   ],
+   "Tabbouleh": [
+    "Per 100 g",
+    2,
+    11,
+    3,
+    3
+   ],
+   "Grilled Lamb Awsal": [
+    "Per 150 g cooked",
+    38,
+    3,
+    13,
+    1
+   ],
+   "Mini Beef Burgers with Low-Fat Cheddar and Caramelised Onions": [
+    "Per 2 mini burgers",
+    34,
+    36,
+    17,
+    3
+   ],
+   "Chicken Biryani": [
+    "Per 350 g",
+    37,
+    67,
+    9,
+    2
+   ],
+   "White Rice": [
+    "Per 200 g",
+    5,
+    56,
+    1,
+    1
+   ],
+   "Penne Pasta, Tomato Sauce on the Side": [
+    "Per 200 g pasta and 80 g sauce",
+    11,
+    64,
+    3,
+    4
+   ],
+   "White Yoghurt Sauce with Herbs": [
+    "Per 30 g",
+    3,
+    2,
+    0,
+    0
+   ],
+   "Honey Mustard Sauce (Yoghurt Base)": [
+    "Per 30 g",
+    2,
+    8,
+    1,
+    0
+   ],
+   "Sweet and Sour Sauce": [
+    "Per 30 g",
+    0,
+    9,
+    0,
+    0
+   ],
+   "Dates with Low-Fat Cream": [
+    "Per 3 dates and 30 g cream",
+    1,
+    40,
+    3,
+    3
+   ],
+   "Om Ali (Lighter Version)": [
+    "Per 150 g",
+    7,
+    38,
+    9,
+    1
+   ],
+   "Fresh Fruit and Berries": [
+    "Per 150 g",
+    1,
+    19,
+    0,
+    3
+   ]
+  }
  }
 ]
