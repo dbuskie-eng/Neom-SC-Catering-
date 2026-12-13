@@ -49,6 +49,7 @@ main{max-width:860px;margin:0 auto;padding:16px 16px 60px}
 .kick{font-size:12.5px;font-weight:900;color:var(--red);letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
 .hero .kick{color:var(--gold)}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.locked{opacity:.4;filter:grayscale(1);pointer-events:none;cursor:not-allowed;box-shadow:none!important}.tile.locked .open{background:#7d869a}.tile.locked .open::after{content:" \1F512"}.pvbar{background:#FFF4D6;color:#14213D;border:1.5px solid #F2C14E;border-radius:14px;padding:12px 14px;margin:14px 0 0;font-size:15px}.pvbar b{color:#0B3AA8}
 .tile{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;min-height:150px;position:relative}
 .tile .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:20px}
 .tile h3{font-size:19px;margin-top:4px}
@@ -446,9 +447,29 @@ const buildIdx = () => {
   D.ramadan.dlive.forEach((r) => IDX.push([r.n, 'Ramadan · Dinner', 'rm-dinner']));
 };
 
+/* partner view: ?for=<code> shows one partner's section; the rest is greyed out. ?for=all clears it */
+const PARTNERS = {
+  'hgi-tbk': { name: 'Hilton Garden Inn', sec: 'Home hotel', home: 'home-hotel', ok: /^(home-hotel|hh-[a-z-]+)$/, docs: /^$/ },
+  'evt-ntw': { name: 'Eventti', sec: 'The Complete Guide and Ramadan', home: 'guide', ok: /^(guide|g-w\dd\d|pm-(snack|dressing|home)|post-match|p-w\dd\d|p-breakfast|p-live|ramadan|rm-[a-z0-9-]+|p-rm-[a-z]+)$/, docs: /(Guide_for_Catering|Guide_for_Ramadan|NEOM_SC_Buffet_QR|Ramadan_Buffet_QR)/ },
+  'awy-htl': { name: 'Away hotel', sec: 'Away games', home: 'away', ok: /^(away|a-[a-z0-9-]+)$/, docs: /Away_Games/ },
+  'pre-cmp': { name: 'Camp hotel', sec: 'Pre-season camp', home: 'preseason', ok: /^(preseason|ps-[a-z0-9-]+|p-ps-[a-z0-9-]+)$/, docs: /Pre-Season/ },
+};
+let PV = null;
+{ let f = null; try { f = new URLSearchParams(location.search).get('for'); } catch (e) {}
+  try { if (f === 'all') localStorage.removeItem('neom-for'); else if (f && PARTNERS[f]) localStorage.setItem('neom-for', f); PV = PARTNERS[localStorage.getItem('neom-for')] || null; }
+  catch (e) { PV = PARTNERS[f] || null; } }
+const allowed = (k) => !PV || !k || k === 'home' || PV.ok.test(k);
+const lockDom = () => { if (!PV) return;
+  document.querySelectorAll('#app a[href]').forEach((a) => { const h = a.getAttribute('href'); let ok = true;
+    if (h.startsWith('#')) ok = allowed(h.slice(1)); else if (h.includes('/docs/')) ok = PV.docs.test(h); else return;
+    if (!ok) { a.classList.add('locked'); a.removeAttribute('href'); a.removeAttribute('target'); a.setAttribute('aria-disabled', 'true'); a.tabIndex = -1; } });
+  document.querySelectorAll('#app button[data-pdf]').forEach((b) => { if (!PV.docs.test(b.dataset.pdf)) { b.disabled = true; b.classList.add('locked'); } }); };
+
 /* router */
 const route = () => {
   let k = location.hash.slice(1) || 'home';
+  if (!allowed(k) && !V[k] && !/^(g-w|p-|ps-d|rm-d|a-|hh-)/.test(k)) k = 'home';
+  if (!allowed(k)) { location.replace('#' + PV.home); return; }
   let v = V[k];
   const md = k.match(/^g-w([1-4])d([1-7])$/); if (md) v = dayView(+md[1], +md[2]);
   const am = k.match(/^a-(.+)$/); if (am && am[1] !== 'overview') { const m = D.hotel.find((x) => x.key === am[1]); if (m) v = mealView(m); }
@@ -474,13 +495,13 @@ const route = () => {
   const r = v();
   $('#bt').innerHTML = `${esc(r.t)}<small>${esc(r.s)}</small>`;
   const b = $('#back'); b.hidden = !r.p; b.onclick = () => { location.hash = r.p === 'home' ? '' : r.p; if (r.p === 'home') route(); };
-  $('#app').innerHTML = r.h; window.scrollTo(0, 0);
+  $('#app').innerHTML = PV && k === 'home' ? r.h.replace('</section>', `</section><div class="pvbar"><b>${esc(PV.name)}</b> · This link opens your section: ${esc(PV.sec)}. The other sections are for other partners, so they are greyed out.</div>`) : r.h; lockDom(); window.scrollTo(0, 0);
   try { localStorage.setItem('neom-last', k); } catch (e) {}
   const q = $('#q');
   if (q) q.oninput = () => {
     const s = q.value.trim().toLowerCase(); const res = $('#res'), idx = $('#idx');
     if (s.length < 2) { res.innerHTML = ''; idx.hidden = false; return; }
-    const hits = IDX.filter((x) => (x[0] + ' ' + x[1]).toLowerCase().includes(s)).slice(0, 40);
+    const hits = IDX.filter((x) => allowed(x[2]) && (x[0] + ' ' + x[1]).toLowerCase().includes(s)).slice(0, 40);
     idx.hidden = true;
     res.innerHTML = hits.length ? `<div class="list">${hits.map((h) => `<a class="row" href="#${h[2]}"><div><b>${esc(h[0])}</b><span>${esc(h[1])}</span></div><span class="go">&#8250;</span></a>`).join('')}</div>` : '<p class="hint">No dishes found.</p>';
   };
